@@ -1,0 +1,30 @@
+# ===== 仅保留「运行产物 + 源码 + 构建工具 + 依赖声明」=====
+# 以下为本地开发物，不入库（行内注释会被当成模式的一部分，故注释独占一行）
+
+# 内部规划与调研文档
+docs/
+# 冒烟测试
+test/
+# 皮肤立绘源图（已压缩内联进 src/icons.js）
+图片/
+# 生成的 WebP（与 src/icons.js 重复）
+assets/icons/
+# CI 配置（构建仅在本机执行）
+.github/
+
+# 依赖与构建中间产物（交付物为根目录的 link-open-controller.user.js）
+node_modules/
+dist/
+tmp/
+
+# 日志与临时备份
+*.log
+*.bak
+*.tmp
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

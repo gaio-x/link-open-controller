@@ -1,0 +1,23 @@
+// ==UserScript==
+// @name         链接打开方式控制器
+// @icon         __ICON__
+// @namespace    gaio-x
+// @version      __VERSION__
+// @description  可自由拖动（支持触屏）的全局悬浮按钮：点击切换信息气泡(popover)显隐，气泡在靠近按钮的方位自动选位平滑展开并稳定常显；使用 GM_openInTab 可靠控制前后台打开，选项持久化；浏览器全屏与视频网页全屏（如B站网页全屏）均自动隐藏
+// @author       gaio-x
+// @match        *://*/*
+// @match        file:///*
+// @homepageURL  https://github.com/gaio-x/link-open-controller
+// @supportURL   https://github.com/gaio-x/link-open-controller/issues
+// @license      MIT
+// @updateURL    https://raw.githubusercontent.com/gaio-x/link-open-controller/main/link-open-controller.user.js
+// @downloadURL  https://raw.githubusercontent.com/gaio-x/link-open-controller/main/link-open-controller.user.js
+// @grant        GM_getValue
+// @grant        GM_setValue
+// @grant        GM_openInTab
+// @grant        GM_addValueChangeListener
+// @grant        GM_registerMenuCommand
+// @grant        GM_unregisterMenuCommand
+// @grant        GM_setClipboard
+// @run-at       document-idle
+// ==/UserScript==

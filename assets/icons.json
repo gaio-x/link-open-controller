@@ -1,0 +1,79 @@
+{
+  "generatedAt": "2026-12-10T18:29:29.772Z",
+  "size": 160,
+  "quality": 80,
+  "icons": [
+    {
+      "name": "独角兽",
+      "file": "独角兽.webp",
+      "bytes": 8718,
+      "sourceBytes": 34228
+    },
+    {
+      "name": "独角兽2",
+      "file": "独角兽2.webp",
+      "bytes": 10914,
+      "sourceBytes": 39203
+    },
+    {
+      "name": "独角兽3",
+      "file": "独角兽3.webp",
+      "bytes": 9978,
+      "sourceBytes": 36968
+    },
+    {
+      "name": "安克雷奇",
+      "file": "安克雷奇.webp",
+      "bytes": 11016,
+      "sourceBytes": 56167
+    },
+    {
+      "name": "贝劳森林",
+      "file": "贝劳森林.webp",
+      "bytes": 12050,
+      "sourceBytes": 71468
+    },
+    {
+      "name": "柴郡",
+      "file": "柴郡.webp",
+      "bytes": 11952,
+      "sourceBytes": 44372
+    },
+    {
+      "name": "马克斯·殷麦曼",
+      "file": "马克斯·殷麦曼.webp",
+      "bytes": 9724,
+      "sourceBytes": 73149
+    },
+    {
+      "name": "四万十",
+      "file": "四万十.webp",
+      "bytes": 12658,
+      "sourceBytes": 59743
+    },
+    {
+      "name": "瓦尔帕莱索",
+      "file": "瓦尔帕莱索.webp",
+      "bytes": 12762,
+      "sourceBytes": 79002
+    },
+    {
+      "name": "雅努斯",
+      "file": "雅努斯.webp",
+      "bytes": 10108,
+      "sourceBytes": 115292
+    },
+    {
+      "name": "时崎狂三",
+      "file": "时崎狂三.webp",
+      "bytes": 12944,
+      "sourceBytes": 45150
+    },
+    {
+      "name": "内置线框",
+      "file": "builtin.webp",
+      "bytes": 1944,
+      "sourceBytes": 289
+    }
+  ]
+}

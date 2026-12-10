@@ -1,0 +1,13 @@
+{
+  "name": "link-open-controller",
+  "version": "1.4.0",
+  "private": true,
+  "description": "链接打开方式控制器 - Tampermonkey 用户脚本（单文件交付，无运行时依赖）",
+  "scripts": {
+    "build": "node tools/build.js",
+    "check": "node --check link-open-controller.user.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
