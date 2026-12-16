@@ -2,7 +2,7 @@
 
 一个 [Tampermonkey（油猴）](https://www.tampermonkey.net/) 脚本：在任意网页上提供一个**可自由拖动（支持触屏）的全局悬浮按钮**，用来统一控制页面链接的打开方式——当前页面打开、新标签页打开并自动切换、新标签页后台打开；还能把网页中的**纯文本网址自动变成可点击链接**。
 
-![version](https://img.shields.io/badge/version-1.6.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
+![version](https://img.shields.io/badge/version-1.6.1-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
 
 ## 功能特性
 
@@ -142,6 +142,11 @@ A：这是有意设计的兼容行为。漫画织机（漫画阅读 + 下载器�
 A：脚本已内置更新地址（`@updateURL` / `@downloadURL`），在 Tampermonkey 设置中开启自动检查更新即可定期收到更新，也可在管理面板点击“检查用户脚本更新”手动触发；更新不会清除已有配置。若你的旧版本安装时尚未包含更新地址，重新点击一次安装链接即可。
 
 ## 更新日志
+
+### 1.6.1
+
+- **修复：通过 Cloudflare 验证后脚本不启动**。1.6.0 把 URL 上的 `__cf_chl_tk` 参数当作质询页特征，而验证通过后 CF 会带着该参数跳回目标页，导致脚本误判为「仍在质询」而永久不 boot（表现为该站点所有功能失效）
+- 检测改为只认「质询页此刻仍在」的强特征：`_cf_chl_opt`、质询 DOM、orchestrate 脚本；标题兜底增加「正文极小（<800 字）」约束，避免正常站点同名标题误判
 
 ### 1.6.0
 
