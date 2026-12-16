@@ -2,7 +2,7 @@
 
 一个 [Tampermonkey（油猴）](https://www.tampermonkey.net/) 脚本：在任意网页上提供一个**可自由拖动（支持触屏）的全局悬浮按钮**，用来统一控制页面链接的打开方式——当前页面打开、新标签页打开并自动切换、新标签页后台打开；还能把网页中的**纯文本网址自动变成可点击链接**。
 
-![version](https://img.shields.io/badge/version-1.6.2-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
+![version](https://img.shields.io/badge/version-1.6.3-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
 
 ## 功能特性
 
@@ -54,7 +54,7 @@
   - 只接管「起按对象是链接」的情况，不碰拖文字/拖图片，从源头避开与文本选择、图片站原生拖拽的冲突
   - 三重逃生口：菜单总开关、`Alt+拖` 临时让行、按站点禁用（本站黑名单）
 - **支持自动更新**：脚本内置 `@updateURL` / `@downloadURL`，Tampermonkey 可定期检查并一键更新
-- **与漫画阅读类脚本兼容**：检测到"漫画织机 (Comic Looms)"生效的页面时自动让行，不做链接拦截、不启用文本链接识别，避免功能冲突与重复拦截
+- **与漫画阅读类脚本兼容**：仅当检测到"漫画织机 (Comic Looms)"的阅读界面（`#ehvp-base`）真正挂载时才整体让行；未安装/未启用时（即使站点在其默认名单内，如 pixiv、twitter、instagram）照常工作
 - **全站生效**：在顶层窗口与 iframe 中统一拦截，SPA 动态加载的链接同样适用；选项跨标签页实时同步
 - **零网络请求**：所有配置仅保存在本地油猴存储中，脚本不访问任何网络服务
 
@@ -136,12 +136,16 @@ A：中键的浏览器默认行为（后台打开）本身已经够用，脚本�
 
 
 **Q：同时安装“漫画织机 (Comic Looms)”后，为什么在某些页面上链接打开模式不生效？**
-A：这是有意设计的兼容行为。漫画织机（漫画阅读 + 下载器）同样全局运行，并在其支持的漫画/画廊站点上接管页面的阅读交互。为避免两个脚本重复拦截链接、互相干扰，本脚本在漫画织机生效的页面上会整体让行（不拦截链接点击、不启用文本链接识别）；离开这些页面后功能自动恢复。悬浮按钮本身仍会显示，可随时切换模式。
+A：这是有意设计的兼容行为。漫画织机（漫画阅读 + 下载器）同样全局运行，并在其支持的漫画/画廊站点上接管页面的阅读交互。为避免两个脚本重复拦截链接、互相干扰，当检测到漫画织机的阅读界面（`#ehvp-base`）已挂载时，本脚本会整体让行（不拦截链接点击、不启用文本链接识别）；**仅在未安装/未启用漫画织机时**，即使站点在其默认名单内（pixiv、twitter、instagram 等）也照常工作。另有约 1.2 秒的早期兼容窗口覆盖其界面挂载前的瞬间。
 
 **Q：如何更新脚本？**
 A：脚本已内置更新地址（`@updateURL` / `@downloadURL`），在 Tampermonkey 设置中开启自动检查更新即可定期收到更新，也可在管理面板点击“检查用户脚本更新”手动触发；更新不会清除已有配置。若你的旧版本安装时尚未包含更新地址，重新点击一次安装链接即可。
 
 ## 更新日志
+
+### 1.6.3
+
+- **修复 pixiv 等站点所有链接点击不生效**：`isComicLoomsActive()` 原本「页面存在 `#ehvp-base` **或** URL 命中漫画织机内置 workURLs 正则」就整体让行（不拦截点击、停用 Linkify），而名单包含 pixiv、twitter/X、instagram、artstation 等普通站点，未安装漫画织机也会被永久让行。现在改为**以 `#ehvp-base` 是否真正挂载为准**，仅在 boot 后约 1.2 秒的早期窗口内用 URL 正则兜底（覆盖其界面挂载前的瞬间）；窗口过后仍未挂载即恢复正常拦截
 
 ### 1.6.2
 
