@@ -2,7 +2,7 @@
 
 一个 [Tampermonkey（油猴）](https://www.tampermonkey.net/) 脚本：在任意网页上提供一个**可自由拖动（支持触屏）的全局悬浮按钮**，用来统一控制页面链接的打开方式——当前页面打开、新标签页打开并自动切换、新标签页后台打开；还能把网页中的**纯文本网址自动变成可点击链接**。
 
-![version](https://img.shields.io/badge/version-1.6.1-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
+![version](https://img.shields.io/badge/version-1.6.2-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
 
 ## 功能特性
 
@@ -142,6 +142,12 @@ A：这是有意设计的兼容行为。漫画织机（漫画阅读 + 下载器�
 A：脚本已内置更新地址（`@updateURL` / `@downloadURL`），在 Tampermonkey 设置中开启自动检查更新即可定期收到更新，也可在管理面板点击“检查用户脚本更新”手动触发；更新不会清除已有配置。若你的旧版本安装时尚未包含更新地址，重新点击一次安装链接即可。
 
 ## 更新日志
+
+### 1.6.2
+
+- **修复：选择「新窗并切换」等模式后点击未生效**。根因是质询页判定残留的「标题兜底」：页面标题形似「请稍候…」且正文少于 800 字时被误判为 Cloudflare 质询页，脚本不 boot 或被质询守卫停用，任何模式都不生效。现判定只保留强特征（`_cf_chl_opt`、质询 DOM、`orchestrate` 脚本），标题与 URL 参数都不再参与判定
+- **「仅本站生效」状态一致性**：`on` 列表只保留有合法模式记录的站点并去重；开关显示与生效判定共用同一条件（`on` 含本站且 `mode` 有记录），避免脏数据造成开关与行为不一致
+- **规则键规范化**：host 段统一小写（存储键、匹配、快捷按钮高亮一致）；路径段保留原始大小写，修复此前整体转小写导致 `example.com/Docs/*` 这类路径规则永不命中的问题
 
 ### 1.6.1
 
