@@ -2,7 +2,7 @@
 // @name         链接打开方式控制器
 // @icon         data:image/png;base64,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
 // @namespace    gaio-x
-// @version      1.6.4
+// @version      2.0.0
 // @description  可自由拖动（支持触屏）的全局悬浮按钮：点击切换信息气泡(popover)显隐，气泡在靠近按钮的方位自动选位平滑展开并稳定常显；使用 GM_openInTab 可靠控制前后台打开，选项持久化；浏览器全屏与视频网页全屏（如B站网页全屏）均自动隐藏
 // @author       gaio-x
 // @match        *://*/*
@@ -22,6 +22,409 @@
 // @run-at       document-idle
 // ==/UserScript==
 (() => {
+  var __create = Object.create;
+  var __defProp = Object.defineProperty;
+  var __getOwnPropDesc = Object.getOwnPropertyDescriptor;
+  var __getOwnPropNames = Object.getOwnPropertyNames;
+  var __getProtoOf = Object.getPrototypeOf;
+  var __hasOwnProp = Object.prototype.hasOwnProperty;
+  var __commonJS = (cb, mod) => function __require() {
+    try {
+      return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
+    } catch (e) {
+      throw mod = 0, e;
+    }
+  };
+  var __copyProps = (to, from, except, desc) => {
+    if (from && typeof from === "object" || typeof from === "function") {
+      for (let key of __getOwnPropNames(from))
+        if (!__hasOwnProp.call(to, key) && key !== except)
+          __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });
+    }
+    return to;
+  };
+  var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__getProtoOf(mod)) : {}, __copyProps(
+    // If the importer is in node compatibility mode or this is not an ESM
+    // file that has been converted to a CommonJS file using a Babel-
+    // compatible transform (i.e. "__esModule" has not been set), then set
+    // "default" to the CommonJS "module.exports" for node compatibility.
+    isNodeMode || !mod || !mod.__esModule ? __defProp(target, "default", { value: mod, enumerable: true }) : target,
+    mod
+  ));
+
+  // src/core/rules.js
+  var require_rules = __commonJS({
+    "src/core/rules.js"(exports, module) {
+      "use strict";
+      var RULE_MAX = 200;
+      var HOST_RE = /^(\*|(\*\.)?[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)*)$/;
+      function normalizeMode(v) {
+        v = parseInt(v, 10);
+        return v === 1 || v === 2 ? v : 0;
+      }
+      function normalizePattern(input) {
+        var s = String(input == null ? "" : input).trim();
+        if (!s) return "";
+        s = s.replace(/^(?:\*|[a-z][a-z0-9+.-]*):\/\//i, "");
+        s = s.replace(/^\/+/, function(m) {
+          return m.length > 1 ? "" : m;
+        });
+        if (s.indexOf("//") === 0) s = s.slice(2);
+        var cut = s.search(/[?#]/);
+        if (cut !== -1) s = s.slice(0, cut);
+        if (!s || /\s/.test(s)) return "";
+        var slash = s.indexOf("/");
+        var host = slash === -1 ? s : s.slice(0, slash);
+        var path = slash === -1 ? "" : s.slice(slash);
+        host = host.toLowerCase();
+        if (!host || !HOST_RE.test(host)) return "";
+        if (/^\/+$/.test(path)) path = "";
+        if (path && /\\/.test(path)) return "";
+        return host + path;
+      }
+      function escapeHost(s) {
+        return s.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^/]*");
+      }
+      function escapePath(s) {
+        return s.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*");
+      }
+      var compileCache = {};
+      function compilePattern(normalized) {
+        if (!normalized) return null;
+        if (Object.prototype.hasOwnProperty.call(compileCache, normalized)) return compileCache[normalized];
+        var re = null;
+        try {
+          var slash = normalized.indexOf("/");
+          var hostPart = slash === -1 ? normalized : normalized.slice(0, slash);
+          var pathPart = slash === -1 ? "" : normalized.slice(slash);
+          var hostSrc;
+          if (hostPart === "*") hostSrc = "[^/]+";
+          else if (hostPart.indexOf("*.") === 0) hostSrc = "(?:[^/]+\\.)?" + escapeHost(hostPart.slice(2));
+          else if (hostPart.indexOf("www.") === 0) hostSrc = escapeHost(hostPart);
+          else hostSrc = "(?:www\\.)?" + escapeHost(hostPart);
+          var pathSrc;
+          if (!pathPart) pathSrc = "(?:/.*)?";
+          else if (pathPart.charAt(pathPart.length - 1) === "/") pathSrc = escapePath(pathPart.slice(0, -1)) + "(?:/.*)?";
+          else pathSrc = escapePath(pathPart) + "/?";
+          re = new RegExp("^" + hostSrc + pathSrc + "$");
+        } catch (e) {
+          re = null;
+        }
+        compileCache[normalized] = re;
+        return re;
+      }
+      function describe(pattern) {
+        var n = normalizePattern(pattern);
+        if (!n) return null;
+        var slash = n.indexOf("/");
+        var hostPart = slash === -1 ? n : n.slice(0, slash);
+        var pathPart = slash === -1 ? "" : n.slice(slash);
+        var hostTier = hostPart === "*" ? 1 : hostPart.indexOf("*.") === 0 ? 2 : 3;
+        var wildcards = (n.match(/\*/g) || []).length;
+        return {
+          pattern: n,
+          hostPart,
+          pathPart,
+          hostTier,
+          pathLen: pathPart.length,
+          wildcards,
+          score: pathPart.length * 100 + hostTier * 10 - wildcards
+        };
+      }
+      function sortRules(rules) {
+        var list = [];
+        for (var i = 0; i < (rules || []).length; i++) {
+          var r = rules[i];
+          var d = r && describe(r.pattern);
+          if (!d) continue;
+          list.push({
+            pattern: d.pattern,
+            mode: normalizeMode(r.mode),
+            hostTier: d.hostTier,
+            pathLen: d.pathLen,
+            wildcards: d.wildcards,
+            score: d.score,
+            index: i
+          });
+        }
+        list.sort(function(a, b) {
+          return b.pathLen - a.pathLen || b.hostTier - a.hostTier || a.wildcards - b.wildcards || a.index - b.index;
+        });
+        return list;
+      }
+      function matchRule(host, path, rules) {
+        host = String(host || "").toLowerCase();
+        if (!host) return null;
+        path = path || "/";
+        var target = host + path;
+        var sorted = sortRules(rules);
+        for (var i = 0; i < sorted.length; i++) {
+          var re = compilePattern(sorted[i].pattern);
+          if (!re) continue;
+          try {
+            if (re.test(target)) {
+              return { pattern: sorted[i].pattern, mode: sorted[i].mode, score: sorted[i].score };
+            }
+          } catch (e) {
+          }
+        }
+        return null;
+      }
+      function upsertRule(rules, pattern, mode) {
+        var p = normalizePattern(pattern);
+        if (!p) return false;
+        var list = rules || [];
+        for (var i = 0; i < list.length; i++) {
+          if (normalizePattern(list[i].pattern) === p) {
+            list[i].pattern = p;
+            list[i].mode = normalizeMode(mode);
+            return true;
+          }
+        }
+        if (list.length >= RULE_MAX) list.shift();
+        list.push({ pattern: p, mode: normalizeMode(mode) });
+        return true;
+      }
+      function removeRule(rules, pattern) {
+        var p = normalizePattern(pattern);
+        if (!p || !rules) return false;
+        for (var i = 0; i < rules.length; i++) {
+          if (normalizePattern(rules[i].pattern) === p) {
+            rules.splice(i, 1);
+            return true;
+          }
+        }
+        return false;
+      }
+      function findRule(rules, pattern) {
+        var p = normalizePattern(pattern);
+        if (!p || !rules) return null;
+        for (var i = 0; i < rules.length; i++) {
+          if (normalizePattern(rules[i].pattern) === p) return rules[i];
+        }
+        return null;
+      }
+      module.exports = {
+        RULE_MAX,
+        normalizeMode,
+        normalizePattern,
+        compilePattern,
+        describe,
+        sortRules,
+        matchRule,
+        upsertRule,
+        removeRule,
+        findRule
+      };
+    }
+  });
+
+  // src/core/schema.js
+  var require_schema = __commonJS({
+    "src/core/schema.js"(exports, module) {
+      "use strict";
+      var rulesLib4 = require_rules();
+      var SCHEMA = 3;
+      var APP = "link-open-controller";
+      function clampNum(v, min, max, def) {
+        var n = typeof v === "number" ? v : parseFloat(v);
+        if (!isFinite(n)) return def;
+        if (n < min) return min;
+        if (n > max) return max;
+        return n;
+      }
+      function normalizeCfg(raw, opts) {
+        var iconCount = opts && opts.iconCount || 12;
+        raw = raw && typeof raw === "object" ? raw : {};
+        var ui = raw.ui && typeof raw.ui === "object" ? raw.ui : {};
+        var bh = raw.behavior && typeof raw.behavior === "object" ? raw.behavior : {};
+        var cfg2 = {
+          schema: SCHEMA,
+          app: APP,
+          mode: rulesLib4.normalizeMode(raw.mode),
+          rules: [],
+          siteDisabled: [],
+          ui: {
+            icon: Math.floor(clampNum(ui.icon, 0, iconCount - 1, 0)),
+            opacity: clampNum(ui.opacity, 0.2, 1, 1),
+            size: Math.round(clampNum(ui.size, 40, 120, 80)),
+            pos: null,
+            open: clampNum(ui.open, 0, 1, 0) ? 1 : 0
+          },
+          behavior: {
+            linkify: clampNum(bh.linkify, 0, 1, 0) ? 1 : 0
+          }
+        };
+        if (ui.pos && typeof ui.pos === "object" && typeof ui.pos.x === "number" && typeof ui.pos.y === "number" && isFinite(ui.pos.x) && isFinite(ui.pos.y)) {
+          cfg2.ui.pos = { x: Math.round(ui.pos.x), y: Math.round(ui.pos.y) };
+        }
+        var list = Array.isArray(raw.rules) ? raw.rules : [];
+        var index = {};
+        for (var i = 0; i < list.length; i++) {
+          var r = list[i];
+          if (!r || typeof r !== "object") continue;
+          var p = rulesLib4.normalizePattern(r.pattern);
+          if (!p) continue;
+          var m = rulesLib4.normalizeMode(r.mode);
+          if (Object.prototype.hasOwnProperty.call(index, p)) {
+            cfg2.rules[index[p]].mode = m;
+          } else if (cfg2.rules.length < rulesLib4.RULE_MAX) {
+            index[p] = cfg2.rules.length;
+            cfg2.rules.push({ pattern: p, mode: m });
+          }
+        }
+        var sd = Array.isArray(raw.siteDisabled) ? raw.siteDisabled : [];
+        for (var j = 0; j < sd.length && cfg2.siteDisabled.length < rulesLib4.RULE_MAX; j++) {
+          if (typeof sd[j] !== "string") continue;
+          var h = sd[j].trim().toLowerCase();
+          if (!h || /[\/\s?#*]/.test(h)) continue;
+          if (cfg2.siteDisabled.indexOf(h) === -1) cfg2.siteDisabled.push(h);
+        }
+        return cfg2;
+      }
+      function parseMaybeJson(v, fallback) {
+        if (v == null) return fallback;
+        if (typeof v === "string") {
+          if (!v) return fallback;
+          try {
+            return JSON.parse(v);
+          } catch (e) {
+            return fallback;
+          }
+        }
+        return typeof v === "object" ? v : fallback;
+      }
+      function migrateLegacy(legacy, opts) {
+        legacy = legacy || {};
+        var raw = {
+          mode: legacy.loc_mode,
+          rules: [],
+          siteDisabled: [],
+          ui: {
+            icon: legacy.loc_icon,
+            opacity: legacy.loc_opacity,
+            size: legacy.loc_size,
+            pos: parseMaybeJson(legacy.loc_pos, null),
+            open: legacy.loc_open !== void 0 ? legacy.loc_open : legacy.loc_pinned
+          },
+          behavior: { linkify: legacy.loc_linkify }
+        };
+        var site = parseMaybeJson(legacy.loc_site, null);
+        if (site && typeof site === "object") {
+          Object.keys(site).forEach(function(k) {
+            raw.rules.push({ pattern: k, mode: site[k] });
+          });
+        }
+        var scope = parseMaybeJson(legacy.loc_scope, null);
+        if (scope && typeof scope === "object") {
+          var modeMap = {};
+          if (scope.mode && typeof scope.mode === "object") {
+            Object.keys(scope.mode).forEach(function(k) {
+              modeMap[String(k).trim().toLowerCase()] = scope.mode[k];
+            });
+          }
+          var on = Array.isArray(scope.on) ? scope.on : [];
+          on.forEach(function(h) {
+            var host = String(h == null ? "" : h).trim().toLowerCase();
+            if (!host) return;
+            var m = parseInt(modeMap[host], 10);
+            if (!(m === 0 || m === 1 || m === 2)) return;
+            var p = rulesLib4.normalizePattern(host);
+            if (!p) return;
+            var found = false;
+            for (var i = 0; i < raw.rules.length; i++) {
+              if (rulesLib4.normalizePattern(raw.rules[i].pattern) === p) {
+                raw.rules[i].mode = m;
+                found = true;
+                break;
+              }
+            }
+            if (!found) raw.rules.push({ pattern: p, mode: m });
+          });
+        }
+        return normalizeCfg(raw, opts);
+      }
+      function fromV2Config(config, opts) {
+        config = config || {};
+        return migrateLegacy({
+          loc_mode: config.mode,
+          loc_site: JSON.stringify(config.siteRules || {}),
+          loc_scope: JSON.stringify(config.scope || {}),
+          loc_icon: config.icon,
+          loc_opacity: config.opacity,
+          loc_size: config.size,
+          loc_pos: config.pos ? JSON.stringify(config.pos) : null,
+          loc_open: config.open,
+          loc_linkify: config.linkify
+        }, opts);
+      }
+      module.exports = {
+        SCHEMA,
+        APP,
+        normalizeCfg,
+        migrateLegacy,
+        fromV2Config
+      };
+    }
+  });
+
+  // src/core/decision.js
+  var require_decision = __commonJS({
+    "src/core/decision.js"(exports, module) {
+      "use strict";
+      var rulesLib4 = require_rules();
+      function resolveMode(host, path, cfg2) {
+        cfg2 = cfg2 || {};
+        var hit = rulesLib4.matchRule(host, path, cfg2.rules || []);
+        if (hit) {
+          return { mode: hit.mode, source: "rule", ruleKey: hit.pattern, score: hit.score };
+        }
+        var m = rulesLib4.normalizeMode(cfg2.mode);
+        return { mode: m, source: "global", ruleKey: null, score: 0 };
+      }
+      module.exports = { resolveMode };
+    }
+  });
+
+  // src/core/gate.js
+  var require_gate = __commonJS({
+    "src/core/gate.js"(exports, module) {
+      "use strict";
+      var REASON_LABELS = {
+        "iframe": "iframe 内",
+        "cf-challenge": "Cloudflare 质询",
+        "third-party": "第三方脚本让行",
+        "site-disabled": "本站让行",
+        "self-anchor": "脚本自身元素",
+        "special-protocol": "特殊协议/空链接",
+        "modifier": "修饰键"
+      };
+      function block(reason, detail) {
+        return { allow: false, reason, detail: detail || "" };
+      }
+      function evaluateGate(ev, env) {
+        ev = ev || {};
+        env = env || {};
+        if (env.iframe) return block("iframe");
+        if (env.challenge) return block("cf-challenge");
+        if (env.thirdParty && env.thirdParty.active) return block("third-party", env.thirdParty.name || "");
+        if (env.siteDisabled) return block("site-disabled");
+        if (ev.selfAnchor) return block("self-anchor");
+        if (ev.specialProtocol) return block("special-protocol");
+        if (ev.modifier) return block("modifier", ev.modifier);
+        return { allow: true, reason: "", detail: "" };
+      }
+      function reasonLabel(reason) {
+        return REASON_LABELS[reason] || reason || "";
+      }
+      module.exports = {
+        REASON_LABELS,
+        evaluateGate,
+        reasonLabel
+      };
+    }
+  });
+
   // src/icons.js
   var ICON_SKINS = [
     "data:image/webp;base64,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",
@@ -39,1610 +442,1054 @@
   ];
   var ICON_NAMES = ["独角兽", "独角兽2", "独角兽3", "安克雷奇", "贝劳森林", "柴郡", "马克斯·殷麦曼", "四万十", "瓦尔帕莱索", "雅努斯", "时崎狂三", "内置线框"];
 
+  // src/platform/storage.js
+  var import_schema = __toESM(require_schema());
+  var CFG_KEY = "loc_cfg";
+  var LEGACY_KEYS = [
+    "loc_mode",
+    "loc_site",
+    "loc_scope",
+    "loc_icon",
+    "loc_opacity",
+    "loc_size",
+    "loc_pos",
+    "loc_open",
+    "loc_pinned",
+    "loc_linkify"
+  ];
+  function rawGet(key, def) {
+    try {
+      if (typeof GM_getValue === "function") return GM_getValue(key, def);
+    } catch (e) {
+    }
+    try {
+      var v = window.localStorage.getItem(key);
+      return v === null ? def : v;
+    } catch (e) {
+      return def;
+    }
+  }
+  function rawSet(key, val) {
+    try {
+      if (typeof GM_setValue === "function") {
+        GM_setValue(key, val);
+        return;
+      }
+    } catch (e) {
+    }
+    try {
+      window.localStorage.setItem(key, val);
+    } catch (e) {
+    }
+  }
+  function loadCfg(iconCount) {
+    var raw = rawGet(CFG_KEY, null);
+    var obj = null;
+    if (typeof raw === "string" && raw) {
+      try {
+        obj = JSON.parse(raw);
+      } catch (e) {
+        obj = null;
+      }
+    } else if (raw && typeof raw === "object") {
+      obj = raw;
+    }
+    if (obj && obj.schema === import_schema.default.SCHEMA) {
+      return import_schema.default.normalizeCfg(obj, { iconCount });
+    }
+    var legacy = {};
+    var hasLegacy = false;
+    for (var i = 0; i < LEGACY_KEYS.length; i++) {
+      var v = rawGet(LEGACY_KEYS[i], void 0);
+      legacy[LEGACY_KEYS[i]] = v;
+      if (v !== void 0) hasLegacy = true;
+    }
+    if (hasLegacy) {
+      var migrated = import_schema.default.migrateLegacy(legacy, { iconCount });
+      rawSet(CFG_KEY, JSON.stringify(migrated));
+      return migrated;
+    }
+    return import_schema.default.normalizeCfg(null, { iconCount });
+  }
+  function saveCfg(cfg2) {
+    rawSet(CFG_KEY, JSON.stringify(cfg2));
+  }
+
   // src/app.js
-  (function() {
-    "use strict";
-    var KEY_MODE = "loc_mode";
-    var KEY_POS = "loc_pos";
-    var KEY_OPEN = "loc_open";
-    var KEY_ICON = "loc_icon";
-    var KEY_OPACITY = "loc_opacity";
-    var KEY_FABSIZE = "loc_size";
-    var KEY_LINKIFY = "loc_linkify";
-    var KEY_SITE = "loc_site";
-    var KEY_HOTKEY = "loc_hotkey";
-    var KEY_ALTREV = "loc_altrev";
-    var KEY_MID = "loc_mid";
-    var KEY_SITE_SCOPE = "loc_scope";
-    var KEY_SD = "loc_sd";
-    var KEY_SD_OFF = "loc_sd_off";
-    var PANEL_ID = "loc-panel";
-    var FAB_ID = "loc-fab";
-    var STYLE_ID = "loc-style";
-    var RULES_ID = "loc-rules";
-    var TOAST_ID = "loc-toast";
-    var SITE_RULE_MAX = 200;
-    var PANEL_W = 168;
-    var GAP = 8;
-    var DRAG_THRESHOLD = 4;
-    var FAB_SIZE = 80, FAB_MIN = 40, FAB_MAX = 120;
-    var currentMode = 0;
-    var panel = null;
-    var fab = null;
-    var titleEl = null;
-    var btnsEl = null;
-    var skinsEl = null;
-    var siteSwitchEl = null;
-    var quickBtns = [];
-    var rulesCountEl = null;
-    var linkifySwitchEl = null;
-    var popoverOpen = false;
-    var lastNormalPos = null;
-    var wasFullscreen = false;
-    var webFullscreen = false;
-    var storage = {
-      get: function(key, def) {
-        try {
-          if (typeof GM_getValue === "function") return GM_getValue(key, def);
-        } catch (e) {
-        }
-        try {
-          var v = window.localStorage.getItem(key);
-          return v === null ? def : v;
-        } catch (e) {
-          return def;
-        }
-      },
-      set: function(key, val) {
-        try {
-          if (typeof GM_setValue === "function") {
-            GM_setValue(key, val);
-            return;
-          }
-        } catch (e) {
-        }
-        try {
-          window.localStorage.setItem(key, val);
-        } catch (e) {
-        }
-      }
-    };
-    function normalizeMode(v) {
-      v = parseInt(v, 10);
-      return v === 1 || v === 2 ? v : 0;
-    }
-    function loadMode() {
-      return normalizeMode(storage.get(KEY_MODE, 0));
-    }
-    function loadSiteRules() {
-      var raw = storage.get(KEY_SITE, null);
-      var obj = null;
-      if (typeof raw === "string" && raw) {
-        try {
-          obj = JSON.parse(raw);
-        } catch (e) {
-          obj = null;
-        }
-      } else if (raw && typeof raw === "object") {
-        obj = raw;
-      }
-      var rules = {};
-      if (!obj) return rules;
-      var keys = Object.keys(obj);
-      for (var i = 0; i < keys.length && Object.keys(rules).length < SITE_RULE_MAX; i++) {
-        var normKey = normalizeRuleKey(keys[i]);
-        var m = parseInt(obj[keys[i]], 10);
-        if (normKey && (m === 0 || m === 1 || m === 2)) rules[normKey] = m;
-      }
-      return rules;
-    }
-    function saveSiteRules() {
-      try {
-        storage.set(KEY_SITE, JSON.stringify(siteRules));
-      } catch (e) {
-      }
-    }
-    var siteRules = loadSiteRules();
-    function loadScopeState() {
-      var raw = null;
-      try {
-        raw = storage.get(KEY_SITE_SCOPE, null);
-      } catch (e) {
-        raw = null;
-      }
-      var obj = raw;
-      if (typeof raw === "string" && raw) {
-        try {
-          obj = JSON.parse(raw);
-        } catch (e) {
-          obj = null;
-        }
-      }
-      if (!obj || typeof obj !== "object") return { on: [], mode: {} };
-      var mode = {};
-      if (obj.mode && typeof obj.mode === "object") {
-        Object.keys(obj.mode).forEach(function(k) {
-          var host = String(k).trim().toLowerCase();
-          var v = parseInt(obj.mode[k], 10);
-          if (host && (v === 0 || v === 1 || v === 2)) mode[host] = v;
-        });
-      }
-      var on = [];
-      if (Array.isArray(obj.on)) {
-        obj.on.forEach(function(x) {
-          if (typeof x !== "string") return;
-          var host = x.trim().toLowerCase();
-          if (host && mode.hasOwnProperty(host) && on.indexOf(host) === -1) on.push(host);
-        });
-      }
-      return { on, mode };
-    }
-    function saveScopeState() {
-      try {
-        storage.set(KEY_SITE_SCOPE, JSON.stringify(scopeState));
-      } catch (e) {
-      }
-    }
-    var scopeState = loadScopeState();
-    function scopeEnabled(host) {
-      return !!host && scopeState.on.indexOf(host) !== -1 && scopeState.mode.hasOwnProperty(host);
-    }
-    function currentHostname() {
-      try {
-        return (location.hostname || "").toLowerCase();
-      } catch (e) {
-        return "";
-      }
-    }
-    function currentPathname() {
-      try {
-        return location.pathname || "/";
-      } catch (e) {
-        return "/";
-      }
-    }
-    function escapeRuleHost(s) {
-      return s.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^/]*");
-    }
-    function escapeRulePath(s) {
-      return s.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, ".*");
-    }
-    var ruleReCache = {};
-    function normalizeRuleKey(pattern) {
-      var s = String(pattern == null ? "" : pattern).trim();
-      if (!s) return "";
-      s = s.replace(/^[a-z*]+:\/\//i, "");
-      var slash = s.indexOf("/");
-      if (slash === -1) return s.toLowerCase();
-      var host = s.slice(0, slash).toLowerCase();
-      var pathPart = s.slice(slash);
-      if (!host) return "";
-      if (/^\/+$/.test(pathPart)) return host;
-      return host + pathPart;
-    }
-    function compileSiteRule(pattern) {
-      if (ruleReCache.hasOwnProperty(pattern)) return ruleReCache[pattern];
-      var re = false;
-      try {
-        var s = normalizeRuleKey(pattern);
-        if (s) {
-          var slash = s.indexOf("/");
-          var hostPart = slash === -1 ? s : s.slice(0, slash);
-          var pathPart = slash === -1 ? "" : s.slice(slash);
-          var hostSrc;
-          if (hostPart.indexOf("*.") === 0) {
-            hostSrc = "(?:[^/]+\\.)?" + escapeRuleHost(hostPart.slice(2));
-          } else if (hostPart.indexOf("www.") === 0) {
-            hostSrc = escapeRuleHost(hostPart);
-          } else {
-            hostSrc = "(?:www\\.)?" + escapeRuleHost(hostPart);
-          }
-          var pathSrc;
-          if (!pathPart) {
-            pathSrc = "(?:/.*)?";
-          } else if (pathPart.charAt(pathPart.length - 1) === "/") {
-            pathSrc = escapeRulePath(pathPart.replace(/\/+$/, "")) + "(?:/.*)?";
-          } else {
-            pathSrc = escapeRulePath(pathPart) + "/?";
-          }
-          re = new RegExp("^" + hostSrc + pathSrc + "$");
-        }
-      } catch (e) {
-        re = false;
-      }
-      ruleReCache[pattern] = re;
-      return re;
-    }
-    function ruleScore(p) {
-      var wild = (p.match(/\*/g) || []).length;
-      var hasPath = p.indexOf("/") !== -1;
-      var hostExact = p.split("/")[0].indexOf("*") === -1;
-      return (hostExact ? 1e5 : 0) + (hasPath ? 1e4 : 0) + (1e3 - wild * 10) + Math.min(p.length, 500);
-    }
-    var ruleOrder = null;
-    function invalidateRuleOrder() {
-      ruleOrder = null;
-    }
-    function sortedRuleKeys() {
-      if (ruleOrder) return ruleOrder;
-      var keys = Object.keys(siteRules);
-      var scored = [];
-      for (var i = 0; i < keys.length; i++) {
-        scored.push({ p: keys[i], s: ruleScore(keys[i]), i });
-      }
-      scored.sort(function(a, b) {
-        return b.s - a.s || a.i - b.i;
+  var import_rules3 = __toESM(require_rules());
+  var import_schema2 = __toESM(require_schema());
+  var import_decision3 = __toESM(require_decision());
+  var import_gate2 = __toESM(require_gate());
+
+  // src/runtime/click.js
+  var import_gate = __toESM(require_gate());
+  var import_decision = __toESM(require_decision());
+
+  // src/platform/tabs.js
+  function dispatchAnchor(url, background) {
+    var a = document.createElement("a");
+    a.href = url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.setAttribute("data-loc-self", "1");
+    document.body.appendChild(a);
+    var ev;
+    try {
+      ev = new MouseEvent("click", {
+        view: window,
+        bubbles: true,
+        cancelable: true,
+        ctrlKey: !!background,
+        metaKey: !!background
       });
-      ruleOrder = [];
-      for (var j = 0; j < scored.length; j++) ruleOrder.push(scored[j].p);
-      return ruleOrder;
+    } catch (e) {
+      ev = document.createEvent("MouseEvents");
+      ev.initMouseEvent(
+        "click",
+        true,
+        true,
+        window,
+        0,
+        0,
+        0,
+        0,
+        0,
+        !!background,
+        false,
+        false,
+        false,
+        0,
+        null
+      );
     }
-    function matchSiteRule() {
-      var host = currentHostname();
-      if (!host) return null;
-      var target = host + currentPathname();
-      var keys = sortedRuleKeys();
-      for (var i = 0; i < keys.length; i++) {
-        var re = compileSiteRule(keys[i]);
-        if (!re) continue;
+    a.dispatchEvent(ev);
+    if (a.parentNode) a.parentNode.removeChild(a);
+  }
+  function openTab(url, active2) {
+    if (typeof GM_openInTab === "function") {
+      try {
+        GM_openInTab(url, {
+          active: active2,
+          setParent: true,
+          noopener: true,
+          insert: true
+        });
+        return;
+      } catch (e) {
+      }
+    }
+    if (active2) {
+      var w = null;
+      try {
+        w = window.open(url, "_blank");
+      } catch (e) {
+      }
+      if (w) {
         try {
-          if (re.test(target)) {
-            return { pattern: keys[i], mode: siteRules[keys[i]] };
-          }
+          w.opener = null;
         } catch (e) {
         }
+      } else {
+        dispatchAnchor(url, false);
+      }
+    } else {
+      dispatchAnchor(url, true);
+    }
+  }
+
+  // src/runtime/challenge.js
+  var challengeMode = false;
+  var listeners = [];
+  var presenceTimer = null;
+  var bootWatchTimer = null;
+  function isCloudflareChallenge() {
+    try {
+      var d = document;
+      if (typeof window._cf_chl_opt !== "undefined") return true;
+      if (d.getElementById("challenge-stage") || d.getElementById("challenge-running") || d.getElementById("challenge-error-text")) return true;
+      if (d.getElementById("challenge-form") || d.getElementById("cf-please-wait") || d.getElementById("cf-challenge-running")) return true;
+      var wrap = d.getElementById("cf-wrapper");
+      if (wrap && wrap.querySelector("#cf-content,.cf-turnstile,#turnstile-wrapper")) return true;
+      var scripts = d.getElementsByTagName("script");
+      for (var i = 0; i < scripts.length; i++) {
+        var src = scripts[i].src || "";
+        if (src.indexOf("/cdn-cgi/challenge-platform/") !== -1 && src.indexOf("orchestrate") !== -1) return true;
+      }
+    } catch (e) {
+    }
+    return false;
+  }
+  function isCloudflareOwnFrame() {
+    try {
+      var host = (location.hostname || "").toLowerCase();
+      var path = location.pathname || "";
+      if (host === "challenges.cloudflare.com" || /\.challenges\.cloudflare\.com$/.test(host)) return true;
+      if (path.indexOf("/cdn-cgi/challenge-platform/") !== -1) return true;
+      if (/\.cloudflare\.com$/.test(host) && path.indexOf("/cdn-cgi/") !== -1) return true;
+    } catch (e) {
+    }
+    return false;
+  }
+  function isActive() {
+    return challengeMode;
+  }
+  function onChange(fn) {
+    listeners.push(fn);
+  }
+  function setMode(on) {
+    if (on === challengeMode) return;
+    challengeMode = on;
+    try {
+      document.documentElement.classList.toggle("loc-challenge", on);
+    } catch (e) {
+    }
+    for (var i = 0; i < listeners.length; i++) {
+      try {
+        listeners[i](on);
+      } catch (e2) {
+      }
+    }
+  }
+  function startPresenceWatch() {
+    if (window.top !== window.self || presenceTimer) return;
+    var startedAt = Date.now();
+    function tick() {
+      var isCf = isCloudflareChallenge();
+      if (isCf && !challengeMode) setMode(true);
+      else if (!isCf && challengeMode) setMode(false);
+      var delay = challengeMode || Date.now() - startedAt < 15e3 ? 1e3 : 3e3;
+      presenceTimer = setTimeout(tick, delay);
+    }
+    presenceTimer = setTimeout(tick, 1e3);
+  }
+  function watchThenBoot(onReady) {
+    if (bootWatchTimer) return;
+    var startedAt = Date.now();
+    bootWatchTimer = setInterval(function() {
+      if (!isCloudflareChallenge()) {
+        clearInterval(bootWatchTimer);
+        bootWatchTimer = null;
+        if (document.body) onReady();
+        return;
+      }
+      if (Date.now() - startedAt > 10 * 60 * 1e3) {
+        clearInterval(bootWatchTimer);
+        bootWatchTimer = null;
+      }
+    }, 500);
+  }
+
+  // src/runtime/thirdparty.js
+  var ADAPTERS = [
+    {
+      name: "comic-looms",
+      label: "漫画织机",
+      detect: function() {
+        try {
+          return !!document.getElementById("ehvp-base");
+        } catch (e) {
+          return false;
+        }
+      }
+    }
+  ];
+  function status() {
+    for (var i = 0; i < ADAPTERS.length; i++) {
+      try {
+        if (ADAPTERS[i].detect()) {
+          return { active: true, name: ADAPTERS[i].name, label: ADAPTERS[i].label };
+        }
+      } catch (e) {
+      }
+    }
+    return { active: false, name: "", label: "" };
+  }
+  function active() {
+    return status().active;
+  }
+
+  // src/platform/env.js
+  function snapshot(ctx2) {
+    return {
+      iframe: false,
+      challenge: isActive(),
+      thirdParty: status(),
+      siteDisabled: ctx2.isSiteDisabled()
+    };
+  }
+
+  // src/runtime/click.js
+  var SPECIAL_PROTOCOL_RE = /^(javascript|mailto|tel|sms|data|about|blob|view-source|chrome|chrome-extension|moz-extension|ms-browser-extension|file):/i;
+  var PANEL_ID = "loc-panel";
+  var FAB_ID = "loc-fab";
+  var RULES_ID = "loc-rules";
+  var recent = [];
+  function getRecent() {
+    return recent.slice();
+  }
+  function record(entry) {
+    recent.push(entry);
+    if (recent.length > 10) recent.shift();
+  }
+  function findAnchor(path, target) {
+    if (path) {
+      for (var i = 0; i < path.length; i++) {
+        var n = path[i];
+        if (n.nodeType === 1 && n.tagName && n.tagName.toLowerCase() === "a") return n;
       }
       return null;
     }
-    function resolveMode() {
-      var host = currentHostname();
-      if (host && scopeEnabled(host)) {
-        return scopeState.mode[host];
-      }
-      var hit = matchSiteRule();
-      if (hit) return hit.mode;
-      return modeSyncActive ? currentMode : loadMode();
-    }
-    function setSiteRule(pattern, mode) {
-      var p = normalizeRuleKey(pattern);
-      if (!p || !compileSiteRule(p)) return false;
-      var keys = Object.keys(siteRules);
-      if (!siteRules.hasOwnProperty(p) && keys.length >= SITE_RULE_MAX) {
-        delete siteRules[keys[0]];
-      }
-      siteRules[p] = normalizeMode(mode);
-      invalidateRuleOrder();
-      saveSiteRules();
-      refreshSiteScope();
-      return true;
-    }
-    function removeSiteRule(pattern) {
-      var p = normalizeRuleKey(pattern);
-      if (!siteRules.hasOwnProperty(p)) return false;
-      delete siteRules[p];
-      invalidateRuleOrder();
-      saveSiteRules();
-      refreshSiteScope();
-      return true;
-    }
-    function clearSiteRules() {
-      var had = Object.keys(siteRules).length > 0;
-      siteRules = {};
-      invalidateRuleOrder();
-      saveSiteRules();
-      if (had) refreshSiteScope();
-    }
-    function enableModeSync() {
-      if (typeof GM_addValueChangeListener !== "function") return false;
-      try {
-        GM_addValueChangeListener(KEY_MODE, function(name, oldV, newV) {
-          currentMode = normalizeMode(newV);
-          refreshActiveButtons();
-        });
-        GM_addValueChangeListener(KEY_SITE, function() {
-          siteRules = loadSiteRules();
-          invalidateRuleOrder();
-          refreshSiteScope();
-          refreshActiveButtons();
-        });
-        GM_addValueChangeListener(KEY_SITE_SCOPE, function() {
-          scopeState = loadScopeState();
-          refreshSiteScope();
-        });
-        return true;
-      } catch (e) {
-        return false;
-      }
-    }
-    var modeSyncActive = false;
-    currentMode = loadMode();
-    var currentIcon = parseInt(storage.get(KEY_ICON, 0), 10);
-    if (!(currentIcon >= 0 && currentIcon < ICON_SKINS.length)) currentIcon = 0;
-    var openRaw = storage.get(KEY_OPEN, null);
-    if (openRaw === null) openRaw = storage.get("loc_pinned", 0);
-    popoverOpen = parseInt(openRaw, 10) === 1;
-    var bgAlpha = parseFloat(storage.get(KEY_OPACITY, 1));
-    if (!(bgAlpha >= 0.2 && bgAlpha <= 1)) bgAlpha = 1;
-    var savedFabSize = parseInt(storage.get(KEY_FABSIZE, FAB_SIZE), 10);
-    if (!(savedFabSize >= FAB_MIN && savedFabSize <= FAB_MAX)) savedFabSize = FAB_SIZE;
-    var linkifyEnabled = parseInt(storage.get(KEY_LINKIFY, 0), 10) === 1;
-    var hotkeyOn = parseInt(storage.get(KEY_HOTKEY, 1), 10) === 1;
-    var altReverse = parseInt(storage.get(KEY_ALTREV, 0), 10) === 1;
-    var midMode = parseInt(storage.get(KEY_MID, 0), 10);
-    if (!(midMode >= 0 && midMode <= 2)) midMode = 0;
-    var MODE_LABELS = ["无", "新窗并切换", "新窗不切换"];
-    var QUICK_LABELS = ["无", "前台", "后台"];
-    var MID_LABELS = ["尊重浏览器", "强制后台新窗", "强制前台新窗"];
-    var superDragOn = parseInt(storage.get(KEY_SD, 0), 10) === 1;
-    var sdOffSites = loadSdOffSites();
-    var COMIC_LOOMS_BASE_ID = "ehvp-base";
-    var COMIC_LOOMS_GRACE_MS = 1200;
-    var COMIC_LOOMS_WORK_URLS = [
-      /(18|jm)comic.*?\/album\/\d+/,
-      // 禁漫
-      /jm18c-.*?\/album\/\d+/,
-      /comic18j-codi.net\/album\/\d+/,
-      /3hentai.net\/d\/\d+$/,
-      // 3Hentai
-      /akuma.moe\/g\/\w+\/?$/,
-      // Akuma.moe
-      /arca.live\/b\/\w*\/\d+/,
-      // Arcalive
-      /artstation.com\/[-\w]+(\/albums\/\d+)?$/,
-      // Art Station
-      /asmhentai.com\/g\/\d+\/?$/,
-      // AsmHentai
-      /colamanga.com\/manga-\w*\/?$/,
-      // colamanga
-      /e621.net\/((posts|favorites)(?!\/)|$)/,
-      // e621
-      /rule34.xxx\/index.php\?page=(post&s=list|favorites&s=view)/,
-      // rule34
-      /rule34.us\/index.php\?r=posts\/index/,
-      // rule34.US
-      /rule34.us\/index.php\?r=favorites\/view/,
-      /gelbooru.com\/index.php\?page=post&s=list/,
-      // gelbooru
-      /danbooru.donmai.us\/(posts(?!\/)|$)/,
-      // danbooru
-      /booru.allthefallen.moe\/(posts(?!\/)|$)/,
-      // AllTheFallen
-      /douban.com\/people\/[^\/]+\/photos/,
-      // 豆瓣相册
-      /eahentai.com\/a\/\d+\/?$/,
-      // eahentai
-      /e[-x]hentai(.*)?.(org|onion)\/g\/\w+/,
-      // e-hentai
-      /github.com\/MapoMagpie\/comic-looms$/,
-      // Github 项目页
-      /hanime1.me\/comic\/\d+\/?$/,
-      // hanime1.me
-      /hdoujin.org\/g\/\d+\/\w+$/,
-      // hdoujin
-      /hentainexus.com\/view\/\d+/,
-      // hentainexus
-      /hentaizap.com\/gallery\/\w+\/?/,
-      // HentaiZap
-      /hitomi.la\/(?!reader)\w+\/.*\d+\.html/,
-      // hitomi
-      /imhentai.xxx\/gallery\/\d+\//,
-      // im-hentai
-      /instagram.com\/(?!(home|explore|direct|reels|stories))\w+/,
-      // Instagram
-      /jandan.net\/(pic|ooxx|top)/,
-      // 煎蛋网
-      /komiic.com\/comic\/\d+\/?$/,
-      // komiic.com
-      /konachan.com\/post(?!\/show\/.*)/,
-      // konachan
-      /kone\.gg\/s\/[\w-]+\/[\w-]+/,
-      // Kone
-      /kuaikanmanhua.com\/web\/topic\/\d+\//,
-      // 快看漫画
-      /(mangacopy|copymanga|copy4000).*?\/comic\/[^\/]*\/?$/,
-      // 拷贝漫画
-      /mangadex.org\/title\/[^\/]+\//,
-      // MangaDex
-      /manhuagui.com\/comic\/\d+\/?$/,
-      // 漫画柜
-      /mh160mh.com\/kanmanhua\/\w+\/$/,
-      // 漫画160
-      /.*:41021/,
-      // Mini Serve
-      /mycomic.com\/(\w+\/)?comics\/\d+(#.*)?$/,
-      // My Comic
-      /nhentai.net\/g\/\d+\/?$/,
-      // nhentai
-      /nhentai.xxx\/g\/\d+\/?$/,
-      // nhentai.xxx
-      /(niyaniya.moe|shupogaki.moe|hoshino.one)\/(g|reader)\/\d+\/\w+/,
-      // niyaniya.moe
-      /pawchive.pw\/\w+\/user\/\w+(\/post\/\w+)?(\?\w=.*)?$/,
-      // pawchive
-      /pinterest\.[^/]+\/?([?#].*)?$/,
-      // Pinterest
-      /pinterest\.[^/]+\/search\/pins\/.*[?&]q=/,
-      /pinterest\.[^/]+\/pin\/\d+/,
-      /pixiv.net\/(\w*\/|illustration)?(artworks\/.*|users\/.*|$)/,
-      // Pixiv
-      /rokuhentai.com\/\w+$/,
-      // rokuhentai
-      /se8.us\/index.php\/comic\/[^/]*$/,
-      // 韩漫库
-      /seqingman.com\/series\/[^/]*$/,
-      // 色情漫
-      /steamcommunity.com\/id\/[^/]+\/screenshots.*/,
-      // Steam Screenshots
-      /(\/x|twitter).com\/(?!(explore|notifications|messages|jobs|lists)$|i\/(?!list)|search\?)\w+/,
-      // Twitter | X
-      /(wnacg.(com|ru)|wn\d{2}.(cc|ru))\/photos-(index|slide)/,
-      // 绅士漫画
-      /yabai.si\/g\/\w+\/?$/,
-      // Yabai.si
-      /yande.re\/post(?!\/show\/.*)/,
-      // yande.re
-      /ykmh.net\/manhua\/\w+\/?$/
-      // 优酷漫画
-    ];
-    var comicLoomsCheckedUrl = null;
-    var comicLoomsUrlMatched = false;
-    var bootAt = 0;
-    function isComicLoomsActive() {
-      try {
-        if (document.getElementById(COMIC_LOOMS_BASE_ID)) return true;
-      } catch (e) {
-      }
-      if (window.top !== window.self) return false;
-      if (!bootAt || Date.now() - bootAt > COMIC_LOOMS_GRACE_MS) return false;
-      var url = location.href;
-      if (url !== comicLoomsCheckedUrl) {
-        comicLoomsCheckedUrl = url;
-        comicLoomsUrlMatched = false;
-        for (var i = 0; i < COMIC_LOOMS_WORK_URLS.length; i++) {
-          try {
-            if (COMIC_LOOMS_WORK_URLS[i].test(url)) {
-              comicLoomsUrlMatched = true;
-              break;
-            }
-          } catch (e) {
-          }
-        }
-      }
-      return comicLoomsUrlMatched;
-    }
-    var SPECIAL_PROTOCOL_RE = /^(javascript|mailto|tel|sms|data|about|blob|view-source|chrome|chrome-extension|moz-extension|ms-browser-extension|file):/i;
-    function findAnchor(path, target) {
-      if (path) {
-        for (var i = 0; i < path.length; i++) {
-          var n = path[i];
-          if (n.nodeType === 1 && n.tagName && n.tagName.toLowerCase() === "a") return n;
-        }
-        return null;
-      }
-      return target && target.closest ? target.closest("a") : null;
-    }
-    function getAnchorUrl(a) {
-      var raw = a.getAttribute("href");
-      if (raw === null || raw === "") return "";
-      if (typeof a.href === "string") return a.href;
-      if (a.href && typeof a.href.baseVal === "string") return a.href.baseVal;
-      return raw;
-    }
-    function shouldSkip(a, url) {
+    return target && target.closest ? target.closest("a") : null;
+  }
+  function getAnchorUrl(a) {
+    var raw = a.getAttribute("href");
+    if (raw === null || raw === "") return "";
+    if (typeof a.href === "string") return a.href;
+    if (a.href && typeof a.href.baseVal === "string") return a.href.baseVal;
+    return raw;
+  }
+  function modifierOf(e) {
+    if (e.ctrlKey) return "ctrl";
+    if (e.metaKey) return "meta";
+    if (e.shiftKey) return "shift";
+    if (e.altKey) return "alt";
+    return "";
+  }
+  function onClick(ctx2, e) {
+    try {
+      if (e.button !== 0) return;
+      if (e.defaultPrevented) return;
+      var path = typeof e.composedPath === "function" ? e.composedPath() : null;
+      var a = findAnchor(path, e.target);
+      if (!a) return;
       var rawAttr = a.getAttribute("href");
-      if (rawAttr === null) return true;
-      if (rawAttr === "" || rawAttr.replace(/\s/g, "") === "" || rawAttr.charAt(0) === "#") return true;
-      if (SPECIAL_PROTOCOL_RE.test(url)) return true;
-      if (a.hasAttribute && a.hasAttribute("download")) return true;
-      return false;
-    }
-    function handleLinkClick(e) {
+      var url = getAnchorUrl(a);
+      var selfAnchor = !!(a.hasAttribute && a.hasAttribute("data-loc-self")) || !!(a.closest && a.closest("#" + PANEL_ID + ",#" + FAB_ID + ",#" + RULES_ID));
+      var special = rawAttr === null || rawAttr === "" || rawAttr.replace(/\s/g, "") === "" || rawAttr.charAt(0) === "#" || !url || SPECIAL_PROTOCOL_RE.test(url) || !!(a.hasAttribute && a.hasAttribute("download"));
+      var g = import_gate.default.evaluateGate(
+        { modifier: modifierOf(e), specialProtocol: special, selfAnchor },
+        snapshot(ctx2)
+      );
+      if (!g.allow) {
+        if (!selfAnchor) {
+          record({ t: Date.now(), url: url || "", mode: null, source: "", ruleKey: null, result: "blocked", reason: g.reason });
+        }
+        return;
+      }
+      var dec = import_decision.default.resolveMode(ctx2.host(), ctx2.path(), ctx2.cfg);
+      if (dec.mode === 0) {
+        record({ t: Date.now(), url, mode: 0, source: dec.source, ruleKey: dec.ruleKey, result: "ignored", reason: "" });
+        return;
+      }
+      e.preventDefault();
+      e.stopPropagation();
+      record({ t: Date.now(), url, mode: dec.mode, source: dec.source, ruleKey: dec.ruleKey, result: "opened", reason: "" });
+      openTab(url, dec.mode === 1);
+    } catch (err) {
       try {
-        if (challengeMode) return;
-        if (sdSuppressClick) {
-          sdSuppressClick = false;
-          e.preventDefault();
-          e.stopPropagation();
-          return;
-        }
-        var isMid = e.button === 1;
-        if (!isMid && e.button !== 0) return;
-        if (e.defaultPrevented) return;
-        if (isComicLoomsActive()) return;
-        var path = typeof e.composedPath === "function" ? e.composedPath() : null;
-        var a = findAnchor(path, e.target);
-        if (!a) return;
-        if (a.hasAttribute && a.hasAttribute("data-loc-self")) return;
-        if (a.closest && a.closest("#" + PANEL_ID + ",#" + FAB_ID + ",#" + RULES_ID)) return;
-        var url = getAnchorUrl(a);
-        if (!url || shouldSkip(a, url)) return;
-        if (isMid) {
-          if (midMode === 0) return;
-          e.preventDefault();
-          e.stopPropagation();
-          openLink(url, midMode === 2);
-          return;
-        }
-        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
-        if (e.altKey && !altReverse) return;
-        var mode = resolveMode();
-        if (e.altKey && altReverse) {
-          e.preventDefault();
-          e.stopPropagation();
-          if (mode === 1) openSamePage(url);
-          else openLink(url, true);
-          return;
-        }
-        if (mode === 0) return;
-        e.preventDefault();
-        e.stopPropagation();
-        openLink(url, mode === 1);
-      } catch (err) {
-        try {
-          console.warn("[链接打开方式控制器] 点击处理异常:", err);
-        } catch (x) {
-        }
+        console.warn("[链接打开方式控制器] 点击处理异常:", err);
+      } catch (x) {
       }
     }
-    function openLink(url, active) {
-      if (typeof GM_openInTab === "function") {
-        try {
-          GM_openInTab(url, {
-            active,
-            setParent: true,
-            noopener: true,
-            insert: true
-          });
-          return;
-        } catch (e) {
+  }
+  function init(ctx2) {
+    document.addEventListener("click", function(e) {
+      onClick(ctx2, e);
+    }, true);
+  }
+
+  // src/runtime/linkify.js
+  var LINKIFY_SKIP_TAGS = {
+    SCRIPT: 1,
+    STYLE: 1,
+    TEXTAREA: 1,
+    INPUT: 1,
+    SELECT: 1,
+    OPTION: 1,
+    NOSCRIPT: 1,
+    A: 1,
+    BUTTON: 1,
+    TITLE: 1,
+    SVG: 1
+  };
+  var LINKIFY_TRAIL = ".,!?;:，。、！？；：…";
+  var LINKIFY_PAIRS = { ")": "(", "]": "[", "}": "{", "）": "（", "】": "【", "」": "「", "』": "「" };
+  var LINKIFY_MAX_NODES = 400;
+  var LINKIFY_MAX_ROOTS = 30;
+  var PANEL_ID2 = "loc-panel";
+  var FAB_ID2 = "loc-fab";
+  var observer = null;
+  var pending = [];
+  var rafScheduled = false;
+  var guard = false;
+  var seen = null;
+  try {
+    seen = /* @__PURE__ */ new WeakSet();
+  } catch (e) {
+    seen = null;
+  }
+  function createRe() {
+    return /https?:\/\/[^\s<>"']+/gi;
+  }
+  function trimUrl(raw) {
+    var end = raw.length;
+    while (end > 0) {
+      var ch = raw.charAt(end - 1);
+      if (LINKIFY_TRAIL.indexOf(ch) !== -1) {
+        end--;
+        continue;
+      }
+      var opener = LINKIFY_PAIRS[ch];
+      if (opener) {
+        var openCount = 0, closeCount = 0;
+        for (var k = 0; k < end; k++) {
+          if (raw.charAt(k) === opener) openCount++;
+          if (raw.charAt(k) === ch) closeCount++;
+        }
+        if (closeCount > openCount) {
+          end--;
+          continue;
         }
       }
-      if (active) {
-        var w = null;
-        try {
-          w = window.open(url, "_blank");
-        } catch (e) {
-        }
-        if (w) {
-          try {
-            w.opener = null;
-          } catch (e) {
-          }
-        } else {
-          dispatchAnchor(url, false);
-        }
-      } else {
-        dispatchAnchor(url, true);
-      }
+      break;
     }
-    function openSamePage(url) {
-      try {
-        location.assign(url);
-      } catch (e) {
-        try {
-          location.href = url;
-        } catch (x) {
-        }
+    return raw.slice(0, end);
+  }
+  function isEditable(el) {
+    while (el) {
+      if (el.isContentEditable === true) return true;
+      if (el.getAttribute) {
+        var ce = el.getAttribute("contenteditable");
+        if (ce === "" || ce === "true") return true;
       }
+      el = el.parentElement;
     }
-    function dispatchAnchor(url, background) {
+    return false;
+  }
+  function linkifyTextNode(node) {
+    if (seen && seen.has(node)) return;
+    var text = node.nodeValue;
+    var re = createRe();
+    var match, last = 0, frag = null, changed = false;
+    while (match = re.exec(text)) {
+      var rawUrl = match[0];
+      var url = trimUrl(rawUrl);
+      if (url.length < 10) continue;
+      var endIdx = match.index + url.length;
+      if (!frag) frag = document.createDocumentFragment();
+      if (match.index > last) {
+        frag.appendChild(document.createTextNode(text.slice(last, match.index)));
+      }
       var a = document.createElement("a");
       a.href = url;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.setAttribute("data-loc-self", "1");
-      document.body.appendChild(a);
-      var ev;
-      try {
-        ev = new MouseEvent("click", {
-          view: window,
-          bubbles: true,
-          cancelable: true,
-          ctrlKey: !!background,
-          metaKey: !!background
-        });
-      } catch (e) {
-        ev = document.createEvent("MouseEvents");
-        ev.initMouseEvent(
-          "click",
-          true,
-          true,
-          window,
-          0,
-          0,
-          0,
-          0,
-          0,
-          !!background,
-          false,
-          false,
-          false,
-          0,
-          null
-        );
-      }
-      a.dispatchEvent(ev);
-      if (a.parentNode) a.parentNode.removeChild(a);
+      a.className = "loc-linkified";
+      a.textContent = url;
+      frag.appendChild(a);
+      last = endIdx;
+      changed = true;
     }
-    function injectStyles() {
-      if (document.getElementById(STYLE_ID)) return;
-      var css = "#" + PANEL_ID + "{position:fixed;width:" + PANEL_W + 'px;left:0;top:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#333;background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid rgba(0,0,0,.09);border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.20),0 1px 4px rgba(0,0,0,.10);max-height:calc(100vh - 16px);overflow-x:hidden;overflow-y:auto;-webkit-user-select:none;user-select:none;box-sizing:border-box;transform-origin:bottom right;opacity:0;transform:scale(.9);visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .2s cubic-bezier(.2,.9,.3,1.2),visibility 0s linear .2s;}#' + PANEL_ID + ".loc-open{opacity:1;transform:scale(1);visibility:visible;pointer-events:auto;transition:opacity .18s ease,transform .22s cubic-bezier(.2,.9,.3,1.2),visibility 0s;}#" + PANEL_ID + " .loc-title{padding:5px 10px;font-size:11px;font-weight:normal;color:#80868b;background:linear-gradient(rgba(255,255,255,var(--loc-alpha,1)),rgba(241,243,245,var(--loc-alpha,1)));border-bottom:1px solid rgba(0,0,0,.06);}#" + PANEL_ID + " .loc-btns{display:flex;flex-direction:row;gap:6px;padding:7px;}#" + PANEL_ID + " .loc-btns button{flex:1 1 0;min-width:0;height:40px;margin:0;padding:0;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font:inherit;font-size:11px;line-height:1.25;white-space:pre-line;color:#80868b;text-align:center;background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid #dadce0;border-radius:6px;cursor:pointer;-webkit-appearance:none;appearance:none;transition:background-color .12s ease,border-color .12s ease,color .12s ease,transform .08s ease,box-shadow .12s ease;}#" + PANEL_ID + " .loc-btns button:hover{border-color:#5a95ff;color:#2563eb;background:#f4f8ff;}#" + PANEL_ID + " .loc-btns button:active{transform:scale(.95);}#" + PANEL_ID + " .loc-btns button.loc-active,#" + PANEL_ID + " .loc-btns button.loc-active:hover{color:#fff;background:linear-gradient(#5b96ff,#3b7bf0);border-color:#3b7bf0;box-shadow:0 1px 3px rgba(59,123,240,.45);}#" + FAB_ID + "{position:fixed;right:16px;bottom:16px;width:" + FAB_SIZE + "px;height:" + FAB_SIZE + "px;padding:0;margin:0;display:flex;align-items:center;justify-content:center;background:transparent;border:none;cursor:grab;touch-action:none;-webkit-appearance:none;appearance:none;transition:transform .15s ease;}#" + FAB_ID + " img{width:100%;height:100%;display:block;object-fit:contain;filter:drop-shadow(0 3px 5px rgba(0,0,0,.35));-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none;transition:filter .15s ease;}#" + FAB_ID + ":hover{transform:scale(1.1);}#" + FAB_ID + ":hover img{filter:drop-shadow(0 6px 9px rgba(0,0,0,.4));}#" + FAB_ID + ":active{transform:scale(.9);}#" + FAB_ID + ".loc-grabbing,#" + FAB_ID + ".loc-grabbing:hover,#" + FAB_ID + ".loc-grabbing:active{cursor:grabbing;transform:none;transition:none;}#" + FAB_ID + ".loc-grabbing img,#" + FAB_ID + ".loc-grabbing:hover img{transition:none;}#" + FAB_ID + ".loc-on img{filter:drop-shadow(0 0 5px rgba(91,150,255,.95))drop-shadow(0 0 2px rgba(59,123,240,.9))drop-shadow(0 3px 5px rgba(0,0,0,.35));}#" + PANEL_ID + " .loc-skins{border-top:1px solid rgba(0,0,0,.08);padding:5px 7px 7px;}#" + PANEL_ID + " .loc-skins-label{font-size:11px;color:#80868b;padding:0 2px 4px;}#" + PANEL_ID + " .loc-skins-row{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;max-height:164px;overflow-y:auto;}#" + PANEL_ID + " .loc-skin{width:36px;height:36px;padding:2px;margin:0;border:1px solid #dadce0;border-radius:8px;background:rgba(255,255,255,var(--loc-alpha,1));cursor:pointer;-webkit-appearance:none;appearance:none;display:flex;align-items:center;justify-content:center;transition:border-color .12s ease,box-shadow .12s ease,transform .08s ease;}#" + PANEL_ID + " .loc-skin img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;-webkit-user-drag:none;}#" + PANEL_ID + " .loc-skin:hover{border-color:#5a95ff;}#" + PANEL_ID + " .loc-skin:active{transform:scale(.92);}#" + PANEL_ID + " .loc-skin.loc-skin-on{border-color:#3b7bf0;box-shadow:0 0 0 2px rgba(59,123,240,.3);}#" + PANEL_ID + " .loc-opacity{display:flex;align-items:center;gap:6px;padding-top:7px;}#" + PANEL_ID + " .loc-opacity-label{display:flex;align-items:center;justify-content:flex-start;gap:3px;width:52px;flex-shrink:0;font-size:11px;color:#80868b;white-space:nowrap;}#" + PANEL_ID + " .loc-opacity-range{flex:1;min-width:0;margin:0;height:14px;cursor:pointer;accent-color:#3b7bf0;}#" + PANEL_ID + " .loc-size-value{color:#80868b;}#" + PANEL_ID + ".loc-skins-top .loc-skins{border-top:none;border-bottom:1px solid rgba(0,0,0,.08);padding:7px;}#" + PANEL_ID + " .loc-linkify{display:flex;align-items:center;gap:6px;padding-top:7px;}#" + PANEL_ID + " .loc-linkify-label{font-size:11px;color:#80868b;white-space:nowrap;}#" + PANEL_ID + " .loc-switch{position:relative;margin-left:auto;width:34px;height:18px;padding:0;border:1px solid #dadce0;border-radius:10px;background:#e8eaed;cursor:pointer;flex-shrink:0;-webkit-appearance:none;appearance:none;transition:background-color .15s ease,border-color .15s ease;}#" + PANEL_ID + " .loc-switch span{position:absolute;top:1px;left:1px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:left .15s ease;}#" + PANEL_ID + " .loc-switch.loc-switch-on{background:#3b7bf0;border-color:#3b7bf0;}#" + PANEL_ID + " .loc-switch.loc-switch-on span{left:17px;}#" + PANEL_ID + " .loc-quick{display:flex;align-items:center;gap:6px;padding-top:7px;}#" + PANEL_ID + " .loc-quick-label{flex:0 0 auto;font-size:11px;color:#80868b;white-space:nowrap;}#" + PANEL_ID + " .loc-quick-btn{flex:1 1 0;min-width:0;height:24px;margin:0;padding:0;font:inherit;font-size:11px;line-height:22px;white-space:nowrap;color:#5f6368;background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid #dadce0;border-radius:6px;cursor:pointer;-webkit-appearance:none;appearance:none;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}#" + PANEL_ID + " .loc-quick-btn:hover{border-color:#5a95ff;color:#2563eb;background:#f4f8ff;}#" + PANEL_ID + " .loc-quick-btn:active{transform:scale(.95);}#" + PANEL_ID + " .loc-quick-btn.loc-quick-on,#" + PANEL_ID + " .loc-quick-btn.loc-quick-on:hover{color:#fff;background:#3b7bf0;border-color:#3b7bf0;}#" + PANEL_ID + " .loc-tools{display:flex;align-items:center;gap:6px;margin-top:8px;padding-top:8px;border-top:1px solid rgba(0,0,0,.06);}#" + PANEL_ID + " .loc-mini{flex:1 1 0;min-width:0;margin:0;padding:0 4px;height:24px;font:inherit;font-size:11px;line-height:22px;white-space:nowrap;color:#5f6368;background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid #dadce0;border-radius:6px;cursor:pointer;-webkit-appearance:none;appearance:none;overflow:hidden;text-overflow:ellipsis;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}#" + PANEL_ID + " .loc-mini:hover{border-color:#5a95ff;color:#2563eb;background:#f4f8ff;}#" + PANEL_ID + " .loc-mini:active{transform:scale(.96);}#" + RULES_ID + '{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:300px;max-width:calc(100vw - 24px);max-height:calc(100vh - 60px);box-sizing:border-box;padding:10px;display:flex;flex-direction:column;gap:8px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:12px;color:#333;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.28);z-index:2147483647;}#' + RULES_ID + " .loc-m-title{font-size:12px;font-weight:normal;color:#202124;}#" + RULES_ID + " .loc-m-hint{font-size:11px;color:#80868b;line-height:1.6;}#" + RULES_ID + " .loc-m-list{flex:1 1 auto;overflow-y:auto;max-height:210px;border:1px solid rgba(0,0,0,.07);border-radius:8px;background:#fafbfc;}#" + RULES_ID + " .loc-m-empty{padding:14px 8px;text-align:center;color:#9aa0a6;font-size:11px;}#" + RULES_ID + " .loc-m-item{display:flex;align-items:center;gap:6px;padding:6px 8px;border-bottom:1px solid rgba(0,0,0,.05);}#" + RULES_ID + " .loc-m-item:last-child{border-bottom:none;}#" + RULES_ID + " .loc-m-pat{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:monospace;font-size:11px;color:#3c4043;}#" + RULES_ID + " .loc-m-mode{flex:0 0 auto;font-size:10px;color:#1a56db;background:#e8f0fe;border-radius:4px;padding:1px 5px;white-space:nowrap;}#" + RULES_ID + " .loc-m-del{flex:0 0 auto;width:20px;height:20px;padding:0;margin:0;border:1px solid #dadce0;border-radius:4px;background:#fff;color:#5f6368;font-size:12px;line-height:1;cursor:pointer;}#" + RULES_ID + " .loc-m-del:hover{border-color:#e8710a;color:#e8710a;}#" + RULES_ID + " .loc-m-add{display:flex;gap:6px;}#" + RULES_ID + " .loc-m-input{flex:1 1 auto;min-width:0;height:26px;box-sizing:border-box;padding:0 8px;font:inherit;font-size:11px;border:1px solid #dadce0;border-radius:6px;background:#fff;color:#333;}#" + RULES_ID + " .loc-m-input:focus{outline:none;border-color:#3b7bf0;}#" + RULES_ID + " select{height:26px;font:inherit;font-size:11px;border:1px solid #dadce0;border-radius:6px;background:#fff;color:#333;padding:0 4px;}#" + RULES_ID + " textarea{width:100%;box-sizing:border-box;height:150px;resize:vertical;padding:8px;font-family:monospace;font-size:11px;line-height:1.5;border:1px solid #dadce0;border-radius:8px;background:#fafbfc;color:#333;}#" + RULES_ID + " .loc-m-foot{display:flex;gap:6px;justify-content:flex-end;}#" + TOAST_ID + '{position:fixed;left:50%;bottom:36px;transform:translateX(-50%);padding:6px 12px;border-radius:14px;background:rgba(32,33,36,.92);color:#fff;font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;z-index:2147483647;pointer-events:none;opacity:0;transition:opacity .18s ease;}#' + TOAST_ID + ".loc-toast-on{opacity:1;}#" + FAB_ID + "{transition:transform .15s ease,opacity .35s ease;}#" + FAB_ID + ".loc-fab-idle{opacity:.55;}#" + FAB_ID + ".loc-fab-idle:hover,#" + FAB_ID + '.loc-grabbing{opacity:1;}#loc-drag-hint{position:fixed;transform:translate(-50%,0);padding:4px 10px;border-radius:12px;background:rgba(32,33,36,.92);color:#fff;white-space:nowrap;font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;z-index:2147483647;pointer-events:none;opacity:0;transition:opacity .12s ease;}#loc-drag-hint.loc-drag-hint-on{opacity:1;}.loc-challenge #' + FAB_ID + ",.loc-challenge #" + PANEL_ID + ",.loc-challenge #loc-drag-hint,.loc-challenge #" + TOAST_ID + "{display:none !important;}.loc-linkified{color:inherit !important;text-decoration:underline;text-decoration-color:rgba(59,123,240,.5);text-underline-offset:2px;cursor:pointer;word-break:break-all;}#" + PANEL_ID + ".loc-translucent{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}#" + PANEL_ID + ".loc-fs-hidden,#" + FAB_ID + ".loc-fs-hidden{display:none !important;}";
-      var style = document.createElement("style");
-      style.id = STYLE_ID;
-      style.textContent = css;
-      document.head.appendChild(style);
+    if (!changed || !frag) return;
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    if (seen) seen.add(node);
+    var parent = node.parentNode;
+    if (parent) {
+      guard = true;
+      parent.replaceChild(frag, node);
+      guard = false;
     }
-    function buildPanel() {
-      panel = document.createElement("div");
-      panel.id = PANEL_ID;
-      panel.style.zIndex = "2147483647";
-      var title = document.createElement("div");
-      title.className = "loc-title";
-      title.textContent = "链接打开方式";
-      titleEl = title;
-      var btnsWrap = document.createElement("div");
-      btnsWrap.className = "loc-btns";
-      btnsEl = btnsWrap;
-      var options = [
-        { mode: 0, label: "无", desc: "不干预，保持浏览器默认行为" },
-        { mode: 1, label: "新窗\n并切换", desc: "打开新窗并切换到该窗口" },
-        { mode: 2, label: "新窗\n不切换", desc: "后台打开新窗，不切换窗口" }
-      ];
-      for (var i = 0; i < options.length; i++) {
-        (function(opt) {
-          var btn = document.createElement("button");
-          btn.type = "button";
-          btn.setAttribute("data-mode", String(opt.mode));
-          btn.textContent = opt.label;
-          btn.title = opt.desc;
-          btn.addEventListener("click", function() {
-            applyMode(opt.mode);
-          });
-          btnsWrap.appendChild(btn);
-        })(options[i]);
-      }
-      panel.appendChild(title);
-      panel.appendChild(btnsWrap);
-      var skinsWrap = document.createElement("div");
-      skinsWrap.className = "loc-skins";
-      skinsEl = skinsWrap;
-      var skinsLabel = document.createElement("div");
-      skinsLabel.className = "loc-skins-label";
-      skinsLabel.textContent = "图标";
-      var skinsRow = document.createElement("div");
-      skinsRow.className = "loc-skins-row";
-      for (var si = 0; si < ICON_SKINS.length; si++) {
-        (function(idx) {
-          var skinBtn = document.createElement("button");
-          skinBtn.type = "button";
-          skinBtn.className = "loc-skin";
-          skinBtn.setAttribute("data-icon", String(idx));
-          skinBtn.title = ICON_NAMES[idx] || "图标 " + (idx + 1);
-          var skinImg = document.createElement("img");
-          skinImg.src = ICON_SKINS[idx];
-          skinImg.alt = "";
-          skinImg.draggable = false;
-          skinBtn.appendChild(skinImg);
-          skinBtn.addEventListener("click", function() {
-            currentIcon = idx;
-            storage.set(KEY_ICON, idx);
-            var fabImg = fab.querySelector("img");
-            if (fabImg) fabImg.src = ICON_SKINS[idx];
-            refreshActiveSkins();
-          });
-          skinsRow.appendChild(skinBtn);
-        })(si);
-      }
-      skinsWrap.appendChild(skinsLabel);
-      skinsWrap.appendChild(skinsRow);
-      var opWrap = document.createElement("div");
-      opWrap.className = "loc-opacity";
-      var opLabel = document.createElement("span");
-      opLabel.className = "loc-opacity-label";
-      opLabel.textContent = "背景透明";
-      var opRange = document.createElement("input");
-      opRange.type = "range";
-      opRange.className = "loc-opacity-range";
-      opRange.min = "0.2";
-      opRange.max = "1";
-      opRange.step = "0.05";
-      opRange.value = String(bgAlpha);
-      opRange.title = "调整气泡面板背景不透明度";
-      opRange.addEventListener("input", function() {
-        applyAlpha(parseFloat(opRange.value));
-      });
-      opRange.addEventListener("change", function() {
-        storage.set(KEY_OPACITY, parseFloat(opRange.value));
-      });
-      opWrap.appendChild(opLabel);
-      opWrap.appendChild(opRange);
-      skinsWrap.appendChild(opWrap);
-      var sizeWrap = document.createElement("div");
-      sizeWrap.className = "loc-opacity";
-      var sizeLabel = document.createElement("span");
-      sizeLabel.className = "loc-opacity-label";
-      var sizeLabelText = document.createElement("span");
-      sizeLabelText.textContent = "尺寸";
-      var sizeValue = document.createElement("span");
-      sizeValue.className = "loc-size-value";
-      sizeValue.textContent = FAB_SIZE;
-      sizeLabel.appendChild(sizeLabelText);
-      sizeLabel.appendChild(sizeValue);
-      var sizeRange = document.createElement("input");
-      sizeRange.type = "range";
-      sizeRange.className = "loc-opacity-range loc-size-range";
-      sizeRange.min = String(FAB_MIN);
-      sizeRange.max = String(FAB_MAX);
-      sizeRange.step = "2";
-      sizeRange.value = String(FAB_SIZE);
-      sizeRange.title = "调整悬浮按钮显示尺寸";
-      sizeRange.addEventListener("input", function() {
-        applyFabSize(parseInt(sizeRange.value, 10), false, true);
-      });
-      sizeRange.addEventListener("change", function() {
-        var s = parseInt(sizeRange.value, 10);
-        storage.set(KEY_FABSIZE, s);
-        applyFabSize(s, false, false);
-      });
-      sizeWrap.appendChild(sizeLabel);
-      sizeWrap.appendChild(sizeRange);
-      skinsWrap.appendChild(sizeWrap);
-      var lfWrap = document.createElement("div");
-      lfWrap.className = "loc-linkify";
-      var lfLabel = document.createElement("span");
-      lfLabel.className = "loc-linkify-label";
-      lfLabel.textContent = "文本链接可点击";
-      var lfSwitch = document.createElement("button");
-      lfSwitch.type = "button";
-      lfSwitch.className = "loc-switch" + (linkifyEnabled ? " loc-switch-on" : "");
-      lfSwitch.title = "自动识别网页中的纯文本网址并转为可点击链接";
-      lfSwitch.setAttribute("aria-pressed", String(linkifyEnabled));
-      var lfKnob = document.createElement("span");
-      lfSwitch.appendChild(lfKnob);
-      linkifySwitchEl = lfSwitch;
-      lfSwitch.addEventListener("click", function() {
-        if (!linkifyEnabled && isComicLoomsActive()) {
-          lfSwitch.title = "漫画织机(Comic Looms)生效的页面暂不启用";
-          return;
+  }
+  function scan(root) {
+    if (!root || !root.nodeType) return;
+    try {
+      var walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode: function(n) {
+            var v = n.nodeValue;
+            if (!v || v.length < 10) return NodeFilter.FILTER_REJECT;
+            if (seen && seen.has(n)) return NodeFilter.FILTER_REJECT;
+            var p = n.parentElement;
+            if (!p) return NodeFilter.FILTER_REJECT;
+            if (LINKIFY_SKIP_TAGS[p.tagName]) return NodeFilter.FILTER_REJECT;
+            if (p.closest && p.closest("a,#" + PANEL_ID2 + ",#" + FAB_ID2)) return NodeFilter.FILTER_REJECT;
+            if (isEditable(p)) return NodeFilter.FILTER_REJECT;
+            return createRe().test(v) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+          }
         }
-        linkifyEnabled = !linkifyEnabled;
-        storage.set(KEY_LINKIFY, linkifyEnabled ? 1 : 0);
-        lfSwitch.classList.toggle("loc-switch-on", linkifyEnabled);
-        lfSwitch.setAttribute("aria-pressed", String(linkifyEnabled));
-        if (linkifyEnabled) enableLinkify();
-        else disableLinkify();
-      });
-      lfWrap.appendChild(lfLabel);
-      lfWrap.appendChild(lfSwitch);
-      skinsWrap.appendChild(lfWrap);
-      var siteWrap = document.createElement("div");
-      siteWrap.className = "loc-linkify";
-      var siteLabel = document.createElement("span");
-      siteLabel.className = "loc-linkify-label";
-      siteLabel.textContent = "仅本站生效";
-      var siteSwitch = document.createElement("button");
-      siteSwitch.type = "button";
-      siteSwitch.className = "loc-switch";
-      siteSwitch.setAttribute("aria-pressed", "false");
-      siteSwitch.appendChild(document.createElement("span"));
-      siteSwitch.addEventListener("click", toggleSiteScope);
-      siteWrap.appendChild(siteLabel);
-      siteWrap.appendChild(siteSwitch);
-      skinsWrap.appendChild(siteWrap);
-      siteSwitchEl = siteSwitch;
-      var quickWrap = document.createElement("div");
-      quickWrap.className = "loc-quick";
-      var quickLabel = document.createElement("span");
-      quickLabel.className = "loc-quick-label";
-      quickLabel.textContent = "加为";
-      quickLabel.title = "一键把当前站点以对应模式加入规则";
-      quickWrap.appendChild(quickLabel);
-      var quickHost = currentHostname();
-      for (var qi = 0; qi < QUICK_LABELS.length; qi++) {
-        (function(m) {
-          var qb = document.createElement("button");
-          qb.type = "button";
-          qb.className = "loc-quick-btn";
-          qb.setAttribute("data-quick", String(m));
-          qb.textContent = QUICK_LABELS[m];
-          qb.title = "把 " + (quickHost || "当前站点") + " 加入规则：" + MODE_LABELS[m];
-          qb.addEventListener("click", function() {
-            quickAddSiteRule(m);
-          });
-          quickWrap.appendChild(qb);
-          quickBtns.push(qb);
-        })(qi);
+      );
+      var nodes = [];
+      var cur;
+      while (cur = walker.nextNode()) {
+        nodes.push(cur);
+        if (nodes.length >= LINKIFY_MAX_NODES) break;
       }
-      skinsWrap.appendChild(quickWrap);
-      var tools = document.createElement("div");
-      tools.className = "loc-tools";
-      var btnExport = miniBtn("导出", function() {
-        openIoPanel("export");
-      });
-      btnExport.title = "导出全部设置（JSON，优先复制到剪贴板）";
-      var btnImport = miniBtn("导入", function() {
-        openIoPanel("import");
-      });
-      btnImport.title = "粘贴 JSON 恢复设置";
-      var btnRules = miniBtn("规则", openRulesPanel);
-      btnRules.title = "管理站点规则（支持 host 通配）";
-      rulesCountEl = btnRules;
-      tools.appendChild(btnExport);
-      tools.appendChild(btnImport);
-      tools.appendChild(btnRules);
-      skinsWrap.appendChild(tools);
-      panel.appendChild(skinsWrap);
-      document.body.appendChild(panel);
-      refreshActiveButtons();
-      refreshActiveSkins();
-      applyAlpha(bgAlpha);
-      refreshSiteScope();
+      for (var i = 0; i < nodes.length; i++) linkifyTextNode(nodes[i]);
+    } catch (e) {
     }
-    function miniBtn(text, fn) {
+  }
+  function scheduleFlush() {
+    if (rafScheduled) return;
+    rafScheduled = true;
+    var raf = window.requestAnimationFrame || function(cb) {
+      return window.setTimeout(function() {
+        cb(Date.now());
+      }, 16);
+    };
+    raf(function() {
+      rafScheduled = false;
+      var batch = pending;
+      pending = [];
+      var roots = [];
+      var i, j, n, r, dup;
+      for (i = 0; i < batch.length; i++) {
+        n = batch[i];
+        r = n.nodeType === 3 ? n.parentNode : n;
+        if (!r || !r.nodeType) continue;
+        dup = false;
+        for (j = 0; j < roots.length; j++) {
+          if (roots[j] === r || roots[j].contains(r)) {
+            dup = true;
+            break;
+          }
+        }
+        if (!dup) roots.push(r);
+        if (roots.length >= LINKIFY_MAX_ROOTS) {
+          i++;
+          break;
+        }
+      }
+      for (; i < batch.length; i++) pending.push(batch[i]);
+      if (pending.length) scheduleFlush();
+      guard = true;
+      for (var t = 0; t < roots.length; t++) scan(roots[t]);
+      guard = false;
+    });
+  }
+  function onMutations(mutations) {
+    if (guard || isActive()) return;
+    if (active()) {
+      disable();
+      return;
+    }
+    for (var i = 0; i < mutations.length; i++) {
+      var m = mutations[i];
+      if (m.type === "childList") {
+        for (var j = 0; j < m.addedNodes.length; j++) {
+          var node = m.addedNodes[j];
+          if (node.nodeType === 1 || node.nodeType === 3) pending.push(node);
+        }
+      } else if (m.type === "characterData") {
+        pending.push(m.target);
+      }
+    }
+    if (pending.length) scheduleFlush();
+  }
+  function enable(ctx2) {
+    if (observer || !document.body) return false;
+    if (isActive() || active()) return false;
+    guard = true;
+    scan(document.body);
+    guard = false;
+    observer = new MutationObserver(onMutations);
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    return true;
+  }
+  function disable() {
+    if (observer) {
+      observer.disconnect();
+      observer = null;
+    }
+    pending = [];
+  }
+
+  // src/ui/tokens.js
+  var T = {
+    primary: "#3b7bf0",
+    primaryHover: "#5a95ff",
+    primaryText: "#2563eb",
+    primarySoft: "#eef4ff",
+    text: "#1f2328",
+    textBody: "#333",
+    textSecondary: "#5f6368",
+    textMuted: "#80868b",
+    border: "#dadce0",
+    borderSoft: "rgba(0,0,0,.06)",
+    card: "#fff",
+    surfaceMuted: "#fafbfc",
+    warnText: "#8a5a00",
+    warnBg: "#fff7e6",
+    warnBorder: "rgba(249,171,0,.35)",
+    danger: "#d93025",
+    radiusPanel: "12px",
+    radiusCard: "8px",
+    radiusBtn: "6px",
+    font: '-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif'
+  };
+
+  // src/ui/styles.js
+  var PANEL_ID3 = "loc-panel";
+  var FAB_ID3 = "loc-fab";
+  var STYLE_ID = "loc-style";
+  var RULES_ID2 = "loc-rules";
+  var TOAST_ID = "loc-toast";
+  var PANEL_W = 200;
+  function injectStyles() {
+    if (document.getElementById(STYLE_ID)) return;
+    var css = "#" + PANEL_ID3 + "{position:fixed;width:" + PANEL_W + "px;left:0;top:0;font-family:" + T.font + ";color:" + T.text + ";background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid rgba(0,0,0,.09);border-radius:" + T.radiusPanel + ";box-shadow:0 8px 28px rgba(0,0,0,.20),0 1px 4px rgba(0,0,0,.10);max-height:calc(100vh - 16px);overflow-x:hidden;overflow-y:auto;-webkit-user-select:none;user-select:none;box-sizing:border-box;transform-origin:bottom right;opacity:0;transform:scale(.9);visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .2s cubic-bezier(.2,.9,.3,1.2),visibility 0s linear .2s;}#" + PANEL_ID3 + ".loc-open{opacity:1;transform:scale(1);visibility:visible;pointer-events:auto;transition:opacity .18s ease,transform .22s cubic-bezier(.2,.9,.3,1.2),visibility 0s;}#" + PANEL_ID3 + ".loc-translucent{-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);}#" + PANEL_ID3 + " .loc-head{display:flex;align-items:center;justify-content:space-between;padding:6px 8px 6px 10px;border-bottom:1px solid " + T.borderSoft + ";}#" + PANEL_ID3 + " .loc-head-title{font-size:13px;font-weight:600;color:" + T.text + ";}#" + PANEL_ID3 + " .loc-icon-btn{width:20px;height:20px;padding:0;margin:0;border:1px solid " + T.border + ";border-radius:5px;background:transparent;color:" + T.textMuted + ";font:inherit;font-size:12px;line-height:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;}#" + PANEL_ID3 + " .loc-icon-btn:hover{border-color:" + T.primaryHover + ";color:" + T.primaryText + ";}#" + PANEL_ID3 + " .loc-tools{display:flex;align-items:center;gap:5px;padding:6px 8px;border-bottom:1px solid " + T.borderSoft + ";}#" + PANEL_ID3 + " .loc-mini{flex:1 1 0;min-width:0;margin:0;padding:0 4px;height:24px;font:inherit;font-size:11px;line-height:22px;white-space:nowrap;color:" + T.textSecondary + ";background:rgba(255,255,255,var(--loc-alpha,1));border:1px solid " + T.border + ";border-radius:" + T.radiusBtn + ";cursor:pointer;-webkit-appearance:none;appearance:none;overflow:hidden;text-overflow:ellipsis;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}#" + PANEL_ID3 + " .loc-mini:hover{border-color:" + T.primaryHover + ";color:" + T.primaryText + ";background:#f4f8ff;}#" + PANEL_ID3 + " .loc-mini:active{transform:scale(.96);}#" + PANEL_ID3 + " .loc-status{margin:7px 8px 0;padding:7px 9px;border-radius:" + T.radiusCard + ";background:" + T.primarySoft + ";border:1px solid rgba(59,123,240,.18);}#" + PANEL_ID3 + " .loc-status.loc-status-disabled{background:" + T.warnBg + ";border-color:" + T.warnBorder + ";}#" + PANEL_ID3 + " .loc-status-host{font-size:11px;color:" + T.textMuted + ";white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}#" + PANEL_ID3 + " .loc-status-mode{font-size:15px;font-weight:600;color:" + T.text + ";line-height:1.3;margin-top:1px;}#" + PANEL_ID3 + " .loc-status-src{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:2px;font-size:11px;color:" + T.textMuted + ";}#" + PANEL_ID3 + " .loc-src-text{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}#" + PANEL_ID3 + " .loc-link{flex:none;margin:0;padding:0 2px;border:none;background:transparent;color:" + T.primary + ";font:inherit;font-size:11px;cursor:pointer;text-decoration:underline;}#" + PANEL_ID3 + " .loc-appearance{margin-top:7px;}#" + PANEL_ID3 + " .loc-fold{display:flex;width:100%;box-sizing:border-box;align-items:center;justify-content:space-between;gap:6px;padding:6px 10px;margin:0;border:none;border-top:1px solid " + T.borderSoft + ";background:transparent;font:inherit;font-size:11px;color:" + T.text + ";cursor:pointer;text-align:left;}#" + PANEL_ID3 + " .loc-fold-sub{color:" + T.textMuted + ";font-size:11px;white-space:nowrap;}#" + PANEL_ID3 + " .loc-appearance-body{padding:2px 8px 6px;border-top:1px solid rgba(0,0,0,.04);}#" + PANEL_ID3 + " .loc-appearance-body[hidden]{display:none;}#" + PANEL_ID3 + " .loc-skins-label{font-size:11px;color:" + T.textMuted + ";padding:4px 2px;}#" + PANEL_ID3 + " .loc-skins-row{display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;max-height:120px;overflow-y:auto;}#" + PANEL_ID3 + " .loc-skin{width:26px;height:26px;padding:1px;margin:0;border:1px solid " + T.border + ";border-radius:6px;background:rgba(255,255,255,var(--loc-alpha,1));cursor:pointer;-webkit-appearance:none;appearance:none;display:flex;align-items:center;justify-content:center;transition:border-color .12s ease,box-shadow .12s ease,transform .08s ease;}#" + PANEL_ID3 + " .loc-skin img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;-webkit-user-drag:none;}#" + PANEL_ID3 + " .loc-skin:hover{border-color:" + T.primaryHover + ";}#" + PANEL_ID3 + " .loc-skin:active{transform:scale(.92);}#" + PANEL_ID3 + " .loc-skin.loc-skin-on{border-color:" + T.primary + ";box-shadow:0 0 0 2px rgba(59,123,240,.25);}#" + PANEL_ID3 + " .loc-row{display:flex;align-items:center;gap:6px;padding-top:6px;}#" + PANEL_ID3 + " .loc-row-label{width:52px;flex:none;font-size:11px;color:" + T.textMuted + ";white-space:nowrap;}#" + PANEL_ID3 + " .loc-row input[type=range]{flex:1;min-width:0;margin:0;height:14px;cursor:pointer;accent-color:" + T.primary + ";}#" + PANEL_ID3 + " .loc-size-value{color:" + T.textMuted + ";}#" + PANEL_ID3 + " .loc-core{border-top:1px solid " + T.borderSoft + ";}#" + PANEL_ID3 + " .loc-row-inline{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 10px 6px;}#" + PANEL_ID3 + " .loc-row-inline .loc-label{font-size:12px;color:" + T.text + ";}#" + PANEL_ID3 + " .loc-sec{padding:6px 10px 8px;border-top:1px solid rgba(0,0,0,.05);}#" + PANEL_ID3 + " .loc-sec-label{font-size:11px;color:" + T.textMuted + ";margin-bottom:4px;}#" + PANEL_ID3 + " .loc-seg{display:flex;border:1px solid " + T.border + ";border-radius:" + T.radiusCard + ";overflow:hidden;background:rgba(255,255,255,var(--loc-alpha,1));}#" + PANEL_ID3 + " .loc-seg button{flex:1 1 0;min-width:0;margin:0;padding:0;height:28px;border:none;border-right:1px solid " + T.border + ";background:transparent;font:inherit;font-size:11px;color:" + T.textSecondary + ";cursor:pointer;white-space:nowrap;-webkit-appearance:none;appearance:none;}#" + PANEL_ID3 + " .loc-seg button:last-child{border-right:none;}#" + PANEL_ID3 + " .loc-seg button:hover{background:#f4f8ff;color:" + T.primaryText + ";}#" + PANEL_ID3 + " .loc-seg button.loc-active,#" + PANEL_ID3 + " .loc-seg button.loc-active:hover{background:" + T.primary + ";color:#fff;font-weight:600;}#" + PANEL_ID3 + " .loc-quick{display:flex;align-items:center;gap:5px;}#" + PANEL_ID3 + " .loc-quick-label{font-size:11px;color:" + T.textMuted + ";flex:none;}#" + PANEL_ID3 + " .loc-quick-btn{flex:1 1 0;min-width:0;height:26px;margin:0;padding:0;border:1px solid " + T.border + ";border-radius:13px;background:rgba(255,255,255,var(--loc-alpha,1));font:inherit;font-size:11px;color:" + T.textSecondary + ";cursor:pointer;white-space:nowrap;-webkit-appearance:none;appearance:none;transition:background-color .12s ease,border-color .12s ease,color .12s ease;}#" + PANEL_ID3 + " .loc-quick-btn:hover{border-color:" + T.primaryHover + ";color:" + T.primaryText + ";background:#f4f8ff;}#" + PANEL_ID3 + " .loc-quick-btn:active{transform:scale(.95);}#" + PANEL_ID3 + " .loc-quick-btn.loc-quick-on,#" + PANEL_ID3 + " .loc-quick-btn.loc-quick-on:hover{background:" + T.primary + ";border-color:" + T.primary + ";color:#fff;}#" + PANEL_ID3 + " .loc-switch{position:relative;margin-left:auto;width:34px;height:18px;padding:0;flex:none;border:1px solid " + T.border + ";border-radius:10px;background:#e8eaed;cursor:pointer;-webkit-appearance:none;appearance:none;transition:background-color .15s ease,border-color .15s ease;}#" + PANEL_ID3 + " .loc-switch span{position:absolute;top:1px;left:1px;width:14px;height:14px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.3);transition:left .15s ease;}#" + PANEL_ID3 + " .loc-switch.loc-switch-on{background:" + T.primary + ";border-color:" + T.primary + ";}#" + PANEL_ID3 + " .loc-switch.loc-switch-on span{left:17px;}#" + FAB_ID3 + "{position:fixed;right:16px;bottom:16px;width:80px;height:80px;padding:0;margin:0;display:flex;align-items:center;justify-content:center;background:transparent;border:none;cursor:grab;touch-action:none;-webkit-appearance:none;appearance:none;transition:transform .15s ease,opacity .35s ease;}#" + FAB_ID3 + " img{width:100%;height:100%;display:block;object-fit:contain;filter:drop-shadow(0 3px 5px rgba(0,0,0,.35));-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none;transition:filter .15s ease;}#" + FAB_ID3 + ":hover{transform:scale(1.1);}#" + FAB_ID3 + ":hover img{filter:drop-shadow(0 6px 9px rgba(0,0,0,.4));}#" + FAB_ID3 + ":active{transform:scale(.9);}#" + FAB_ID3 + ".loc-grabbing,#" + FAB_ID3 + ".loc-grabbing:hover,#" + FAB_ID3 + ".loc-grabbing:active{cursor:grabbing;transform:none;transition:none;}#" + FAB_ID3 + ".loc-grabbing img,#" + FAB_ID3 + ".loc-grabbing:hover img{transition:none;}#" + FAB_ID3 + ".loc-on img{filter:drop-shadow(0 0 5px rgba(91,150,255,.95))drop-shadow(0 0 2px rgba(59,123,240,.9))drop-shadow(0 3px 5px rgba(0,0,0,.35));}#" + FAB_ID3 + ".loc-fab-idle{opacity:.55;}#" + FAB_ID3 + ".loc-fab-idle:hover,#" + FAB_ID3 + ".loc-grabbing{opacity:1;}#" + RULES_ID2 + "{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:300px;max-width:calc(100vw - 24px);max-height:calc(100vh - 60px);box-sizing:border-box;padding:10px;display:flex;flex-direction:column;gap:8px;font-family:" + T.font + ";font-size:12px;color:" + T.textBody + ";background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:12px;box-shadow:0 12px 40px rgba(0,0,0,.28);z-index:2147483647;}#" + RULES_ID2 + " .loc-m-title{font-size:12px;font-weight:600;color:#202124;}#" + RULES_ID2 + " .loc-m-hint{font-size:11px;color:" + T.textMuted + ";line-height:1.6;}#" + RULES_ID2 + " .loc-m-list{flex:1 1 auto;overflow-y:auto;max-height:210px;border:1px solid rgba(0,0,0,.07);border-radius:8px;background:" + T.surfaceMuted + ";}#" + RULES_ID2 + " .loc-m-empty{padding:14px 8px;text-align:center;color:#9aa0a6;font-size:11px;}#" + RULES_ID2 + " .loc-m-item{display:flex;align-items:center;gap:6px;padding:6px 8px;border-bottom:1px solid rgba(0,0,0,.05);}#" + RULES_ID2 + " .loc-m-item:last-child{border-bottom:none;}#" + RULES_ID2 + " .loc-m-item.loc-m-hi{background:" + T.primarySoft + ";}#" + RULES_ID2 + " .loc-m-pat{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:monospace;font-size:11px;color:#3c4043;}#" + RULES_ID2 + " .loc-m-mode{flex:0 0 auto;font-size:10px;color:#1a56db;background:#e8f0fe;border-radius:4px;padding:1px 5px;white-space:nowrap;}#" + RULES_ID2 + " .loc-m-del{flex:0 0 auto;width:20px;height:20px;padding:0;margin:0;border:1px solid " + T.border + ";border-radius:4px;background:#fff;color:" + T.textSecondary + ";font-size:12px;line-height:1;cursor:pointer;}#" + RULES_ID2 + " .loc-m-del:hover{border-color:#e8710a;color:#e8710a;}#" + RULES_ID2 + " .loc-m-add{display:flex;gap:6px;align-items:center;}#" + RULES_ID2 + " .loc-m-input{flex:1 1 auto;min-width:0;height:26px;box-sizing:border-box;padding:0 8px;font:inherit;font-size:11px;border:1px solid " + T.border + ";border-radius:6px;background:#fff;color:#333;}#" + RULES_ID2 + " .loc-m-input:focus{outline:none;border-color:" + T.primary + ";}#" + RULES_ID2 + " .loc-m-err{font-size:11px;color:" + T.danger + ";padding:0 2px;min-height:0;}#" + RULES_ID2 + " select{height:26px;font:inherit;font-size:11px;border:1px solid " + T.border + ";border-radius:6px;background:#fff;color:#333;padding:0 4px;}#" + RULES_ID2 + " textarea{width:100%;box-sizing:border-box;height:150px;resize:vertical;padding:8px;font-family:monospace;font-size:11px;line-height:1.5;border:1px solid " + T.border + ";border-radius:8px;background:" + T.surfaceMuted + ";color:#333;}#" + RULES_ID2 + " .loc-diag{font-family:monospace;font-size:11px;line-height:1.65;white-space:pre-wrap;word-break:break-all;background:" + T.surfaceMuted + ";border:1px solid rgba(0,0,0,.07);border-radius:8px;padding:8px;max-height:280px;overflow-y:auto;}#" + RULES_ID2 + " .loc-m-foot{display:flex;gap:6px;justify-content:flex-end;}#" + RULES_ID2 + " .loc-m-foot .loc-mini{flex:0 0 auto;padding:0 10px;}#" + RULES_ID2 + " .loc-m-foot .loc-mini.loc-primary{color:#fff;background:" + T.primary + ";border-color:" + T.primary + ";}#" + TOAST_ID + "{position:fixed;left:50%;bottom:36px;transform:translateX(-50%);padding:6px 12px;border-radius:14px;background:rgba(32,33,36,.92);color:#fff;font:12px/1.4 " + T.font + ";z-index:2147483647;pointer-events:none;opacity:0;transition:opacity .18s ease;}#" + TOAST_ID + ".loc-toast-on{opacity:1;}.loc-challenge #" + FAB_ID3 + ",.loc-challenge #" + PANEL_ID3 + ",.loc-challenge #" + TOAST_ID + "{display:none !important;}.loc-linkified{color:inherit !important;text-decoration:underline;text-decoration-color:rgba(59,123,240,.5);text-underline-offset:2px;cursor:pointer;word-break:break-all;}#" + PANEL_ID3 + ".loc-fs-hidden,#" + FAB_ID3 + ".loc-fs-hidden{display:none !important;}";
+    var style = document.createElement("style");
+    style.id = STYLE_ID;
+    style.textContent = css;
+    document.head.appendChild(style);
+  }
+
+  // src/ui/panel.js
+  var import_decision2 = __toESM(require_decision());
+  var import_rules = __toESM(require_rules());
+  var MODE_LABELS = ["不干预", "新窗并切换", "新窗不切换"];
+  var SEG_LABELS = ["不干预", "前台新窗", "后台新窗"];
+  var SEG_TITLES = [
+    "不干预：保持浏览器默认行为",
+    "前台新窗：新窗口打开并切换到该窗口",
+    "后台新窗：后台打开新窗口，不切换"
+  ];
+  var QUICK_LABELS = ["不干预", "前台", "后台"];
+  function createPanel(ctx2) {
+    var el = document.createElement("div");
+    el.id = "loc-panel";
+    el.style.zIndex = "2147483647";
+    var head = document.createElement("div");
+    head.className = "loc-head";
+    var headTitle = document.createElement("span");
+    headTitle.className = "loc-head-title";
+    headTitle.textContent = "链接打开方式";
+    var btnDiag = document.createElement("button");
+    btnDiag.type = "button";
+    btnDiag.className = "loc-icon-btn";
+    btnDiag.textContent = "?";
+    btnDiag.title = "诊断当前页：查看生效模式、来源与最近决策";
+    btnDiag.setAttribute("aria-label", "诊断当前页");
+    btnDiag.addEventListener("click", function() {
+      ctx2.openDiagnostics();
+    });
+    head.appendChild(headTitle);
+    head.appendChild(btnDiag);
+    var tools = document.createElement("div");
+    tools.className = "loc-tools";
+    function mini(text, fn, title) {
       var b = document.createElement("button");
       b.type = "button";
       b.className = "loc-mini";
       b.textContent = text;
+      if (title) b.title = title;
       b.addEventListener("click", fn);
       return b;
     }
-    function applyAlpha(a) {
-      if (!(a >= 0.2 && a <= 1)) a = 1;
-      bgAlpha = a;
-      if (panel) {
-        panel.style.setProperty("--loc-alpha", String(a));
-        panel.classList.toggle("loc-translucent", a < 0.999);
-      }
-    }
-    function applyFabSize(size, persist, keepStable) {
-      size = parseInt(size, 10);
-      if (!(size >= FAB_MIN && size <= FAB_MAX)) size = FAB_SIZE;
-      FAB_SIZE = size;
-      if (fab) {
-        fab.style.width = size + "px";
-        fab.style.height = size + "px";
-        var pos = readFabPos();
-        if (pos) {
-          var c = clampFabPosition(pos.x, pos.y);
-          fab.style.left = c.x + "px";
-          fab.style.top = c.y + "px";
-          if (!keepStable && popoverOpen && !isFullscreenNow() && !webFullscreen) {
-            positionPopover();
-          }
-        }
-      }
-      if (panel) {
-        var sr = panel.querySelector(".loc-size-range");
-        if (sr) sr.value = String(size);
-        var sv = panel.querySelector(".loc-size-value");
-        if (sv) sv.textContent = size;
-      }
-      if (persist) storage.set(KEY_FABSIZE, size);
-    }
-    var modeFirstLast = null;
-    function arrangeSections(modeFirst) {
-      if (modeFirstLast === modeFirst) return;
-      modeFirstLast = modeFirst;
-      if (modeFirst) {
-        panel.appendChild(titleEl);
-        panel.appendChild(btnsEl);
-        panel.appendChild(skinsEl);
-      } else {
-        panel.appendChild(skinsEl);
-        panel.appendChild(titleEl);
-        panel.appendChild(btnsEl);
-      }
-      panel.classList.toggle("loc-skins-top", !modeFirst);
-    }
-    function refreshActiveSkins() {
-      if (!panel) return;
-      var sbtns = panel.querySelectorAll("button[data-icon]");
-      for (var i = 0; i < sbtns.length; i++) {
-        var active = parseInt(sbtns[i].getAttribute("data-icon"), 10) === currentIcon;
-        sbtns[i].classList.toggle("loc-skin-on", active);
-        sbtns[i].setAttribute("aria-pressed", active ? "true" : "false");
-      }
-    }
-    function refreshActiveButtons() {
-      if (!panel) return;
-      var eff = resolveMode();
-      var btns = panel.querySelectorAll("button[data-mode]");
-      for (var i = 0; i < btns.length; i++) {
-        var active = parseInt(btns[i].getAttribute("data-mode"), 10) === eff;
-        btns[i].classList.toggle("loc-active", active);
-        btns[i].setAttribute("aria-pressed", active ? "true" : "false");
-      }
-    }
-    function refreshSiteScope() {
-      var curHost = currentHostname();
-      var on = scopeEnabled(curHost);
-      if (siteSwitchEl) {
-        siteSwitchEl.classList.toggle("loc-switch-on", on);
-        siteSwitchEl.setAttribute("aria-pressed", on ? "true" : "false");
-        siteSwitchEl.title = on ? "本站已启用独立模式：" + MODE_LABELS[scopeState.mode[curHost]] + "（优先级高于站点规则）。点此关闭，已记录的模式会保留" : "开启后本站使用独立模式（优先级高于站点规则）；关闭后回退到规则/全局，已记录的模式会保留";
-      }
-      if (rulesCountEl) {
-        var n = Object.keys(siteRules).length;
-        rulesCountEl.textContent = n ? "规则 " + n : "规则";
-        rulesCountEl.title = "管理站点规则（当前 " + n + " 条，支持 host 通配）";
-      }
-      var qHost = currentHostname();
-      var exactMode = qHost && siteRules.hasOwnProperty(qHost) ? siteRules[qHost] : -1;
-      for (var qi = 0; qi < quickBtns.length; qi++) {
-        var qm = parseInt(quickBtns[qi].getAttribute("data-quick"), 10);
-        var qOn = exactMode === qm;
-        quickBtns[qi].classList.toggle("loc-quick-on", qOn);
-        quickBtns[qi].setAttribute("aria-pressed", qOn ? "true" : "false");
-      }
-      refreshActiveButtons();
-    }
-    function quickAddSiteRule(mode) {
-      var host = currentHostname();
-      if (!host) return;
-      mode = normalizeMode(mode);
-      var ok = setSiteRule(host, mode);
-      toast(ok ? "已将 " + host + " 加入规则：" + MODE_LABELS[mode] : "无法添加本站规则");
-    }
-    function applyMode(m) {
-      m = normalizeMode(m);
-      var host = currentHostname();
-      if (host && scopeEnabled(host)) {
-        scopeState.mode[host] = m;
-        saveScopeState();
-      } else {
-        currentMode = m;
-        storage.set(KEY_MODE, m);
-      }
-      refreshSiteScope();
-      registerMenus();
-    }
-    function toggleSiteScope() {
-      var host = currentHostname();
-      if (!host) return;
-      if (scopeEnabled(host)) {
-        scopeState.on = scopeState.on.filter(function(h) {
-          return h !== host;
+    var btnRules = mini("规则", function() {
+      ctx2.openRules();
+    }, "管理站点规则（支持 host 通配）");
+    var btnExport = mini("导出", function() {
+      ctx2.openIo("export");
+    }, "导出全部设置（JSON，优先复制到剪贴板）");
+    var btnImport = mini("导入", function() {
+      ctx2.openIo("import");
+    }, "粘贴 JSON 恢复设置");
+    tools.appendChild(btnRules);
+    tools.appendChild(btnExport);
+    tools.appendChild(btnImport);
+    var status2 = document.createElement("div");
+    status2.className = "loc-status";
+    var statusHost = document.createElement("div");
+    statusHost.className = "loc-status-host";
+    var statusMode = document.createElement("div");
+    statusMode.className = "loc-status-mode";
+    var statusSrc = document.createElement("div");
+    statusSrc.className = "loc-status-src";
+    var srcText = document.createElement("span");
+    srcText.className = "loc-src-text";
+    var editBtn = document.createElement("button");
+    editBtn.type = "button";
+    editBtn.className = "loc-link";
+    editBtn.textContent = "编辑";
+    editBtn.title = "打开规则管理并定位到该规则";
+    editBtn.addEventListener("click", function() {
+      ctx2.openRules(editBtn.getAttribute("data-rule") || "");
+    });
+    var restoreBtn = document.createElement("button");
+    restoreBtn.type = "button";
+    restoreBtn.className = "loc-link";
+    restoreBtn.textContent = "恢复";
+    restoreBtn.title = "将本站从让行名单移除，恢复功能";
+    restoreBtn.addEventListener("click", function() {
+      ctx2.restoreSite();
+    });
+    statusSrc.appendChild(srcText);
+    statusSrc.appendChild(editBtn);
+    statusSrc.appendChild(restoreBtn);
+    status2.appendChild(statusHost);
+    status2.appendChild(statusMode);
+    status2.appendChild(statusSrc);
+    var appearance = document.createElement("div");
+    appearance.className = "loc-appearance";
+    var fold = document.createElement("button");
+    fold.type = "button";
+    fold.className = "loc-fold";
+    fold.setAttribute("aria-expanded", "false");
+    var foldLabel = document.createElement("span");
+    foldLabel.textContent = "▸ 外观";
+    var foldSub = document.createElement("span");
+    foldSub.className = "loc-fold-sub";
+    foldSub.textContent = "皮肤 " + ICON_SKINS.length + " · 透明度 · 尺寸";
+    fold.appendChild(foldLabel);
+    fold.appendChild(foldSub);
+    var appBody = document.createElement("div");
+    appBody.className = "loc-appearance-body";
+    appBody.hidden = true;
+    var skinsLabel = document.createElement("div");
+    skinsLabel.className = "loc-skins-label";
+    skinsLabel.textContent = "图标";
+    var skinsRow = document.createElement("div");
+    skinsRow.className = "loc-skins-row";
+    var skinBtns = [];
+    for (var si = 0; si < ICON_SKINS.length; si++) {
+      (function(idx) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "loc-skin";
+        b.setAttribute("data-icon", String(idx));
+        b.title = ICON_NAMES[idx] || "图标 " + (idx + 1);
+        var img = document.createElement("img");
+        img.src = ICON_SKINS[idx];
+        img.alt = "";
+        img.draggable = false;
+        b.appendChild(img);
+        b.addEventListener("click", function() {
+          ctx2.setIcon(idx);
         });
-        saveScopeState();
-        refreshSiteScope();
-        registerMenus();
-        toast("已关闭仅本站生效（已记录的模式保留），当前生效：" + MODE_LABELS[resolveMode()]);
+        skinsRow.appendChild(b);
+        skinBtns.push(b);
+      })(si);
+    }
+    appBody.appendChild(skinsLabel);
+    appBody.appendChild(skinsRow);
+    var opRow = document.createElement("div");
+    opRow.className = "loc-row";
+    var opLabel = document.createElement("span");
+    opLabel.className = "loc-row-label";
+    opLabel.textContent = "透明度";
+    var opRange = document.createElement("input");
+    opRange.type = "range";
+    opRange.min = "0.2";
+    opRange.max = "1";
+    opRange.step = "0.05";
+    opRange.title = "调整气泡面板背景不透明度";
+    opRange.addEventListener("input", function() {
+      ctx2.previewOpacity(parseFloat(opRange.value));
+    });
+    opRange.addEventListener("change", function() {
+      ctx2.commitOpacity(parseFloat(opRange.value));
+    });
+    opRow.appendChild(opLabel);
+    opRow.appendChild(opRange);
+    appBody.appendChild(opRow);
+    var sizeRow = document.createElement("div");
+    sizeRow.className = "loc-row";
+    var sizeLabel = document.createElement("span");
+    sizeLabel.className = "loc-row-label";
+    sizeLabel.textContent = "尺寸 ";
+    var sizeValue = document.createElement("span");
+    sizeValue.className = "loc-size-value";
+    sizeLabel.appendChild(sizeValue);
+    var sizeRange = document.createElement("input");
+    sizeRange.type = "range";
+    sizeRange.min = "40";
+    sizeRange.max = "120";
+    sizeRange.step = "2";
+    sizeRange.title = "调整悬浮按钮显示尺寸";
+    sizeRange.addEventListener("input", function() {
+      sizeValue.textContent = sizeRange.value;
+      ctx2.previewSize(parseInt(sizeRange.value, 10));
+    });
+    sizeRange.addEventListener("change", function() {
+      ctx2.commitSize(parseInt(sizeRange.value, 10));
+    });
+    sizeRow.appendChild(sizeLabel);
+    sizeRow.appendChild(sizeRange);
+    appBody.appendChild(sizeRow);
+    appearance.appendChild(fold);
+    appearance.appendChild(appBody);
+    var expanded = false;
+    function setExpanded(v) {
+      expanded = !!v;
+      appBody.hidden = !expanded;
+      fold.setAttribute("aria-expanded", expanded ? "true" : "false");
+      foldLabel.textContent = expanded ? "▾ 外观" : "▸ 外观";
+    }
+    fold.addEventListener("click", function() {
+      setExpanded(!expanded);
+    });
+    var core = document.createElement("div");
+    core.className = "loc-core";
+    var lfRow = document.createElement("div");
+    lfRow.className = "loc-row-inline";
+    var lfLabel = document.createElement("span");
+    lfLabel.className = "loc-label";
+    lfLabel.textContent = "文本链接可点击";
+    var lfSwitch = document.createElement("button");
+    lfSwitch.type = "button";
+    lfSwitch.className = "loc-switch";
+    lfSwitch.setAttribute("role", "switch");
+    lfSwitch.title = "自动识别网页中的纯文本网址并转为可点击链接";
+    lfSwitch.appendChild(document.createElement("span"));
+    lfSwitch.addEventListener("click", function() {
+      ctx2.setLinkify(ctx2.cfg.behavior.linkify !== 1);
+    });
+    lfRow.appendChild(lfLabel);
+    lfRow.appendChild(lfSwitch);
+    core.appendChild(lfRow);
+    var secSite = document.createElement("div");
+    secSite.className = "loc-sec";
+    var secSiteLabel = document.createElement("div");
+    secSiteLabel.className = "loc-sec-label";
+    secSiteLabel.textContent = "本站规则";
+    var quick = document.createElement("div");
+    quick.className = "loc-quick";
+    var quickLabel = document.createElement("span");
+    quickLabel.className = "loc-quick-label";
+    quickLabel.textContent = "加为";
+    quick.appendChild(quickLabel);
+    var quickBtns = [];
+    for (var qi = 0; qi < QUICK_LABELS.length; qi++) {
+      (function(m) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "loc-quick-btn";
+        b.setAttribute("data-quick", String(m));
+        b.textContent = QUICK_LABELS[m];
+        b.title = "把当前站点加入规则：" + MODE_LABELS[m] + "（再点一次移除）";
+        b.addEventListener("click", function() {
+          ctx2.quickRule(m);
+        });
+        quick.appendChild(b);
+        quickBtns.push(b);
+      })(qi);
+    }
+    secSite.appendChild(secSiteLabel);
+    secSite.appendChild(quick);
+    core.appendChild(secSite);
+    var secGlobal = document.createElement("div");
+    secGlobal.className = "loc-sec";
+    var secGlobalLabel = document.createElement("div");
+    secGlobalLabel.className = "loc-sec-label";
+    secGlobalLabel.textContent = "全局默认";
+    var seg = document.createElement("div");
+    seg.className = "loc-seg";
+    seg.setAttribute("role", "radiogroup");
+    seg.setAttribute("aria-label", "全局默认打开方式");
+    var segBtns = [];
+    for (var gi = 0; gi < 3; gi++) {
+      (function(m) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.setAttribute("data-mode", String(m));
+        b.setAttribute("role", "radio");
+        b.textContent = SEG_LABELS[m];
+        b.title = SEG_TITLES[m];
+        b.addEventListener("click", function() {
+          ctx2.applyMode(m);
+        });
+        seg.appendChild(b);
+        segBtns.push(b);
+      })(gi);
+    }
+    secGlobal.appendChild(secGlobalLabel);
+    secGlobal.appendChild(seg);
+    core.appendChild(secGlobal);
+    el.appendChild(head);
+    el.appendChild(tools);
+    el.appendChild(status2);
+    el.appendChild(appearance);
+    el.appendChild(core);
+    var orderLast = null;
+    function arrange(nearTop) {
+      if (orderLast === nearTop) return;
+      orderLast = nearTop;
+      var order = nearTop ? [core, appearance, status2, tools] : [tools, status2, appearance, core];
+      el.appendChild(head);
+      for (var i = 0; i < order.length; i++) el.appendChild(order[i]);
+    }
+    function refresh() {
+      var cfg2 = ctx2.cfg;
+      var host = ctx2.host();
+      var disabled = ctx2.isSiteDisabled();
+      statusHost.textContent = "本站 " + (host || "—");
+      if (disabled) {
+        status2.classList.add("loc-status-disabled");
+        statusMode.textContent = "本站已让行（不介入）";
+        srcText.textContent = "来源 本站让行名单";
+        editBtn.hidden = true;
+        restoreBtn.hidden = false;
       } else {
-        if (!scopeState.mode.hasOwnProperty(host)) {
-          scopeState.mode[host] = resolveMode();
-        }
-        scopeState.on.push(host);
-        saveScopeState();
-        refreshSiteScope();
-        registerMenus();
-        toast("已开启仅本站生效：" + MODE_LABELS[scopeState.mode[host]]);
+        status2.classList.remove("loc-status-disabled");
+        var dec = import_decision2.default.resolveMode(host, ctx2.path(), cfg2);
+        statusMode.textContent = MODE_LABELS[dec.mode];
+        srcText.textContent = dec.source === "rule" ? "来源 规则 " + dec.ruleKey : "来源 全局默认";
+        editBtn.hidden = dec.source !== "rule";
+        editBtn.setAttribute("data-rule", dec.ruleKey || "");
+        restoreBtn.hidden = true;
       }
+      for (var i = 0; i < segBtns.length; i++) {
+        var gm = parseInt(segBtns[i].getAttribute("data-mode"), 10);
+        var gOn = gm === cfg2.mode;
+        segBtns[i].classList.toggle("loc-active", gOn);
+        segBtns[i].setAttribute("aria-checked", gOn ? "true" : "false");
+      }
+      var exact = host ? import_rules.default.findRule(cfg2.rules, host) : null;
+      for (var q = 0; q < quickBtns.length; q++) {
+        var qm = parseInt(quickBtns[q].getAttribute("data-quick"), 10);
+        var qOn = !!exact && exact.mode === qm;
+        quickBtns[q].classList.toggle("loc-quick-on", qOn);
+        quickBtns[q].setAttribute("aria-pressed", qOn ? "true" : "false");
+      }
+      var lf = cfg2.behavior.linkify === 1;
+      lfSwitch.classList.toggle("loc-switch-on", lf);
+      lfSwitch.setAttribute("aria-checked", lf ? "true" : "false");
+      var n = cfg2.rules.length;
+      btnRules.textContent = n ? "规则 " + n : "规则";
+      btnRules.title = "管理站点规则（当前 " + n + " 条，支持 host 通配）";
+      for (var s = 0; s < skinBtns.length; s++) {
+        var sOn = parseInt(skinBtns[s].getAttribute("data-icon"), 10) === cfg2.ui.icon;
+        skinBtns[s].classList.toggle("loc-skin-on", sOn);
+        skinBtns[s].setAttribute("aria-pressed", sOn ? "true" : "false");
+      }
+      opRange.value = String(cfg2.ui.opacity);
+      sizeRange.value = String(cfg2.ui.size);
+      sizeValue.textContent = String(cfg2.ui.size);
+      el.style.setProperty("--loc-alpha", String(cfg2.ui.opacity));
+      el.classList.toggle("loc-translucent", cfg2.ui.opacity < 0.999);
     }
-    var toastTimer = null;
-    function toast(msg) {
-      if (window.top !== window.self || !document.body) return;
-      try {
-        var el = document.getElementById(TOAST_ID);
-        if (!el) {
-          el = document.createElement("div");
-          el.id = TOAST_ID;
-          document.body.appendChild(el);
-        }
-        el.textContent = msg;
-        el.classList.add("loc-toast-on");
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(function() {
-          el.classList.remove("loc-toast-on");
-          toastTimer = null;
-        }, 1900);
-      } catch (e) {
+    return {
+      el,
+      refresh,
+      arrange,
+      setExpanded,
+      isExpanded: function() {
+        return expanded;
       }
-    }
-    var rulesPanelEl = null;
-    var modalEscHandler = null;
-    function closeModal() {
-      if (modalEscHandler) {
-        document.removeEventListener("keydown", modalEscHandler, true);
-        modalEscHandler = null;
-      }
-      if (rulesPanelEl && rulesPanelEl.parentNode) {
-        rulesPanelEl.parentNode.removeChild(rulesPanelEl);
-      }
-      rulesPanelEl = null;
-    }
-    function openModalShell(titleText, hintText) {
-      closeModal();
-      var wrap = document.createElement("div");
-      wrap.id = RULES_ID;
-      var title = document.createElement("div");
-      title.className = "loc-m-title";
-      title.textContent = titleText;
-      var hint = document.createElement("div");
-      hint.className = "loc-m-hint";
-      hint.textContent = hintText;
-      wrap.appendChild(title);
-      wrap.appendChild(hint);
-      document.body.appendChild(wrap);
-      rulesPanelEl = wrap;
-      modalEscHandler = function(e) {
-        if (e.key === "Escape") closeModal();
-      };
-      document.addEventListener("keydown", modalEscHandler, true);
-      return { wrap, title };
-    }
-    function modalBtn(text, primary, onClick) {
-      var b = document.createElement("button");
-      b.type = "button";
-      b.className = "loc-mini";
-      b.style.flex = "0 0 auto";
-      b.style.padding = "0 10px";
-      b.textContent = text;
-      if (primary) {
-        b.style.color = "#fff";
-        b.style.background = "#3b7bf0";
-        b.style.borderColor = "#3b7bf0";
-      }
-      b.addEventListener("click", onClick);
-      return b;
-    }
-    function renderRulesList(listEl, titleElOut) {
-      listEl.textContent = "";
-      var keys = Object.keys(siteRules);
-      if (!keys.length) {
-        var empty = document.createElement("div");
-        empty.className = "loc-m-empty";
-        empty.textContent = "暂无规则，所有站点使用全局模式";
-        listEl.appendChild(empty);
-        return;
-      }
-      for (var i = 0; i < keys.length; i++) {
-        (function(pat) {
-          var row = document.createElement("div");
-          row.className = "loc-m-item";
-          var pe = document.createElement("span");
-          pe.className = "loc-m-pat";
-          pe.textContent = pat;
-          pe.title = pat;
-          var me = document.createElement("span");
-          me.className = "loc-m-mode";
-          me.textContent = MODE_LABELS[siteRules[pat]];
-          var del = document.createElement("button");
-          del.type = "button";
-          del.className = "loc-m-del";
-          del.textContent = "×";
-          del.title = "删除该规则";
-          del.addEventListener("click", function() {
-            removeSiteRule(pat);
-            if (titleElOut) {
-              titleElOut.textContent = "站点规则（" + Object.keys(siteRules).length + "）";
-            }
-            renderRulesList(listEl, titleElOut);
-          });
-          row.appendChild(pe);
-          row.appendChild(me);
-          row.appendChild(del);
-          listEl.appendChild(row);
-        })(keys[i]);
-      }
-    }
-    function openRulesPanel() {
-      if (window.top !== window.self || !document.body) return;
-      if (rulesPanelEl) {
-        closeModal();
-        return;
-      }
-      var shell = openModalShell(
-        "站点规则（" + Object.keys(siteRules).length + "）",
-        "规则优先于全局模式，越具体越优先（精确 host + 路径 > 精确 host > host 通配）。支持通配：example.com、*.example.com、example.com/docs/*"
-      );
-      var list = document.createElement("div");
-      list.className = "loc-m-list";
-      renderRulesList(list, shell.title);
-      var addRow = document.createElement("div");
-      addRow.className = "loc-m-add";
-      var input = document.createElement("input");
-      input.type = "text";
-      input.className = "loc-m-input";
-      input.placeholder = "如 *.example.com";
-      input.setAttribute("aria-label", "站点规则通配模式");
-      var sel = document.createElement("select");
-      sel.setAttribute("aria-label", "新规则对应的打开模式");
-      for (var mi = 0; mi < MODE_LABELS.length; mi++) {
-        var op = document.createElement("option");
-        op.value = String(mi);
-        op.textContent = MODE_LABELS[mi];
-        sel.appendChild(op);
-      }
-      sel.value = String(resolveMode());
-      var addBtn = modalBtn("添加", true, function() {
-        var pat = input.value.trim();
-        if (!pat) {
-          toast("请输入规则，如 *.example.com");
-          return;
-        }
-        if (!compileSiteRule(pat)) {
-          toast("规则格式无效");
-          return;
-        }
-        setSiteRule(pat, parseInt(sel.value, 10));
-        input.value = "";
-        shell.title.textContent = "站点规则（" + Object.keys(siteRules).length + "）";
-        renderRulesList(list, shell.title);
-        toast("已添加：" + normalizeRuleKey(pat));
-      });
-      input.addEventListener("keydown", function(e) {
-        if (e.key === "Enter") {
-          e.preventDefault();
-          addBtn.click();
-        }
-      });
-      addRow.appendChild(input);
-      addRow.appendChild(sel);
-      addRow.appendChild(addBtn);
-      var foot = document.createElement("div");
-      foot.className = "loc-m-foot";
-      foot.appendChild(modalBtn("清空全部", false, function() {
-        if (!Object.keys(siteRules).length) {
-          toast("当前没有规则");
-          return;
-        }
-        clearSiteRules();
-        shell.title.textContent = "站点规则（0）";
-        renderRulesList(list, shell.title);
-        toast("已清空全部站点规则");
-      }));
-      foot.appendChild(modalBtn("关闭", false, closeModal));
-      shell.wrap.appendChild(list);
-      shell.wrap.appendChild(addRow);
-      shell.wrap.appendChild(foot);
-    }
-    function buildExportPayload() {
-      var pos = readFabPos();
-      return {
-        app: "link-open-controller",
-        schema: 2,
-        version: "1.3.0",
-        exportedAt: (/* @__PURE__ */ new Date()).toISOString(),
-        config: {
-          mode: currentMode,
-          icon: currentIcon,
-          opacity: bgAlpha,
-          size: FAB_SIZE,
-          linkify: linkifyEnabled ? 1 : 0,
-          open: popoverOpen ? 1 : 0,
-          hotkey: hotkeyOn ? 1 : 0,
-          altReverse: altReverse ? 1 : 0,
-          mid: midMode,
-          pos: pos ? { x: Math.round(pos.x), y: Math.round(pos.y) } : null,
-          superDrag: superDragOn ? 1 : 0,
-          superDragOff: sdOffSites,
-          siteRules,
-          scope: scopeState
-        }
-      };
-    }
-    function applyImportedConfig(obj, rulesMode) {
-      var c = obj && obj.config;
-      if (!c || typeof c !== "object") throw new Error("缺少 config 字段");
-      if (c.mode !== void 0) {
-        currentMode = normalizeMode(c.mode);
-        storage.set(KEY_MODE, currentMode);
-      }
-      if (c.icon !== void 0) {
-        var icon = parseInt(c.icon, 10);
-        if (icon >= 0 && icon < ICON_SKINS.length) {
-          currentIcon = icon;
-          storage.set(KEY_ICON, icon);
-          var img = fab && fab.querySelector("img");
-          if (img) img.src = ICON_SKINS[icon];
-        }
-      }
-      if (c.opacity !== void 0) {
-        var op = parseFloat(c.opacity);
-        if (op >= 0.2 && op <= 1) {
-          storage.set(KEY_OPACITY, op);
-          applyAlpha(op);
-        }
-      }
-      if (c.size !== void 0) {
-        var sz = parseInt(c.size, 10);
-        if (sz >= FAB_MIN && sz <= FAB_MAX) {
-          storage.set(KEY_FABSIZE, sz);
-          applyFabSize(sz, false, false);
-        }
-      }
-      if (c.linkify !== void 0) {
-        var lf = parseInt(c.linkify, 10) === 1;
-        if (lf !== linkifyEnabled) {
-          linkifyEnabled = lf;
-          storage.set(KEY_LINKIFY, lf ? 1 : 0);
-          if (lf) enableLinkify();
-          else disableLinkify();
-        }
-        if (linkifySwitchEl) {
-          linkifySwitchEl.classList.toggle("loc-switch-on", linkifyEnabled);
-          linkifySwitchEl.setAttribute("aria-pressed", String(linkifyEnabled));
-        }
-      }
-      if (c.open !== void 0) setOpen(parseInt(c.open, 10) === 1);
-      if (c.hotkey !== void 0) {
-        hotkeyOn = parseInt(c.hotkey, 10) === 1;
-        storage.set(KEY_HOTKEY, hotkeyOn ? 1 : 0);
-      }
-      if (c.altReverse !== void 0) {
-        altReverse = parseInt(c.altReverse, 10) === 1;
-        storage.set(KEY_ALTREV, altReverse ? 1 : 0);
-      }
-      if (c.mid !== void 0) {
-        var mm = parseInt(c.mid, 10);
-        if (mm >= 0 && mm <= 2) {
-          midMode = mm;
-          storage.set(KEY_MID, mm);
-        }
-      }
-      if (c.superDrag !== void 0) {
-        superDragOn = parseInt(c.superDrag, 10) === 1;
-        storage.set(KEY_SD, superDragOn ? 1 : 0);
-      }
-      if (c.superDragOff && Array.isArray(c.superDragOff)) {
-        sdOffSites = c.superDragOff.filter(function(x) {
-          return typeof x === "string" && x;
-        }).slice(0, 200);
-        saveSdOffSites();
-      }
-      if (c.pos && typeof c.pos.x === "number" && typeof c.pos.y === "number") {
-        var p = clampFabPosition(c.pos.x, c.pos.y);
-        storage.set(KEY_POS, JSON.stringify({ x: Math.round(p.x), y: Math.round(p.y) }));
-        if (fab) {
-          fab.style.left = p.x + "px";
-          fab.style.top = p.y + "px";
-        }
-      }
-      if (c.siteRules && typeof c.siteRules === "object") {
-        if (rulesMode === "replace") siteRules = {};
-        var keys = Object.keys(c.siteRules);
-        for (var i = 0; i < keys.length; i++) {
-          if (Object.keys(siteRules).length >= SITE_RULE_MAX) break;
-          var normKey = normalizeRuleKey(keys[i]);
-          var pm = parseInt(c.siteRules[keys[i]], 10);
-          if (normKey && (pm === 0 || pm === 1 || pm === 2) && compileSiteRule(normKey)) {
-            siteRules[normKey] = pm;
-          }
-        }
-        invalidateRuleOrder();
-        saveSiteRules();
-      }
-      if (c.scope && typeof c.scope === "object") {
-        var nextScope = { on: [], mode: {} };
-        if (c.scope.mode && typeof c.scope.mode === "object") {
-          Object.keys(c.scope.mode).forEach(function(k) {
-            var host = String(k).trim().toLowerCase();
-            var v = parseInt(c.scope.mode[k], 10);
-            if (host && (v === 0 || v === 1 || v === 2)) nextScope.mode[host] = v;
-          });
-        }
-        if (Array.isArray(c.scope.on)) {
-          c.scope.on.forEach(function(h) {
-            if (typeof h !== "string") return;
-            var host = h.trim().toLowerCase();
-            if (host && nextScope.mode.hasOwnProperty(host) && nextScope.on.indexOf(host) === -1) {
-              nextScope.on.push(host);
-            }
-          });
-        }
-        scopeState = nextScope;
-        saveScopeState();
-      }
-      refreshActiveSkins();
-      refreshSiteScope();
-      registerMenus();
-    }
-    function openIoPanel(kind) {
-      if (window.top !== window.self || !document.body) return;
-      var isExport = kind === "export";
-      var shell = openModalShell(
-        isExport ? "导出设置" : "导入设置",
-        isExport ? "包含模式、站点规则、皮肤、透明度、尺寸、位置与各项开关。点击「复制」写入剪贴板。" : "粘贴此前导出的 JSON 后点击「导入」（字段逐项校验，非法值忽略）。"
-      );
-      var ta = document.createElement("textarea");
-      ta.setAttribute("aria-label", isExport ? "导出的设置 JSON" : "待导入的设置 JSON");
-      if (isExport) {
-        ta.value = JSON.stringify(buildExportPayload(), null, 2);
-        ta.readOnly = true;
-      } else {
-        ta.placeholder = "在此粘贴 JSON…";
-      }
-      var ruleModeSel = null;
-      if (!isExport) {
-        var ruleModeRow = document.createElement("div");
-        ruleModeRow.className = "loc-m-add";
-        var rmLabel = document.createElement("span");
-        rmLabel.className = "loc-m-hint";
-        rmLabel.style.whiteSpace = "nowrap";
-        rmLabel.textContent = "站点规则";
-        ruleModeSel = document.createElement("select");
-        ruleModeSel.setAttribute("aria-label", "导入时站点规则的处理方式");
-        var optMerge = document.createElement("option");
-        optMerge.value = "merge";
-        optMerge.textContent = "合并（保留现有）";
-        var optReplace = document.createElement("option");
-        optReplace.value = "replace";
-        optReplace.textContent = "覆盖（清空后导入）";
-        ruleModeSel.appendChild(optMerge);
-        ruleModeSel.appendChild(optReplace);
-        ruleModeSel.value = "merge";
-        ruleModeRow.appendChild(rmLabel);
-        ruleModeRow.appendChild(ruleModeSel);
-        shell.wrap.appendChild(ruleModeRow);
-      }
-      var foot = document.createElement("div");
-      foot.className = "loc-m-foot";
-      if (isExport) {
-        foot.appendChild(modalBtn("复制", true, function() {
-          var ok = false;
-          if (typeof GM_setClipboard === "function") {
-            try {
-              GM_setClipboard(ta.value, "text");
-              ok = true;
-            } catch (e) {
-            }
-          }
-          if (!ok) {
-            try {
-              ta.select();
-              ok = document.execCommand("copy");
-            } catch (e) {
-            }
-          }
-          toast(ok ? "已复制到剪贴板" : "复制失败，请手动全选复制");
-        }));
-      } else {
-        foot.appendChild(modalBtn("导入", true, function() {
-          try {
-            var obj = JSON.parse(ta.value);
-            if (!obj || obj.app !== "link-open-controller") {
-              throw new Error("不是本脚本导出的配置");
-            }
-            var mode = ruleModeSel && ruleModeSel.value === "replace" ? "replace" : "merge";
-            applyImportedConfig(obj, mode);
-            closeModal();
-            toast("导入完成（站点规则：" + (mode === "replace" ? "覆盖" : "合并") + "）");
-          } catch (err) {
-            toast("导入失败：" + (err && err.message || "格式错误"));
-          }
-        }));
-      }
-      foot.appendChild(modalBtn("关闭", false, closeModal));
-      shell.wrap.appendChild(ta);
-      shell.wrap.appendChild(foot);
-      if (isExport) {
-        try {
-          ta.select();
-        } catch (e) {
-        }
-      }
-    }
-    function buildFab() {
-      fab = document.createElement("button");
-      fab.type = "button";
-      fab.id = FAB_ID;
-      fab.style.zIndex = "2147483646";
-      fab.setAttribute("aria-controls", PANEL_ID);
-      var icon = document.createElement("img");
-      icon.src = ICON_SKINS[currentIcon];
-      icon.alt = "";
-      icon.setAttribute("aria-hidden", "true");
-      icon.draggable = false;
-      fab.appendChild(icon);
-      fab.addEventListener("click", function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        if (suppressClick) {
-          suppressClick = false;
-          return;
-        }
-        setOpen(!popoverOpen);
-      });
-      document.body.appendChild(fab);
-      restoreFabPosition();
-      enableFabDrag();
-    }
-    function clampFabPosition(x, y) {
-      var w = fab.offsetWidth || FAB_SIZE;
-      var h = fab.offsetHeight || FAB_SIZE;
+    };
+  }
+
+  // src/ui/fab.js
+  var PANEL_ID4 = "loc-panel";
+  var FAB_ID4 = "loc-fab";
+  var GAP = 8;
+  var DRAG_THRESHOLD = 4;
+  var SNAP_EDGE = 24;
+  var FAB_IDLE_DELAY = 3e3;
+  var FAB_MIN = 40;
+  var FAB_MAX = 120;
+  var FAB_DEFAULT = 80;
+  var WEB_FS_SELECTORS = [
+    ".bilibili-player-web-fullscreen",
+    "#bilibili-player.web-fullscreen",
+    ".bwp-player-web-fullscreen",
+    ".web-fullscreen",
+    ".web-full-screen",
+    ".is-webfullscreen",
+    ".player-webfullscreen"
+  ];
+  var WEB_FS_COVER = 0.9;
+  var WEB_FS_MAX_DEPTH = 12;
+  var PLAYER_LIKE_RE = /player|fullscreen|video|bwp-/i;
+  function createFab(ctx2) {
+    var panelEl = ctx2.panelEl;
+    var el = document.createElement("button");
+    el.type = "button";
+    el.id = FAB_ID4;
+    el.style.zIndex = "2147483646";
+    el.setAttribute("aria-controls", PANEL_ID4);
+    var img = document.createElement("img");
+    img.src = ICON_SKINS[ctx2.cfg.ui.icon] || ICON_SKINS[0];
+    img.alt = "";
+    img.setAttribute("aria-hidden", "true");
+    img.draggable = false;
+    el.appendChild(img);
+    var fabSize = ctx2.cfg.ui.size || FAB_DEFAULT;
+    var popoverOpen = ctx2.cfg.ui.open === 1;
+    var lastNormalPos = null;
+    var wasFullscreen = false;
+    var webFullscreen = false;
+    var suppressClick = false;
+    var idleTimer = null;
+    function clampPos(x, y) {
+      var w = el.offsetWidth || fabSize;
+      var h = el.offsetHeight || fabSize;
       return {
         x: Math.min(Math.max(0, x), Math.max(0, window.innerWidth - w)),
         y: Math.min(Math.max(0, y), Math.max(0, window.innerHeight - h))
       };
     }
-    function isRendered(el) {
-      return !!(el && el.offsetWidth && el.offsetHeight);
+    function isRendered(node) {
+      return !!(node && node.offsetWidth && node.offsetHeight);
     }
-    function readFabPos() {
-      if (!isRendered(fab)) return null;
-      var r = fab.getBoundingClientRect();
+    function readPos() {
+      if (!isRendered(el)) return null;
+      var r = el.getBoundingClientRect();
       return { x: r.left, y: r.top };
     }
-    function persistFabPosition() {
-      var p = readFabPos();
+    function persistPos() {
+      var p = readPos();
       if (!p) return;
       lastNormalPos = { x: p.x, y: p.y };
-      storage.set(KEY_POS, JSON.stringify({
-        x: Math.round(p.x),
-        y: Math.round(p.y)
-      }));
+      ctx2.setPos({ x: Math.round(p.x), y: Math.round(p.y) });
     }
-    function restoreFabPosition() {
+    function restorePos() {
       var pos = lastNormalPos;
-      if (!pos) {
-        try {
-          pos = JSON.parse(storage.get(KEY_POS, null));
-        } catch (e) {
-          pos = null;
-        }
-      }
+      if (!pos) pos = ctx2.cfg.ui.pos;
       if (!pos || typeof pos.x !== "number" || typeof pos.y !== "number") {
         pos = {
-          x: window.innerWidth - (fab.offsetWidth || FAB_SIZE) - 16,
-          y: window.innerHeight - (fab.offsetHeight || FAB_SIZE) - 16
+          x: window.innerWidth - (el.offsetWidth || fabSize) - 16,
+          y: window.innerHeight - (el.offsetHeight || fabSize) - 16
         };
       }
-      var p = clampFabPosition(pos.x, pos.y);
-      fab.style.left = p.x + "px";
-      fab.style.top = p.y + "px";
-      fab.style.right = "auto";
-      fab.style.bottom = "auto";
+      var p = clampPos(pos.x, pos.y);
+      el.style.left = p.x + "px";
+      el.style.top = p.y + "px";
+      el.style.right = "auto";
+      el.style.bottom = "auto";
       return p;
     }
-    var SD_THRESHOLD = 8;
-    var SD_FG_DISTANCE = 48;
-    var sdState = null;
-    var sdSuppressClick = false;
-    var sdHintEl = null;
-    function loadSdOffSites() {
-      try {
-        var arr = JSON.parse(storage.get(KEY_SD_OFF, "[]"));
-        if (!Array.isArray(arr)) return [];
-        return arr.filter(function(x) {
-          return typeof x === "string" && x;
-        });
-      } catch (e) {
-        return [];
+    function applySize(size, keepStable) {
+      size = parseInt(size, 10);
+      if (!(size >= FAB_MIN && size <= FAB_MAX)) size = FAB_DEFAULT;
+      fabSize = size;
+      el.style.width = size + "px";
+      el.style.height = size + "px";
+      var pos = readPos();
+      if (pos) {
+        var c = clampPos(pos.x, pos.y);
+        el.style.left = c.x + "px";
+        el.style.top = c.y + "px";
+        if (!keepStable && popoverOpen && !isFullscreenNow() && !webFullscreen) position();
       }
+      return size;
     }
-    function saveSdOffSites() {
-      storage.set(KEY_SD_OFF, JSON.stringify(sdOffSites));
-    }
-    function sdDisabledHere() {
-      var host = currentHostname();
-      return host ? sdOffSites.indexOf(host) !== -1 : false;
-    }
-    function sdHint(text) {
-      if (!sdHintEl) {
-        sdHintEl = document.createElement("div");
-        sdHintEl.id = "loc-drag-hint";
-        document.body.appendChild(sdHintEl);
+    function scheduleIdle() {
+      if (idleTimer) {
+        clearTimeout(idleTimer);
+        idleTimer = null;
       }
-      sdHintEl.textContent = text;
-      sdHintEl.classList.add("loc-drag-hint-on");
-    }
-    function sdHintMove(x, y) {
-      if (!sdHintEl) return;
-      sdHintEl.style.left = x + "px";
-      sdHintEl.style.top = y + 18 + "px";
-    }
-    function sdHintHide() {
-      if (sdHintEl && sdHintEl.parentNode) sdHintEl.parentNode.removeChild(sdHintEl);
-      sdHintEl = null;
-    }
-    function sdCleanup() {
-      document.removeEventListener("pointermove", onSdMove, true);
-      document.removeEventListener("pointerup", onSdUp, true);
-      document.removeEventListener("pointercancel", onSdCancel, true);
-      document.removeEventListener("dragstart", onSdDragStart, true);
-      document.removeEventListener("selectstart", onSdSelectStart, true);
-    }
-    function onSdSelectStart(e) {
-      if (sdState && sdState.moved) e.preventDefault();
-    }
-    function onSdDragStart(e) {
-      if (sdState) {
-        e.preventDefault();
-        e.stopPropagation();
-      }
-    }
-    function onSdDown(e) {
-      if (challengeMode) return;
-      sdSuppressClick = false;
-      if (!superDragOn || sdState) return;
-      if (e.button !== 0) return;
-      if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-      if (e.defaultPrevented) return;
-      if (isComicLoomsActive() || sdDisabledHere()) return;
-      var t = e.target;
-      if (!t || !t.closest) return;
-      var a = t.closest("a");
-      if (!a) return;
-      if (a.closest && a.closest("#" + PANEL_ID + ",#" + FAB_ID + ",#" + RULES_ID)) return;
-      if (a.hasAttribute("data-loc-self") || a.hasAttribute("download")) return;
-      var url = getAnchorUrl(a);
-      if (!url || shouldSkip(a, url)) return;
-      sdState = {
-        x: e.clientX,
-        y: e.clientY,
-        url,
-        pid: e.pointerId,
-        moved: false,
-        fg: false
-      };
-      document.addEventListener("pointermove", onSdMove, true);
-      document.addEventListener("pointerup", onSdUp, true);
-      document.addEventListener("pointercancel", onSdCancel, true);
-      document.addEventListener("dragstart", onSdDragStart, true);
-      document.addEventListener("selectstart", onSdSelectStart, true);
-    }
-    function onSdMove(e) {
-      if (!sdState || e.pointerId !== sdState.pid) return;
-      var dx = e.clientX - sdState.x;
-      var dy = e.clientY - sdState.y;
-      if (!sdState.moved) {
-        if (Math.hypot(dx, dy) < SD_THRESHOLD) return;
-        sdState.moved = true;
-      }
-      if (e.cancelable) e.preventDefault();
-      var fg = dy < -SD_FG_DISTANCE;
-      if (fg !== sdState.fg || !sdHintEl) {
-        sdState.fg = fg;
-        sdHint(fg ? "松手：前台新窗" : "松手：后台新窗");
-      }
-      sdHintMove(e.clientX, e.clientY);
-    }
-    function onSdUp(e) {
-      sdCleanup();
-      var s = sdState;
-      sdState = null;
-      sdHintHide();
-      if (!s) return;
-      if (!s.moved) return;
-      if (e && e.cancelable) e.preventDefault();
-      sdSuppressClick = true;
-      setTimeout(function() {
-        sdSuppressClick = false;
-      }, 200);
-      openLink(s.url, !!s.fg);
-    }
-    function onSdCancel() {
-      sdCleanup();
-      sdState = null;
-      sdHintHide();
-    }
-    function enableSuperDrag() {
-      if (superDragBound) return;
-      superDragBound = true;
-      document.addEventListener("pointerdown", onSdDown, true);
-    }
-    var superDragBound = false;
-    var suppressClick = false;
-    var SNAP_EDGE = 24;
-    var FAB_IDLE_DELAY = 3e3;
-    var fabIdleTimer = null;
-    function scheduleFabIdle() {
-      if (!fab) return;
-      if (fabIdleTimer) {
-        clearTimeout(fabIdleTimer);
-        fabIdleTimer = null;
-      }
-      fab.classList.remove("loc-fab-idle");
-      fabIdleTimer = setTimeout(function() {
-        fabIdleTimer = null;
-        if (!popoverOpen && !fab.classList.contains("loc-grabbing")) {
-          fab.classList.add("loc-fab-idle");
+      el.classList.remove("loc-fab-idle");
+      idleTimer = setTimeout(function() {
+        idleTimer = null;
+        if (!popoverOpen && !el.classList.contains("loc-grabbing")) {
+          el.classList.add("loc-fab-idle");
         }
       }, FAB_IDLE_DELAY);
     }
-    function snapFabToEdge(p) {
-      var w = fab.offsetWidth || FAB_SIZE;
-      var h = fab.offsetHeight || FAB_SIZE;
+    function snapToEdge(p) {
+      var w = el.offsetWidth || fabSize;
+      var h = el.offsetHeight || fabSize;
       var vw = window.innerWidth;
       var vh = window.innerHeight;
       var x = p.x;
@@ -1651,24 +1498,17 @@
       else if (vw - (x + w) < SNAP_EDGE) x = vw - w;
       if (y < SNAP_EDGE) y = 0;
       else if (vh - (y + h) < SNAP_EDGE) y = vh - h;
-      return clampFabPosition(x, y);
+      return clampPos(x, y);
     }
-    function enableFabDrag() {
-      var startX = 0;
-      var startY = 0;
-      var offX = 0;
-      var offY = 0;
-      var moved = false;
-      var rafId = 0;
-      var pendingX = 0;
-      var pendingY = 0;
-      var activePointerId = null;
-      fab.addEventListener("pointerdown", function(e) {
-        if (challengeMode) return;
+    function enableDrag() {
+      var startX = 0, startY = 0, offX = 0, offY = 0, moved = false;
+      var rafId = 0, pendingX = 0, pendingY = 0, activePointerId = null;
+      el.addEventListener("pointerdown", function(e) {
+        if (isActive()) return;
         if (e.button !== 0) return;
         e.preventDefault();
         suppressClick = false;
-        var rect = fab.getBoundingClientRect();
+        var rect = el.getBoundingClientRect();
         startX = e.clientX;
         startY = e.clientY;
         offX = e.clientX - rect.left;
@@ -1676,17 +1516,17 @@
         moved = false;
         activePointerId = e.pointerId;
         try {
-          fab.setPointerCapture(e.pointerId);
+          el.setPointerCapture(e.pointerId);
         } catch (err) {
         }
-        fab.addEventListener("pointermove", onMove);
-        fab.addEventListener("pointerup", onUp);
-        fab.addEventListener("pointercancel", onUp);
+        el.addEventListener("pointermove", onMove);
+        el.addEventListener("pointerup", onUp);
+        el.addEventListener("pointercancel", onUp);
       });
       function onMove(e) {
         if (!moved && Math.hypot(e.clientX - startX, e.clientY - startY) > DRAG_THRESHOLD) {
           moved = true;
-          fab.classList.add("loc-grabbing");
+          el.classList.add("loc-grabbing");
         }
         if (!moved) return;
         pendingX = e.clientX - offX;
@@ -1695,27 +1535,22 @@
       }
       function applyFrame() {
         rafId = 0;
-        var p = clampFabPosition(pendingX, pendingY);
-        fab.style.left = p.x + "px";
-        fab.style.top = p.y + "px";
+        var p = clampPos(pendingX, pendingY);
+        el.style.left = p.x + "px";
+        el.style.top = p.y + "px";
         if (popoverOpen) {
-          var fw = fab.offsetWidth || FAB_SIZE;
-          var fh = fab.offsetHeight || FAB_SIZE;
-          positionPopover({
-            left: p.x,
-            top: p.y,
-            right: p.x + fw,
-            bottom: p.y + fh
-          });
+          var fw = el.offsetWidth || fabSize;
+          var fh = el.offsetHeight || fabSize;
+          position({ left: p.x, top: p.y, right: p.x + fw, bottom: p.y + fh });
         }
       }
       function onUp() {
-        fab.removeEventListener("pointermove", onMove);
-        fab.removeEventListener("pointerup", onUp);
-        fab.removeEventListener("pointercancel", onUp);
+        el.removeEventListener("pointermove", onMove);
+        el.removeEventListener("pointerup", onUp);
+        el.removeEventListener("pointercancel", onUp);
         if (activePointerId !== null) {
           try {
-            fab.releasePointerCapture(activePointerId);
+            el.releasePointerCapture(activePointerId);
           } catch (e) {
           }
           activePointerId = null;
@@ -1726,46 +1561,79 @@
           applyFrame();
         }
         if (moved) {
-          fab.classList.remove("loc-grabbing");
-          var cur = readFabPos();
+          el.classList.remove("loc-grabbing");
+          var cur = readPos();
           if (cur) {
-            var snap = snapFabToEdge(cur);
+            var snap = snapToEdge(cur);
             if (Math.abs(snap.x - cur.x) > 0.5 || Math.abs(snap.y - cur.y) > 0.5) {
-              fab.style.left = snap.x + "px";
-              fab.style.top = snap.y + "px";
-              if (popoverOpen) positionPopover();
+              el.style.left = snap.x + "px";
+              el.style.top = snap.y + "px";
+              if (popoverOpen) position();
             }
           }
-          persistFabPosition();
+          persistPos();
           suppressClick = true;
         }
-        scheduleFabIdle();
+        scheduleIdle();
       }
     }
-    function setOpen(v) {
-      popoverOpen = !!v;
-      storage.set(KEY_OPEN, popoverOpen ? 1 : 0);
-      syncPopover();
-      if (popoverOpen) {
-        if (fab) fab.classList.remove("loc-fab-idle");
-      } else {
-        scheduleFabIdle();
+    function position(fabRect) {
+      var r = fabRect || null;
+      if (!r) {
+        if (!isRendered(el)) return false;
+        r = el.getBoundingClientRect();
       }
+      var vw = window.innerWidth;
+      var vh = window.innerHeight;
+      var pw = panelEl.offsetWidth || 200;
+      var ph = panelEl.offsetHeight || 120;
+      var space = { above: r.top, left: r.left, below: vh - r.bottom, right: vw - r.right };
+      var need = { above: ph + GAP, below: ph + GAP, left: pw + GAP, right: pw + GAP };
+      var order = ["above", "left", "below", "right"];
+      var dir = "";
+      for (var i = 0; i < order.length; i++) {
+        if (space[order[i]] >= need[order[i]]) {
+          dir = order[i];
+          break;
+        }
+      }
+      if (!dir) {
+        var best = order[0];
+        for (var j = 1; j < order.length; j++) {
+          if (space[order[j]] > space[best]) best = order[j];
+        }
+        dir = best;
+      }
+      ctx2.panel.arrange(dir === "below");
+      var x, y;
+      if (dir === "above") {
+        x = r.right - pw;
+        y = r.top - GAP - ph;
+      } else if (dir === "below") {
+        x = r.right - pw;
+        y = r.bottom + GAP;
+      } else if (dir === "left") {
+        x = r.left - GAP - pw;
+        y = r.bottom - ph;
+      } else {
+        x = r.right + GAP;
+        y = r.bottom - ph;
+      }
+      x = Math.min(Math.max(0, x), Math.max(0, vw - pw));
+      y = Math.min(Math.max(0, y), Math.max(0, vh - ph));
+      panelEl.style.left = x + "px";
+      panelEl.style.top = y + "px";
+      panelEl.style.transformOrigin = {
+        above: "bottom right",
+        below: "top right",
+        left: "bottom right",
+        right: "bottom left"
+      }[dir];
+      return true;
     }
     function isFullscreenNow() {
       return !!(document.fullscreenElement || document.webkitFullscreenElement);
     }
-    var WEB_FS_SELECTORS = [
-      ".bilibili-player-web-fullscreen",
-      "#bilibili-player.web-fullscreen",
-      ".bwp-player-web-fullscreen",
-      ".web-fullscreen",
-      ".web-full-screen",
-      ".is-webfullscreen",
-      ".player-webfullscreen"
-    ];
-    var WEB_FS_COVER = 0.9;
-    var WEB_FS_MAX_DEPTH = 12;
     function detectWebFullscreen() {
       try {
         var matched = null;
@@ -1799,7 +1667,6 @@
     }
     var webFsScheduled = false;
     var webFsCandidates = [];
-    var PLAYER_LIKE_RE = /player|fullscreen|video|bwp-/i;
     function isPlayerRelated(node) {
       var depth = 0;
       while (node && node.nodeType === 1 && node !== document.body && depth < 8) {
@@ -1814,7 +1681,7 @@
       if (nodes) {
         for (var i = 0; i < nodes.length && webFsCandidates.length < 16; i++) {
           var n = nodes[i];
-          if (n.nodeType === 1 && n.closest && !n.closest("#" + PANEL_ID + ",#" + FAB_ID)) {
+          if (n.nodeType === 1 && n.closest && !n.closest("#" + PANEL_ID4 + ",#" + FAB_ID4)) {
             webFsCandidates.push(n);
           }
         }
@@ -1850,580 +1717,766 @@
       var v = detectWebFullscreen();
       if (v !== webFullscreen) {
         webFullscreen = v;
-        syncPopover();
+        sync();
       }
     }
-    function enableWebFullscreenAware() {
-      var observer = new MutationObserver(function(mutations) {
-        if (challengeMode) return;
-        var nodes = [];
-        for (var i = 0; i < mutations.length; i++) nodes.push(mutations[i].target);
-        scheduleWebFsCheck(nodes);
-      });
-      observer.observe(document.documentElement, {
-        attributes: true,
-        attributeFilter: ["class", "style"],
-        subtree: true
-      });
-      scheduleWebFsCheck(null);
-    }
-    function onViewportResize() {
-      if (isRendered(fab)) {
-        var r = fab.getBoundingClientRect();
-        var p = clampFabPosition(r.left, r.top);
-        fab.style.left = p.x + "px";
-        fab.style.top = p.y + "px";
-        if (popoverOpen) syncPopover();
-      }
-      scheduleWebFsCheck(null);
-    }
-    function positionPopover(fabRect) {
-      var r = fabRect || null;
-      if (!r) {
-        if (!isRendered(fab)) return false;
-        r = fab.getBoundingClientRect();
-      }
-      var vw = window.innerWidth;
-      var vh = window.innerHeight;
-      var pw = panel.offsetWidth || PANEL_W;
-      var ph = panel.offsetHeight || 120;
-      var space = {
-        above: r.top,
-        left: r.left,
-        below: vh - r.bottom,
-        right: vw - r.right
-      };
-      var need = {
-        above: ph + GAP,
-        below: ph + GAP,
-        left: pw + GAP,
-        right: pw + GAP
-      };
-      var order = ["above", "left", "below", "right"];
-      var dir = "";
-      for (var i = 0; i < order.length; i++) {
-        if (space[order[i]] >= need[order[i]]) {
-          dir = order[i];
-          break;
-        }
-      }
-      if (!dir) {
-        var best = order[0];
-        for (var j = 1; j < order.length; j++) {
-          if (space[order[j]] > space[best]) best = order[j];
-        }
-        dir = best;
-      }
-      arrangeSections(dir === "below");
-      var x;
-      var y;
-      if (dir === "above") {
-        x = r.right - pw;
-        y = r.top - GAP - ph;
-      } else if (dir === "below") {
-        x = r.right - pw;
-        y = r.bottom + GAP;
-      } else if (dir === "left") {
-        x = r.left - GAP - pw;
-        y = r.bottom - ph;
-      } else {
-        x = r.right + GAP;
-        y = r.bottom - ph;
-      }
-      x = Math.min(Math.max(0, x), Math.max(0, vw - pw));
-      y = Math.min(Math.max(0, y), Math.max(0, vh - ph));
-      panel.style.left = x + "px";
-      panel.style.top = y + "px";
-      panel.style.transformOrigin = {
-        above: "bottom right",
-        below: "top right",
-        left: "bottom right",
-        right: "bottom left"
-      }[dir];
-      return true;
-    }
-    function syncPopover() {
-      if (!panel || !fab) return;
+    function sync() {
+      if (!panelEl || !el) return;
       var isFs = isFullscreenNow();
       var hidden = isFs || webFullscreen;
       var justEntered = isFs && !wasFullscreen;
       var justExited = !isFs && wasFullscreen;
       wasFullscreen = isFs;
-      if (justEntered) {
-        persistFabPosition();
-      }
-      panel.classList.toggle("loc-fs-hidden", hidden);
-      fab.classList.toggle("loc-fs-hidden", hidden);
+      if (justEntered) persistPos();
+      panelEl.classList.toggle("loc-fs-hidden", hidden);
+      el.classList.toggle("loc-fs-hidden", hidden);
       var shouldShow = !hidden && popoverOpen;
-      if (justExited) {
-        restoreFabPosition();
-      }
-      if (shouldShow) {
-        positionPopover();
-      }
-      panel.classList.toggle("loc-open", shouldShow);
-      fab.classList.toggle("loc-on", popoverOpen);
-      fab.setAttribute("aria-expanded", shouldShow ? "true" : "false");
-      fab.title = popoverOpen ? "点击隐藏链接控制面板" : "点击显示链接控制面板";
+      if (justExited) restorePos();
+      if (shouldShow) position();
+      panelEl.classList.toggle("loc-open", shouldShow);
+      el.classList.toggle("loc-on", popoverOpen);
+      el.setAttribute("aria-expanded", shouldShow ? "true" : "false");
+      el.title = popoverOpen ? "点击隐藏链接控制面板" : "点击显示链接控制面板";
     }
-    function enableFullscreenAware() {
-      document.addEventListener("fullscreenchange", syncPopover);
-      document.addEventListener("webkitfullscreenchange", syncPopover);
+    function setOpen(v) {
+      popoverOpen = !!v;
+      ctx2.persistOpen(popoverOpen);
+      sync();
+      if (popoverOpen) el.classList.remove("loc-fab-idle");
+      else scheduleIdle();
     }
-    function enableViewportAware() {
-      window.addEventListener("resize", onViewportResize);
+    function forceClose() {
+      if (!popoverOpen) return;
+      popoverOpen = false;
+      sync();
     }
-    var LINKIFY_SKIP_TAGS = {
-      SCRIPT: 1,
-      STYLE: 1,
-      TEXTAREA: 1,
-      INPUT: 1,
-      SELECT: 1,
-      OPTION: 1,
-      NOSCRIPT: 1,
-      A: 1,
-      BUTTON: 1,
-      TITLE: 1,
-      SVG: 1
-    };
-    var LINKIFY_TRAIL = ".,!?;:，。、！？；：…";
-    var LINKIFY_PAIRS = {
-      ")": "(",
-      "]": "[",
-      "}": "{",
-      "）": "（",
-      "】": "【",
-      "」": "「",
-      "』": "「"
-    };
-    var LINKIFY_MAX_NODES = 400;
-    var LINKIFY_MAX_ROOTS = 30;
-    var linkifyObserver = null;
-    var linkifyPending = [];
-    var linkifyRafScheduled = false;
-    var linkifyGuard = false;
-    var linkifySeen = null;
-    try {
-      linkifySeen = /* @__PURE__ */ new WeakSet();
-    } catch (e) {
-      linkifySeen = null;
-    }
-    function createLinkifyRe() {
-      return /https?:\/\/[^\s<>"']+/gi;
-    }
-    function trimLinkifyUrl(raw) {
-      var end = raw.length;
-      while (end > 0) {
-        var ch = raw.charAt(end - 1);
-        if (LINKIFY_TRAIL.indexOf(ch) !== -1) {
-          end--;
-          continue;
-        }
-        var opener = LINKIFY_PAIRS[ch];
-        if (opener) {
-          var openCount = 0, closeCount = 0;
-          for (var k = 0; k < end; k++) {
-            if (raw.charAt(k) === opener) openCount++;
-            if (raw.charAt(k) === ch) closeCount++;
-          }
-          if (closeCount > openCount) {
-            end--;
-            continue;
-          }
-        }
-        break;
-      }
-      return raw.slice(0, end);
-    }
-    function isLinkifyEditable(el) {
-      while (el) {
-        if (el.isContentEditable === true) return true;
-        if (el.getAttribute) {
-          var ce = el.getAttribute("contenteditable");
-          if (ce === "" || ce === "true") return true;
-        }
-        el = el.parentElement;
-      }
-      return false;
-    }
-    function linkifyTextNode(node) {
-      if (linkifySeen && linkifySeen.has(node)) return;
-      var text = node.nodeValue;
-      var re = createLinkifyRe();
-      var match, last = 0, frag = null, changed = false;
-      while (match = re.exec(text)) {
-        var rawUrl = match[0];
-        var url = trimLinkifyUrl(rawUrl);
-        if (url.length < 10) continue;
-        var endIdx = match.index + url.length;
-        if (!frag) frag = document.createDocumentFragment();
-        if (match.index > last) {
-          frag.appendChild(document.createTextNode(text.slice(last, match.index)));
-        }
-        var a = document.createElement("a");
-        a.href = url;
-        a.className = "loc-linkified";
-        a.textContent = url;
-        frag.appendChild(a);
-        last = endIdx;
-        changed = true;
-      }
-      if (!changed || !frag) return;
-      if (last < text.length) {
-        frag.appendChild(document.createTextNode(text.slice(last)));
-      }
-      if (linkifySeen) linkifySeen.add(node);
-      var parent = node.parentNode;
-      if (parent) {
-        linkifyGuard = true;
-        parent.replaceChild(frag, node);
-        linkifyGuard = false;
-      }
-    }
-    function linkifyScan(root) {
-      if (!root || !root.nodeType) return;
-      try {
-        var walker = document.createTreeWalker(
-          root,
-          NodeFilter.SHOW_TEXT,
-          {
-            acceptNode: function(n) {
-              var v = n.nodeValue;
-              if (!v || v.length < 10) return NodeFilter.FILTER_REJECT;
-              if (linkifySeen && linkifySeen.has(n)) return NodeFilter.FILTER_REJECT;
-              var p = n.parentElement;
-              if (!p) return NodeFilter.FILTER_REJECT;
-              if (LINKIFY_SKIP_TAGS[p.tagName]) return NodeFilter.FILTER_REJECT;
-              if (p.closest && p.closest("a,#" + PANEL_ID + ",#" + FAB_ID)) {
-                return NodeFilter.FILTER_REJECT;
-              }
-              if (isLinkifyEditable(p)) return NodeFilter.FILTER_REJECT;
-              var re = createLinkifyRe();
-              return re.test(v) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
-            }
-          }
-        );
-        var nodes = [];
-        var cur;
-        while (cur = walker.nextNode()) {
-          nodes.push(cur);
-          if (nodes.length >= LINKIFY_MAX_NODES) break;
-        }
-        for (var i = 0; i < nodes.length; i++) {
-          linkifyTextNode(nodes[i]);
-        }
-      } catch (e) {
-      }
-    }
-    function scheduleLinkifyFlush() {
-      if (linkifyRafScheduled) return;
-      linkifyRafScheduled = true;
-      var raf = window.requestAnimationFrame || function(cb) {
-        return window.setTimeout(function() {
-          cb(Date.now());
-        }, 16);
-      };
-      raf(function() {
-        linkifyRafScheduled = false;
-        var batch = linkifyPending;
-        linkifyPending = [];
-        var roots = [];
-        var i, j, n, r, dup;
-        for (i = 0; i < batch.length; i++) {
-          n = batch[i];
-          r = n.nodeType === 3 ? n.parentNode : n;
-          if (!r || !r.nodeType) continue;
-          dup = false;
-          for (j = 0; j < roots.length; j++) {
-            if (roots[j] === r || roots[j].contains(r)) {
-              dup = true;
-              break;
-            }
-          }
-          if (!dup) roots.push(r);
-          if (roots.length >= LINKIFY_MAX_ROOTS) {
-            i++;
-            break;
-          }
-        }
-        for (; i < batch.length; i++) {
-          linkifyPending.push(batch[i]);
-        }
-        if (linkifyPending.length) scheduleLinkifyFlush();
-        linkifyGuard = true;
-        for (var t = 0; t < roots.length; t++) {
-          linkifyScan(roots[t]);
-        }
-        linkifyGuard = false;
-      });
-    }
-    function onLinkifyMutations(mutations) {
-      if (linkifyGuard || challengeMode) return;
-      if (isComicLoomsActive()) {
-        disableLinkify();
+    el.addEventListener("click", function(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      if (suppressClick) {
+        suppressClick = false;
         return;
       }
-      for (var i = 0; i < mutations.length; i++) {
-        var m = mutations[i];
-        if (m.type === "childList") {
-          for (var j = 0; j < m.addedNodes.length; j++) {
-            var node = m.addedNodes[j];
-            if (node.nodeType === 1 || node.nodeType === 3) {
-              linkifyPending.push(node);
-            }
-          }
-        } else if (m.type === "characterData") {
-          linkifyPending.push(m.target);
+      if (isActive()) return;
+      setOpen(!popoverOpen);
+    });
+    document.addEventListener("fullscreenchange", sync);
+    document.addEventListener("webkitfullscreenchange", sync);
+    window.addEventListener("resize", function() {
+      if (isRendered(el)) {
+        var r = el.getBoundingClientRect();
+        var p = clampPos(r.left, r.top);
+        el.style.left = p.x + "px";
+        el.style.top = p.y + "px";
+        if (popoverOpen) sync();
+      }
+      scheduleWebFsCheck(null);
+    });
+    var fsObserver = new MutationObserver(function(mutations) {
+      if (isActive()) return;
+      var nodes = [];
+      for (var i = 0; i < mutations.length; i++) nodes.push(mutations[i].target);
+      scheduleWebFsCheck(nodes);
+    });
+    fsObserver.observe(document.documentElement, {
+      attributes: true,
+      attributeFilter: ["class", "style"],
+      subtree: true
+    });
+    scheduleWebFsCheck(null);
+    onChange(function(on) {
+      if (on) forceClose();
+    });
+    document.body.appendChild(el);
+    restorePos();
+    enableDrag();
+    return {
+      el,
+      setOpen,
+      isOpen: function() {
+        return popoverOpen;
+      },
+      sync,
+      position,
+      applySize,
+      scheduleIdle,
+      setIcon: function(idx) {
+        img.src = ICON_SKINS[idx] || ICON_SKINS[0];
+      }
+    };
+  }
+
+  // src/runtime/boot.js
+  var booted = false;
+  function boot(ctx2) {
+    if (booted) return;
+    booted = true;
+    init(ctx2);
+    if (ctx2.cfg.behavior.linkify === 1) enable(ctx2);
+    if (window.top === window.self && !document.getElementById("loc-panel") && document.body) {
+      injectStyles();
+      ctx2.panel = createPanel(ctx2);
+      ctx2.panelEl = ctx2.panel.el;
+      document.body.appendChild(ctx2.panel.el);
+      ctx2.fab = createFab(ctx2);
+      ctx2.fab.applySize(ctx2.cfg.ui.size, false);
+      ctx2.panel.refresh();
+      ctx2.fab.sync();
+      ctx2.fab.scheduleIdle();
+      ctx2.registerMenus();
+      startPresenceWatch();
+    }
+  }
+  function init2(ctx2) {
+    try {
+      if (isCloudflareOwnFrame()) return;
+      if (window.top === window.self && !document.getElementById("loc-panel")) {
+        if (isCloudflareChallenge()) {
+          watchThenBoot(function() {
+            boot(ctx2);
+          });
+          return;
         }
+        if (!document.body && document.readyState === "loading") return;
       }
-      if (linkifyPending.length) scheduleLinkifyFlush();
-    }
-    function enableLinkify() {
-      if (linkifyObserver || !document.body) return;
-      if (isComicLoomsActive()) return;
-      linkifyGuard = true;
-      linkifyScan(document.body);
-      linkifyGuard = false;
-      linkifyObserver = new MutationObserver(onLinkifyMutations);
-      linkifyObserver.observe(document.body, {
-        childList: true,
-        subtree: true,
-        characterData: true
-      });
-    }
-    function disableLinkify() {
-      if (linkifyObserver) {
-        linkifyObserver.disconnect();
-        linkifyObserver = null;
-      }
-      linkifyPending = [];
-    }
-    function isCloudflareChallenge() {
+      boot(ctx2);
+    } catch (err) {
       try {
-        var d = document;
-        if (typeof window._cf_chl_opt !== "undefined") return true;
-        if (d.getElementById("challenge-stage") || d.getElementById("challenge-running") || d.getElementById("challenge-error-text")) return true;
-        if (d.getElementById("challenge-form") || d.getElementById("cf-please-wait") || d.getElementById("cf-challenge-running")) return true;
-        var wrap = d.getElementById("cf-wrapper");
-        if (wrap && wrap.querySelector("#cf-content,.cf-turnstile,#turnstile-wrapper")) return true;
-        var scripts = d.getElementsByTagName("script");
-        for (var i = 0; i < scripts.length; i++) {
-          var src = scripts[i].src || "";
-          if (src.indexOf("/cdn-cgi/challenge-platform/") !== -1 && src.indexOf("orchestrate") !== -1) return true;
-        }
+        console.warn("[链接打开方式控制器] 初始化异常:", err);
+      } catch (x) {
+      }
+    }
+  }
+
+  // src/ui/modal.js
+  var import_rules2 = __toESM(require_rules());
+
+  // src/ui/toast.js
+  var TOAST_ID2 = "loc-toast";
+  var toastTimer = null;
+  function toast(msg) {
+    if (window.top !== window.self || !document.body) return;
+    try {
+      var el = document.getElementById(TOAST_ID2);
+      if (!el) {
+        el = document.createElement("div");
+        el.id = TOAST_ID2;
+        document.body.appendChild(el);
+      }
+      el.textContent = msg;
+      el.classList.add("loc-toast-on");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function() {
+        el.classList.remove("loc-toast-on");
+        toastTimer = null;
+      }, 1900);
+    } catch (e) {
+    }
+  }
+
+  // src/ui/modal.js
+  var RULES_ID3 = "loc-rules";
+  var modalEl = null;
+  var escHandler = null;
+  var currentKind = "";
+  function closeModal() {
+    if (escHandler) {
+      document.removeEventListener("keydown", escHandler, true);
+      escHandler = null;
+    }
+    if (modalEl && modalEl.parentNode) modalEl.parentNode.removeChild(modalEl);
+    modalEl = null;
+    currentKind = "";
+  }
+  function openShell(kind, titleText, hintText) {
+    closeModal();
+    currentKind = kind;
+    var wrap = document.createElement("div");
+    wrap.id = RULES_ID3;
+    var title = document.createElement("div");
+    title.className = "loc-m-title";
+    title.textContent = titleText;
+    var hint = document.createElement("div");
+    hint.className = "loc-m-hint";
+    hint.textContent = hintText;
+    wrap.appendChild(title);
+    wrap.appendChild(hint);
+    document.body.appendChild(wrap);
+    modalEl = wrap;
+    escHandler = function(e) {
+      if (e.key === "Escape") closeModal();
+    };
+    document.addEventListener("keydown", escHandler, true);
+    return { wrap, title };
+  }
+  function btn(text, primary, fn) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "loc-mini" + (primary ? " loc-primary" : "");
+    b.textContent = text;
+    b.addEventListener("click", fn);
+    return b;
+  }
+  function copyText(text) {
+    var ok = false;
+    if (typeof GM_setClipboard === "function") {
+      try {
+        GM_setClipboard(text, "text");
+        ok = true;
       } catch (e) {
       }
-      return false;
     }
-    function isCloudflareOwnFrame() {
+    if (!ok) {
       try {
-        var host = (location.hostname || "").toLowerCase();
-        var path = location.pathname || "";
-        if (host === "challenges.cloudflare.com" || /\.challenges\.cloudflare\.com$/.test(host)) return true;
-        if (path.indexOf("/cdn-cgi/challenge-platform/") !== -1) return true;
-        if (/\.cloudflare\.com$/.test(host) && path.indexOf("/cdn-cgi/") !== -1) return true;
-      } catch (e) {
-      }
-      return false;
-    }
-    var challengeMode = false;
-    function enterChallengeMode() {
-      if (challengeMode) return;
-      challengeMode = true;
-      try {
-        document.documentElement.classList.add("loc-challenge");
-      } catch (e) {
-      }
-      try {
-        if (popoverOpen) {
-          popoverOpen = false;
-          syncPopover();
-        }
-      } catch (e2) {
-      }
-    }
-    function leaveChallengeMode() {
-      if (!challengeMode) return;
-      challengeMode = false;
-      try {
-        document.documentElement.classList.remove("loc-challenge");
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        ok = document.execCommand("copy");
+        document.body.removeChild(ta);
       } catch (e) {
       }
     }
-    var challengePresenceTimer = null;
-    function watchChallengePresence() {
-      if (window.top !== window.self || challengePresenceTimer) return;
-      var startedAt = Date.now();
-      challengePresenceTimer = setInterval(function() {
-        var isCf = isCloudflareChallenge();
-        if (isCf && !challengeMode) enterChallengeMode();
-        else if (!isCf && challengeMode) leaveChallengeMode();
-        if (!challengeMode && Date.now() - startedAt > 15e3) {
-          clearInterval(challengePresenceTimer);
-          challengePresenceTimer = null;
-        }
-      }, 1e3);
+    return ok;
+  }
+  function renderList(ctx2, listEl, titleEl, highlight) {
+    listEl.textContent = "";
+    var rules = ctx2.cfg.rules;
+    titleEl.textContent = "站点规则 " + rules.length + "/" + import_rules2.default.RULE_MAX;
+    if (!rules.length) {
+      var empty = document.createElement("div");
+      empty.className = "loc-m-empty";
+      empty.textContent = "暂无规则，可在面板用「加为」快速添加";
+      listEl.appendChild(empty);
+      return;
     }
-    var menuIds = [];
-    var menusRegistered = false;
-    var hotkeyBound = false;
-    function clearMenus() {
-      if (typeof GM_unregisterMenuCommand !== "function") return;
-      for (var i = 0; i < menuIds.length; i++) {
+    var sorted = import_rules2.default.sortRules(rules);
+    for (var i = 0; i < sorted.length; i++) {
+      (function(item) {
+        var row = document.createElement("div");
+        row.className = "loc-m-item" + (highlight && item.pattern === highlight ? " loc-m-hi" : "");
+        var pe = document.createElement("span");
+        pe.className = "loc-m-pat";
+        pe.textContent = item.pattern;
+        pe.title = item.pattern;
+        var me = document.createElement("span");
+        me.className = "loc-m-mode";
+        me.textContent = MODE_LABELS[item.mode];
+        var del = document.createElement("button");
+        del.type = "button";
+        del.className = "loc-m-del";
+        del.textContent = "×";
+        del.title = "删除该规则";
+        del.addEventListener("click", function() {
+          ctx2.removeRule(item.pattern);
+          renderList(ctx2, listEl, titleEl, "");
+        });
+        row.appendChild(pe);
+        row.appendChild(me);
+        row.appendChild(del);
+        listEl.appendChild(row);
+      })(sorted[i]);
+    }
+  }
+  function openRules(ctx2, highlight) {
+    if (window.top !== window.self || !document.body) return;
+    if (currentKind === "rules") {
+      closeModal();
+      return;
+    }
+    var shell = openShell("rules", "站点规则", "规则优先于全局默认，越具体越优先（精确 host + 路径 > 精确 host > host 通配）。支持：example.com、*.example.com、example.com/docs/*");
+    var list = document.createElement("div");
+    list.className = "loc-m-list";
+    renderList(ctx2, list, shell.title, highlight || "");
+    var addRow = document.createElement("div");
+    addRow.className = "loc-m-add";
+    var input = document.createElement("input");
+    input.type = "text";
+    input.className = "loc-m-input";
+    input.placeholder = "如 example.com 或 *.example.com/docs/*";
+    input.setAttribute("aria-label", "站点规则");
+    var sel = document.createElement("select");
+    sel.setAttribute("aria-label", "新规则对应的打开模式");
+    for (var mi = 0; mi < MODE_LABELS.length; mi++) {
+      var op = document.createElement("option");
+      op.value = String(mi);
+      op.textContent = MODE_LABELS[mi];
+      sel.appendChild(op);
+    }
+    var errEl = document.createElement("div");
+    errEl.className = "loc-m-err";
+    var addBtn = btn("添加", true, function() {
+      var raw = input.value.trim();
+      if (!raw) {
+        errEl.textContent = "请输入规则，如 *.example.com";
+        return;
+      }
+      var norm = import_rules2.default.normalizePattern(raw);
+      if (!norm) {
+        errEl.textContent = "规则格式无效（示例：example.com、*.example.com、example.com/docs/*）";
+        return;
+      }
+      errEl.textContent = "";
+      ctx2.upsertRule(norm, parseInt(sel.value, 10));
+      input.value = "";
+      renderList(ctx2, list, shell.title, norm);
+      toast("已添加：" + norm);
+    });
+    input.addEventListener("keydown", function(e) {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        addBtn.click();
+      }
+    });
+    addRow.appendChild(input);
+    addRow.appendChild(sel);
+    addRow.appendChild(addBtn);
+    var foot = document.createElement("div");
+    foot.className = "loc-m-foot";
+    foot.appendChild(btn("清空全部", false, function() {
+      if (!ctx2.cfg.rules.length) {
+        toast("当前没有规则");
+        return;
+      }
+      ctx2.clearRules();
+      renderList(ctx2, list, shell.title, "");
+      toast("已清空全部站点规则");
+    }));
+    foot.appendChild(btn("关闭", false, closeModal));
+    shell.wrap.appendChild(list);
+    shell.wrap.appendChild(addRow);
+    shell.wrap.appendChild(errEl);
+    shell.wrap.appendChild(foot);
+  }
+  function openIo(ctx2, kind) {
+    if (window.top !== window.self || !document.body) return;
+    var isExport = kind === "export";
+    var shell = openShell(
+      isExport ? "export" : "import",
+      isExport ? "导出设置" : "导入设置",
+      isExport ? "包含全局模式、站点规则、让行名单、皮肤、透明度、尺寸、位置与各项开关（schema 3）。点击「复制」写入剪贴板。" : "粘贴此前导出的 JSON 后点击「导入」（兼容 v2 旧导出包；字段逐项校验，非法值忽略）。"
+    );
+    var ta = document.createElement("textarea");
+    ta.setAttribute("aria-label", isExport ? "导出的设置 JSON" : "待导入的设置 JSON");
+    if (isExport) {
+      ta.value = JSON.stringify(ctx2.buildExport(), null, 2);
+      ta.readOnly = true;
+    } else {
+      ta.placeholder = "在此粘贴 JSON…";
+    }
+    var ruleModeSel = null;
+    if (!isExport) {
+      var row = document.createElement("div");
+      row.className = "loc-m-add";
+      var label = document.createElement("span");
+      label.className = "loc-m-hint";
+      label.style.whiteSpace = "nowrap";
+      label.textContent = "站点规则";
+      ruleModeSel = document.createElement("select");
+      ruleModeSel.setAttribute("aria-label", "导入时站点规则的处理方式");
+      var optMerge = document.createElement("option");
+      optMerge.value = "merge";
+      optMerge.textContent = "合并（保留现有）";
+      var optReplace = document.createElement("option");
+      optReplace.value = "replace";
+      optReplace.textContent = "覆盖（清空后导入）";
+      ruleModeSel.appendChild(optMerge);
+      ruleModeSel.appendChild(optReplace);
+      ruleModeSel.value = "merge";
+      row.appendChild(label);
+      row.appendChild(ruleModeSel);
+      shell.wrap.appendChild(row);
+    }
+    var foot = document.createElement("div");
+    foot.className = "loc-m-foot";
+    if (isExport) {
+      foot.appendChild(btn("复制", true, function() {
+        toast(copyText(ta.value) ? "已复制到剪贴板" : "复制失败，请手动全选复制");
+      }));
+    } else {
+      foot.appendChild(btn("导入", true, function() {
         try {
-          GM_unregisterMenuCommand(menuIds[i]);
-        } catch (e) {
+          var obj = JSON.parse(ta.value);
+          if (!obj || obj.app !== "link-open-controller") throw new Error("不是本脚本导出的配置");
+          var mode = ruleModeSel && ruleModeSel.value === "replace" ? "replace" : "merge";
+          ctx2.importCfg(obj, mode);
+          closeModal();
+          toast("导入完成（站点规则：" + (mode === "replace" ? "覆盖" : "合并") + "）");
+        } catch (err) {
+          toast("导入失败：" + (err && err.message || "格式错误"));
         }
-      }
-      menuIds = [];
+      }));
     }
-    function regMenu(label, fn) {
+    foot.appendChild(btn("关闭", false, closeModal));
+    shell.wrap.appendChild(ta);
+    shell.wrap.appendChild(foot);
+    if (isExport) {
       try {
-        var id = GM_registerMenuCommand(label, fn);
-        if (id !== void 0 && id !== null) menuIds.push(id);
+        ta.select();
       } catch (e) {
       }
     }
-    function registerMenus() {
+  }
+  function openDiagnostics(ctx2) {
+    if (window.top !== window.self || !document.body) return;
+    if (currentKind === "diag") {
+      closeModal();
+      return;
+    }
+    var shell = openShell("diag", "诊断当前页", "当前页实时判定结果；最近决策仅保存在内存，不上传、不导出。");
+    var pre = document.createElement("div");
+    pre.className = "loc-diag";
+    pre.textContent = ctx2.buildDiagnosticText();
+    var foot = document.createElement("div");
+    foot.className = "loc-m-foot";
+    foot.appendChild(btn("复制诊断信息", true, function() {
+      toast(copyText(pre.textContent) ? "已复制诊断信息" : "复制失败，请手动全选复制");
+    }));
+    foot.appendChild(btn("关闭", false, closeModal));
+    shell.wrap.appendChild(pre);
+    shell.wrap.appendChild(foot);
+  }
+
+  // src/app.js
+  var ICON_COUNT = ICON_SKINS.length;
+  var cfg = loadCfg(ICON_COUNT);
+  var menuIds = [];
+  var menusRegistered = false;
+  function clamp(v, min, max, def) {
+    v = typeof v === "number" ? v : parseFloat(v);
+    if (!isFinite(v)) return def;
+    if (v < min) return min;
+    if (v > max) return max;
+    return v;
+  }
+  var ctx = {
+    get cfg() {
+      return cfg;
+    },
+    iconCount: ICON_COUNT,
+    icons: ICON_SKINS,
+    names: ICON_NAMES,
+    panel: null,
+    panelEl: null,
+    fab: null,
+    host: function() {
+      try {
+        return (location.hostname || "").toLowerCase();
+      } catch (e) {
+        return "";
+      }
+    },
+    path: function() {
+      try {
+        return location.pathname || "/";
+      } catch (e) {
+        return "/";
+      }
+    },
+    isSiteDisabled: function() {
+      var h = this.host();
+      return !!h && cfg.siteDisabled.indexOf(h) !== -1;
+    },
+    save: function() {
+      saveCfg(cfg);
+    },
+    refreshAll: function() {
+      if (this.panel) this.panel.refresh();
+    },
+    /* ---- 模式 / 规则 ---- */
+    applyMode: function(m) {
+      cfg.mode = import_rules3.default.normalizeMode(m);
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    quickRule: function(m) {
+      var host = this.host();
+      if (!host) return;
+      m = import_rules3.default.normalizeMode(m);
+      var existing = import_rules3.default.findRule(cfg.rules, host);
+      if (existing && existing.mode === m) {
+        import_rules3.default.removeRule(cfg.rules, host);
+        this.save();
+        this.refreshAll();
+        this.registerMenus();
+        toast("已移除本站规则：" + host);
+        return;
+      }
+      import_rules3.default.upsertRule(cfg.rules, host, m);
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+      toast("已将 " + host + " 加入规则：" + MODE_LABELS[m]);
+    },
+    upsertRule: function(pattern, mode) {
+      import_rules3.default.upsertRule(cfg.rules, pattern, mode);
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    removeRule: function(pattern) {
+      import_rules3.default.removeRule(cfg.rules, pattern);
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    clearRules: function() {
+      cfg.rules = [];
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    /* ---- 行为 / 外观 ---- */
+    setLinkify: function(on) {
+      on = !!on;
+      if (on && active()) {
+        toast("漫画织机生效的页面暂不启用文本链接识别");
+        return;
+      }
+      if (on && isActive()) {
+        toast("Cloudflare 质询期间暂不启用文本链接识别");
+        return;
+      }
+      cfg.behavior.linkify = on ? 1 : 0;
+      this.save();
+      if (on) enable(this);
+      else disable();
+      this.refreshAll();
+    },
+    setIcon: function(idx) {
+      if (!(idx >= 0 && idx < ICON_COUNT)) return;
+      cfg.ui.icon = idx;
+      this.save();
+      if (this.fab) this.fab.setIcon(idx);
+      this.refreshAll();
+    },
+    applyOpacityToPanel: function(a) {
+      if (!this.panelEl) return;
+      this.panelEl.style.setProperty("--loc-alpha", String(a));
+      this.panelEl.classList.toggle("loc-translucent", a < 0.999);
+    },
+    previewOpacity: function(a) {
+      this.applyOpacityToPanel(clamp(a, 0.2, 1, 1));
+    },
+    commitOpacity: function(a) {
+      cfg.ui.opacity = clamp(a, 0.2, 1, 1);
+      this.save();
+      this.applyOpacityToPanel(cfg.ui.opacity);
+      this.refreshAll();
+    },
+    previewSize: function(s) {
+      if (this.fab) this.fab.applySize(s, true);
+    },
+    commitSize: function(s) {
+      cfg.ui.size = Math.round(clamp(s, 40, 120, 80));
+      this.save();
+      if (this.fab) this.fab.applySize(cfg.ui.size, false);
+      this.refreshAll();
+    },
+    setPos: function(p) {
+      cfg.ui.pos = { x: Math.round(p.x), y: Math.round(p.y) };
+      this.save();
+    },
+    persistOpen: function(open) {
+      cfg.ui.open = open ? 1 : 0;
+      this.save();
+    },
+    /* ---- 本站让行 ---- */
+    toggleSiteDisabled: function() {
+      var host = this.host();
+      if (!host) return;
+      var i = cfg.siteDisabled.indexOf(host);
+      if (i === -1) {
+        cfg.siteDisabled.push(host);
+        toast("已让行本站：" + host);
+      } else {
+        cfg.siteDisabled.splice(i, 1);
+        toast("已恢复本站：" + host);
+      }
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    restoreSite: function() {
+      var host = this.host();
+      if (!host) return;
+      var i = cfg.siteDisabled.indexOf(host);
+      if (i !== -1) cfg.siteDisabled.splice(i, 1);
+      this.save();
+      this.refreshAll();
+      this.registerMenus();
+      toast("已恢复本站功能");
+    },
+    /* ---- 模态 ---- */
+    openRules: function(highlight) {
+      openRules(this, highlight || "");
+    },
+    openIo: function(kind) {
+      openIo(this, kind);
+    },
+    openDiagnostics: function() {
+      openDiagnostics(this);
+    },
+    /* ---- 导入导出 ---- */
+    buildExport: function() {
+      return {
+        app: import_schema2.default.APP,
+        schema: import_schema2.default.SCHEMA,
+        exportedAt: (/* @__PURE__ */ new Date()).toISOString(),
+        config: cfg
+      };
+    },
+    importCfg: function(payload, rulesMode) {
+      if (!payload || payload.app !== import_schema2.default.APP) throw new Error("不是本脚本导出的配置");
+      if (!payload.config || typeof payload.config !== "object") throw new Error("缺少 config 字段");
+      var incoming;
+      if (payload.schema === import_schema2.default.SCHEMA) {
+        incoming = import_schema2.default.normalizeCfg(payload.config, { iconCount: ICON_COUNT });
+      } else {
+        incoming = import_schema2.default.fromV2Config(payload.config, { iconCount: ICON_COUNT });
+      }
+      var next = import_schema2.default.normalizeCfg(cfg, { iconCount: ICON_COUNT });
+      next.mode = incoming.mode;
+      next.ui.icon = incoming.ui.icon;
+      next.ui.opacity = incoming.ui.opacity;
+      next.ui.size = incoming.ui.size;
+      next.ui.open = incoming.ui.open;
+      next.behavior.linkify = incoming.behavior.linkify;
+      next.siteDisabled = incoming.siteDisabled.slice();
+      if (incoming.ui.pos) next.ui.pos = incoming.ui.pos;
+      if (rulesMode === "replace") {
+        next.rules = incoming.rules.slice();
+      } else {
+        incoming.rules.forEach(function(r) {
+          import_rules3.default.upsertRule(next.rules, r.pattern, r.mode);
+        });
+      }
+      cfg = next;
+      this.save();
+      if (this.fab) {
+        this.fab.setIcon(cfg.ui.icon);
+        this.fab.applySize(cfg.ui.size, false);
+      }
+      this.applyOpacityToPanel(cfg.ui.opacity);
+      if (cfg.behavior.linkify === 1) enable(this);
+      else disable();
+      this.refreshAll();
+      this.registerMenus();
+    },
+    /* ---- 诊断 ---- */
+    buildDiagnosticText: function() {
+      var host = this.host();
+      var path = this.path();
+      var dec = import_decision3.default.resolveMode(host, path, cfg);
+      var tp = status();
+      var disabled = this.isSiteDisabled();
+      var lines = [];
+      lines.push("URL          " + location.href);
+      lines.push("本站         " + (host || "—") + (path || ""));
+      lines.push("生效模式     " + (disabled ? "本站已让行（不介入）" : MODE_LABELS[dec.mode]));
+      lines.push("来源         " + (disabled ? "本站让行名单" : dec.source === "rule" ? "规则 " + dec.ruleKey : "全局默认"));
+      lines.push("命中链       " + (dec.source === "rule" ? "rule: " + dec.ruleKey + "(score " + dec.score + ") → global: " + MODE_LABELS[cfg.mode] : "global: " + MODE_LABELS[cfg.mode]));
+      lines.push("门禁         CF质询: " + (isActive() ? "是" : "否") + " · 漫画织机: " + (tp.active ? "是" : "否") + " · 本站让行: " + (disabled ? "是" : "否"));
+      lines.push("最近决策");
+      var recent2 = getRecent();
+      if (!recent2.length) {
+        lines.push("  （暂无）");
+      } else {
+        recent2.slice().reverse().forEach(function(r) {
+          var t = new Date(r.t).toTimeString().slice(0, 8);
+          var desc;
+          if (r.result === "opened") {
+            desc = MODE_LABELS[r.mode] + "(" + (r.source === "rule" ? "rule " + r.ruleKey : "global") + ") · 已执行";
+          } else if (r.result === "ignored") {
+            desc = "不干预(" + r.source + ") · 未拦截";
+          } else {
+            desc = "让行 · " + import_gate2.default.reasonLabel(r.reason);
+          }
+          lines.push("  [" + t + "] " + String(r.url || "").slice(0, 60) + " → " + desc);
+        });
+      }
+      return lines.join("\n");
+    },
+    /* ---- 油猴菜单（8 项） ---- */
+    registerMenus: function() {
       if (window.top !== window.self) return;
       if (typeof GM_registerMenuCommand !== "function") return;
       var canRefresh = typeof GM_unregisterMenuCommand === "function";
       if (!canRefresh && menusRegistered) return;
-      clearMenus();
+      if (canRefresh) {
+        for (var i = 0; i < menuIds.length; i++) {
+          try {
+            GM_unregisterMenuCommand(menuIds[i]);
+          } catch (e) {
+          }
+        }
+      }
+      menuIds = [];
       menusRegistered = true;
-      var eff = resolveMode();
-      regMenu((eff === 0 ? "● " : "○ ") + "模式：无", function() {
-        applyMode(0);
-      });
-      regMenu((eff === 1 ? "● " : "○ ") + "模式：新窗并切换", function() {
-        applyMode(1);
-      });
-      regMenu((eff === 2 ? "● " : "○ ") + "模式：新窗不切换", function() {
-        applyMode(2);
-      });
-      regMenu("站点规则管理…", openRulesPanel);
-      regMenu("导出设置", function() {
-        openIoPanel("export");
-      });
-      regMenu("导入设置…", function() {
-        openIoPanel("import");
-      });
-      regMenu("快捷键 Alt+Shift+L：" + (hotkeyOn ? "开" : "关"), function() {
-        hotkeyOn = !hotkeyOn;
-        storage.set(KEY_HOTKEY, hotkeyOn ? 1 : 0);
-        registerMenus();
-        toast("快捷键已" + (hotkeyOn ? "开启" : "关闭"));
-      });
-      regMenu("Alt+点击反转：" + (altReverse ? "开" : "关"), function() {
-        altReverse = !altReverse;
-        storage.set(KEY_ALTREV, altReverse ? 1 : 0);
-        registerMenus();
-        toast("Alt+点击反转已" + (altReverse ? "开启" : "关闭"));
-      });
-      regMenu("中键行为：" + MID_LABELS[midMode], function() {
-        midMode = (midMode + 1) % 3;
-        storage.set(KEY_MID, midMode);
-        registerMenus();
-        toast("中键：" + MID_LABELS[midMode]);
-      });
-      regMenu("超级拖拽：" + (superDragOn ? "开" : "关"), function() {
-        superDragOn = !superDragOn;
-        storage.set(KEY_SD, superDragOn ? 1 : 0);
-        registerMenus();
-        toast(superDragOn ? "超级拖拽已开启：拖链接开新窗，向上拖为前台" : "超级拖拽已关闭");
-      });
-      regMenu("本站禁用超级拖拽：" + (sdDisabledHere() ? "是" : "否"), function() {
-        var host = currentHostname();
-        if (!host) return;
-        var i = sdOffSites.indexOf(host);
-        if (i === -1) sdOffSites.push(host);
-        else sdOffSites.splice(i, 1);
-        saveSdOffSites();
-        registerMenus();
-        toast(i === -1 ? "已在本站禁用超级拖拽" : "已在本站恢复超级拖拽");
-      });
-    }
-    function enableHotkey() {
-      if (window.top !== window.self || hotkeyBound) return;
-      hotkeyBound = true;
-      document.addEventListener("keydown", function(e) {
-        if (challengeMode) return;
-        if (!hotkeyOn) return;
-        if (!e.altKey || !e.shiftKey) return;
-        if (e.code !== "KeyL" && e.key !== "l" && e.key !== "L") return;
-        e.preventDefault();
-        e.stopPropagation();
-        applyMode((resolveMode() + 1) % 3);
-        toast("模式：" + MODE_LABELS[resolveMode()]);
-      }, true);
-    }
-    function boot() {
-      if (!bootAt) bootAt = Date.now();
-      modeSyncActive = enableModeSync();
-      document.addEventListener("click", handleLinkClick, true);
-      document.addEventListener("auxclick", handleLinkClick, true);
-      enableSuperDrag();
-      if (linkifyEnabled) enableLinkify();
-      if (window.top === window.self && !document.getElementById(PANEL_ID) && document.body) {
-        injectStyles();
-        buildPanel();
-        buildFab();
-        applyFabSize(savedFabSize, false);
-        enableFullscreenAware();
-        enableViewportAware();
-        enableWebFullscreenAware();
-        syncPopover();
-        enableHotkey();
-        registerMenus();
-        refreshSiteScope();
-        scheduleFabIdle();
-      }
-    }
-    var challengeWatchTimer = null;
-    function watchChallengeThenBoot() {
-      if (challengeWatchTimer) return;
-      var startedAt = Date.now();
-      challengeWatchTimer = setInterval(function() {
-        if (!isCloudflareChallenge()) {
-          clearInterval(challengeWatchTimer);
-          challengeWatchTimer = null;
-          if (document.body) {
-            boot();
-            watchChallengePresence();
-          }
-          return;
-        }
-        if (Date.now() - startedAt > 10 * 60 * 1e3) {
-          clearInterval(challengeWatchTimer);
-          challengeWatchTimer = null;
-        }
-      }, 500);
-    }
-    function init() {
-      try {
-        if (isCloudflareOwnFrame()) return;
-        if (window.top === window.self && !document.getElementById(PANEL_ID)) {
-          if (isCloudflareChallenge()) {
-            watchChallengeThenBoot();
-            return;
-          }
-          if (!document.body && document.readyState === "loading") {
-            return;
-          }
-        }
-        boot();
-        if (window.top === window.self) watchChallengePresence();
-      } catch (err) {
+      function reg(label, fn) {
         try {
-          console.warn("[链接打开方式控制器] 初始化异常:", err);
-        } catch (x) {
+          var id = GM_registerMenuCommand(label, fn);
+          if (id !== void 0 && id !== null) menuIds.push(id);
+        } catch (e) {
         }
       }
+      var self = this;
+      var g = cfg.mode;
+      reg((g === 0 ? "● " : "○ ") + "模式：不干预", function() {
+        self.applyMode(0);
+      });
+      reg((g === 1 ? "● " : "○ ") + "模式：新窗并切换", function() {
+        self.applyMode(1);
+      });
+      reg((g === 2 ? "● " : "○ ") + "模式：新窗不切换", function() {
+        self.applyMode(2);
+      });
+      reg("站点规则管理…", function() {
+        openRules(self);
+      });
+      reg("导出设置", function() {
+        openIo(self, "export");
+      });
+      reg("导入设置…", function() {
+        openIo(self, "import");
+      });
+      reg("本站让行（全部功能）：" + (this.isSiteDisabled() ? "开" : "关"), function() {
+        self.toggleSiteDisabled();
+      });
+      reg("诊断当前页…", function() {
+        openDiagnostics(self);
+      });
     }
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", init, { once: true });
-    } else {
-      init();
+  };
+  (function startCfgSync() {
+    if (typeof GM_addValueChangeListener !== "function") return;
+    try {
+      GM_addValueChangeListener(CFG_KEY, function(name, oldV, newV) {
+        try {
+          var obj = typeof newV === "string" ? JSON.parse(newV) : newV;
+          if (!obj || obj.schema !== import_schema2.default.SCHEMA) return;
+          cfg = import_schema2.default.normalizeCfg(obj, { iconCount: ICON_COUNT });
+          if (ctx.fab) {
+            ctx.fab.setIcon(cfg.ui.icon);
+            ctx.fab.applySize(cfg.ui.size, true);
+          }
+          ctx.applyOpacityToPanel(cfg.ui.opacity);
+          ctx.refreshAll();
+          ctx.registerMenus();
+        } catch (e) {
+        }
+      });
+    } catch (e) {
     }
   })();
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function() {
+      init2(ctx);
+    }, { once: true });
+  } else {
+    init2(ctx);
+  }
 })();
