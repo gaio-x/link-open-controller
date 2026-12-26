@@ -2,7 +2,7 @@
 
 一个 [Tampermonkey（油猴）](https://www.tampermonkey.net/) 脚本：在任意网页上提供一个**可自由拖动（支持触屏）的全局悬浮按钮**，用来统一控制页面链接的打开方式——当前页面打开、新标签页打开并自动切换、新标签页后台打开；还能把网页中的**纯文本网址自动变成可点击链接**。
 
-![version](https://img.shields.io/badge/version-1.6.3-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
+![version](https://img.shields.io/badge/version-1.6.4-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
 
 ## 功能特性
 
@@ -142,6 +142,14 @@ A：这是有意设计的兼容行为。漫画织机（漫画阅读 + 下载器�
 A：脚本已内置更新地址（`@updateURL` / `@downloadURL`），在 Tampermonkey 设置中开启自动检查更新即可定期收到更新，也可在管理面板点击“检查用户脚本更新”手动触发；更新不会清除已有配置。若你的旧版本安装时尚未包含更新地址，重新点击一次安装链接即可。
 
 ## 更新日志
+
+### 1.6.4
+
+- **修复站点规则「设置了新窗并切换但不生效」的几种常见写法**：
+  - 裸域规则 `example.com` 现在同时匹配 `www.example.com`（用户常只填裸域；`*.example.com` 语义不变，仍匹配本身+任意子域）
+  - 路径尾斜杠：`example.com/zh/` 视为目录前缀，匹配 `/zh`、`/zh/`、`/zh/xxx`；普通路径允许可选尾斜杠（`/docs` 匹配 `/docs` 与 `/docs/`）
+  - 粘贴整条 URL（如 `https://example.com/zh/`）添加规则时自动去协议并规范化；添加成功的提示显示规范化后的规则键
+- 测试 129 → 134
 
 ### 1.6.3
 
