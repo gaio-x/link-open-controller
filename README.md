@@ -2,7 +2,7 @@
 
 一个 [Tampermonkey（油猴）](https://www.tampermonkey.net/) 脚本：在任意网页上提供一个**可自由拖动（支持触屏）的全局悬浮按钮**，用来统一控制页面链接的打开方式——不干预、新标签页前台打开、新标签页后台打开；支持按站点设置规则、查看当前生效来源与诊断信息。
 
-![version](https://img.shields.io/badge/version-2.0.1-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
+![version](https://img.shields.io/badge/version-2.0.2-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![platform](https://img.shields.io/badge/platform-Tampermonkey-orange)
 
 ## 功能特性
 
@@ -41,7 +41,8 @@
 - **文本链接自动可点击（Linkify）**
   - 纯文本 `http(s)` 网址转为可点击链接，`MutationObserver` + rAF 批处理；修剪尾部标点；跳过表单/可编辑区/脚本/SVG；默认关闭
 - **与漫画织机 (Comic Looms) 兼容**
-  - 仅当点击落在其界面容器 `#ehvp-base` 内部时让行；页面其他链接照常接管（不再因检测到 `#ehvp-base` 就整页失效，pixiv `/illustration` 等页面已修复）；Linkify 在其存在时停用
+  - 点击其界面容器内（`#ehvp-base` 的 Shadow DOM 内，含缩略图网格）一律让行；其阅读界面打开（网格/大图框展开）时整页让行
+  - 仅挂载入口按钮的折叠态页面（如 pixiv `/illustration`）仍照常接管页面链接；Linkify 在其存在时停用
 - **设置导入导出**：schema 3 全量 JSON（剪贴板优先）；兼容读取 v2 旧导出包；导入可选合并/覆盖规则
 - **油猴菜单 8 项**：模式三档、规则管理、导出/导入、本站让行、诊断当前页
 - **支持自动更新**（`@updateURL` / `@downloadURL`）
@@ -103,7 +104,7 @@
 A：确认脚本处于启用状态并刷新页面；若处于浏览器全屏或视频网页全屏会自动隐藏；若页面是 Cloudflare 质询页，脚本会避让并在验证通过后自动出现；也可检查是否在脚本菜单把本站加入了「本站让行」。
 
 **Q：点了模式/加了规则，但点击链接不生效？**
-A：点面板 `?` 打开「诊断当前页」，可直接看到生效模式、来源、门禁状态（CF 质询 / 漫画织机 / 本站让行）与最近 10 次点击的判定结果。常见原因：当前站有更具体的规则覆盖（状态卡会显示来源规则名）；被通配规则或让行名单接管；点击位置在漫画织机界面 `#ehvp-base` 容器内（仅容器内让行）。
+A：点面板 `?` 打开「诊断当前页」，可直接看到生效模式、来源、门禁状态（CF 质询 / 漫画织机 / 本站让行）与最近 10 次点击的判定结果。常见原因：当前站有更具体的规则覆盖（状态卡会显示来源规则名）；被通配规则或让行名单接管；点击位置在漫画织机界面内（`#ehvp-base` 的 Shadow DOM），或其阅读界面正打开（整页让行）。
 
 **Q：规则和全局模式冲突时听谁的？**
 A：规则优先。命中规则即按规则执行，未命中才用全局默认。面板「全局默认」三段条只改全局，不改规则；要给本站单独设模式请用「加为」chips 或「规则」面板。
@@ -115,12 +116,18 @@ A：`example.com`（裸域，同时匹配 `www.example.com`）、`www.example.co
 A：不会。表单控件与 contenteditable 区域整体跳过。
 
 **Q：同时安装“漫画织机 (Comic Looms)”后为什么不生效？**
-A：仅当点击落在漫画织机界面容器 `#ehvp-base` 内部时本脚本让行（不抢它的交互）；页面其他区域的链接照常按你的模式打开，Linkify 在其存在时停用。不再维护静态站点名单。
+A：点击漫画织机界面内（`#ehvp-base` 的 Shadow DOM，含缩略图网格）时本脚本让行，不抢它的交互；其阅读界面打开（网格/大图框展开）时整页让行；仅挂载入口按钮的折叠态页面（如 pixiv `/illustration`）页面链接照常按你的模式打开。Linkify 在其存在时停用，不再维护静态站点名单。
 
 **Q：如何更新脚本？**
 A：内置更新地址，Tampermonkey 开启自动检查即可；更新不会清除配置。
 
 ## 更新日志
+
+### 2.0.2
+
+- **修复漫画织机 (Comic Looms) 阅读页内点击被本脚本拦截**：漫画织机把整个界面挂在 `#ehvp-base` 的 open shadow root 内，2.0.1 用 `closest('#ehvp-base')` 判定容器无法跨越 Shadow DOM 边界，导致点击其网格缩略图被本脚本当成普通链接拦截并新开标签（还吞掉了它自己的点击事件）。现改用点击事件的 `composedPath()`（并沿 shadow host 链回溯）识别容器，点击漫画织机界面内一律让行
+- **漫画织机阅读界面打开时整页让行**：其 `.ehvp-root` 去掉 `ehvp-root-collapse`（网格展开）或大图框未折叠时，页面所有链接让行；仅挂载入口按钮的折叠态（如 pixiv `/illustration`）仍照常接管页面链接
+- 诊断面板「门禁」行会区分漫画织机「仅其界面内让行」与「阅读界面打开，整页让行」
 
 ### 2.0.1
 
